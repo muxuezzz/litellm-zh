@@ -2,7 +2,7 @@ name: 同步正式版并发布中文镜像
 
 on:
   schedule:
-    - cron: "23 */6 * * *"
+    - cron: "0 1 1 * *"
   workflow_dispatch:
     inputs:
       upstream_tag:
