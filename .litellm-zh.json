@@ -1,0 +1,1103 @@
+{
+  "language": "zh-CN",
+  "fingerprint": "8e63268904f241063c80d90982f61acf3af54ca07391c3cf945845e0b8a29af9",
+  "ui_source_path": "litellm/ui/litellm-dashboard/src",
+  "replacements": 14360,
+  "staticReplacements": 4,
+  "nativeReplacements": 14356,
+  "files": [
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/McpFormTestHarness.tsx",
+      "sha256": "6e9a27b6733e64107b24815cfaf8b948bdfe606af253e1156ca2eda46c170444"
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/logs/detail/InputCard.tsx",
+      "sha256": "3624f398be6734279714ec5cc8777c4ae0fe4909460f4f6e3a41f926eb8d92a4"
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/logs/detail/OutputCard.tsx",
+      "sha256": "2303ede80719816a0cfe9b7c4e7aa8d6d5b104425901499b4675128a4721dec9"
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/model_add/CredentialsTableColumns.tsx",
+      "sha256": "f7730603441be330b17e9984bcbb53ded4028ef70c3a7bbfd1dd9b8af0a2927b"
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/i18n/locales/en.json",
+      "sha256": "1f156beee51f73f9370431945445c00fa02dce5983030ecb3a1b26d8865bb25b"
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/layout.tsx",
+      "sha256": "b5a31c1b9a41db0732d4f95cc413c9c1d244ab64442bf01f88b4785cb4326065"
+    }
+  ],
+  "missing": [
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/agents/_components/AgentIdentityFields.tsx",
+      "messages": [
+        "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/agents/_components/KillSwitchFormFields.tsx",
+      "messages": [
+        "https://example.com/hooks/kill-agent"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/agents/_components/agent_card_discovery.tsx",
+      "messages": [
+        "https://upstream-agent.example.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/caching/_components/cache_health.tsx",
+      "messages": [
+        "litellm_settings.cache_params"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/cost-optimization/_components/PromptCompressionTab.tsx",
+      "messages": [
+        "headroom-compression",
+        "https://your-headroom-endpoint"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/cost-tracking/_components/add_provider_form.tsx",
+      "messages": [
+        "claude-*"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/TeamGuardrailsTab.tsx",
+      "messages": [
+        "https://your-guardrail-api.com/v1/check"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/guardrail_garden_card.tsx",
+      "messages": [
+        "% &middot;"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/tool_permission/ToolPermissionRulesEditor.tsx",
+      "messages": [
+        "unique_rule_id"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/AwsSigV4Fields.tsx",
+      "messages": [
+        "bedrock-agentcore",
+        "us-east-1"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/CreateMCPServer.tsx",
+      "messages": [
+        "https://github.com/org/mcp-server",
+        "https://your-mcp-server.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/IdJagFormFields.tsx",
+      "messages": [
+        "https://upstream.example.com",
+        "https://upstream.example.com/mcp",
+        "https://upstream.example.com/oauth2/token",
+        "https://your-org.okta.com/oauth2/v1/token",
+        "my-signing-key-1",
+        "urn:ietf:params:oauth:token-type:id_token"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/OAuthFormFields.tsx",
+      "messages": [
+        "https://auth.example.com/oauth/token",
+        "https://example.com/oauth/authorize",
+        "https://example.com/oauth/register",
+        "https://example.com/oauth/token",
+        "https://issuer.example.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/OpenAPIFormSection.tsx",
+      "messages": [
+        "https://petstore3.swagger.io/api/v3/openapi.json"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/OpenApiByokFields.tsx",
+      "messages": [
+        "https://docs.example.com/api-keys"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/PassthroughAuthorizeSection.tsx",
+      "messages": [
+        "https://login.microsoftonline.com/<tenant-id>/oauth2/v2.0/authorize",
+        "https://login.microsoftonline.com/<tenant-id>/oauth2/v2.0/token"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/TokenExchangeFormFields.tsx",
+      "messages": [
+        "https://idp.example.com/oauth2/token",
+        "https://upstream.example.com",
+        "urn:ietf:params:oauth:token-type:access_token"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/ToolTestPanel.tsx",
+      "messages": [
+        "JSON"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/mcp_server_edit.tsx",
+      "messages": [
+        "https://petstore3.swagger.io/api/v3/openapi.json",
+        "https://your-mcp-server.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/AgentBuilderView.tsx",
+      "messages": [
+        "litellm_agent"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/FilePreviewCard.tsx",
+      "messages": [
+        "PDF"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/playground/components/compareUI/CompareUI.tsx",
+      "messages": [
+        "PDF",
+        "file-pdf"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/playground/components/systemOneUI/SystemOneUI.tsx",
+      "messages": [
+        "/v1/decisions",
+        "/v1/systemone"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/index.tsx",
+      "messages": [
+        "DOTPROMPT"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/ui-theme/UIThemeSettings.tsx",
+      "messages": [
+        "https://example.com/favicon.ico",
+        "https://example.com/logo-dark.png",
+        "https://example.com/logo.png"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/S3VectorsConfig.tsx",
+      "messages": [
+        "us-west-2"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/VectorStoreForm.tsx",
+      "messages": [
+        "https://github.com/BerriAI/litellm-pgvector"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/AIHub/UsefulLinksManagement.tsx",
+      "messages": [
+        "https://example.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/Alerts/AlertChart.tsx",
+      "messages": [
+        "UTC"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/Alerts/AlertDetail.tsx",
+      "messages": [
+        "UTC"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/CloudZeroCostTracking/CloudZeroCreateModal.tsx",
+      "messages": [
+        "UTC"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/CloudZeroCostTracking/CloudZeroUpdateModal.tsx",
+      "messages": [
+        "UTC"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/Settings/AdminSettings/PluginSettings/PluginSettings.tsx",
+      "messages": [
+        "https://your-plugin.example.com",
+        "litellm-platform-plugin"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/Settings/AdminSettings/SSOSettings/Modals/BaseSSOSettingsForm.tsx",
+      "messages": [
+        "https://example.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/UIAccessControlForm.tsx",
+      "messages": [
+        "ui-access-group"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/add_pass_through.tsx",
+      "messages": [
+        "https://engine.prod.bria-api.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/bulk_create_users_button.tsx",
+      "messages": [
+        "budget_duration",
+        "max_budget",
+        "user_email",
+        "user_role"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/claude_code_plugins/skill_detail.tsx",
+      "messages": [
+        "~/.claude/settings.json"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/common_components/ModelAliasManager.tsx",
+      "messages": [
+        "&nbsp;&nbsp;&quot;",
+        "&quot;",
+        "&quot;: &quot;",
+        "model_aliases:"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/logs/detail/DrawerHeader.tsx",
+      "messages": [
+        "x-litellm-call-id",
+        "x-litellm-call-id:"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/logs/request/RequestLogsTableColumns.tsx",
+      "messages": [
+        "x-litellm-call-id:"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/logs/request/TypeBadges.tsx",
+      "messages": [
+        "LLM",
+        "MCP"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/model_group_alias_settings.tsx",
+      "messages": [
+        "&nbsp;&nbsp;&nbsp;&nbsp;&quot;",
+        "&nbsp;&nbsp;model_group_alias:",
+        "&quot;",
+        "&quot;: &quot;",
+        "router_settings:"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/moyai/MoyaiLanding.tsx",
+      "messages": [
+        "https://moyai.your-company.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/organisms/create_key_button.tsx",
+      "messages": [
+        "https://www.litellm.ai/enterprise"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/pass_through_info.tsx",
+      "messages": [
+        "https://api.example.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/route_preview.tsx",
+      "messages": [
+        "/v1/text-to-image/base/model"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/router_settings/ConfigOwned.tsx",
+      "messages": [
+        "config.yaml"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/routing_groups/RoutingGroupModal.tsx",
+      "messages": [
+        "fast-chat"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/shared/BudgetPeriodTooltip.tsx",
+      "messages": [
+        "budget-period-details"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/team/EditMembership.tsx",
+      "messages": [
+        "user_123"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/ui/tooltip.tsx",
+      "messages": [
+        "question-circle"
+      ]
+    }
+  ],
+  "nativeMissing": [
+    {
+      "key": ".format.number",
+      "english": "{{val, number}}"
+    },
+    {
+      "key": ".format.compactNumber",
+      "english": "{{val, compact}}"
+    },
+    {
+      "key": ".format.usd",
+      "english": "{{val, usd}}"
+    },
+    {
+      "key": ".format.relativeTime",
+      "english": "{{val, relativetime}}"
+    },
+    {
+      "key": ".format.date",
+      "english": "{{val, date}}"
+    },
+    {
+      "key": ".format.monthDay",
+      "english": "{{val, monthday}}"
+    },
+    {
+      "key": ".format.monthDayTime",
+      "english": "{{val, monthdaytime}}"
+    },
+    {
+      "key": ".format.timestamp",
+      "english": "{{val, timestamp}}"
+    },
+    {
+      "key": ".format.numericDateTime",
+      "english": "{{val, numericdatetime}}"
+    },
+    {
+      "key": ".agents.identityFields.providers.microsoftEntra",
+      "english": "Microsoft Entra ID"
+    },
+    {
+      "key": ".agents.addForm.configure.agentType.genericBadge",
+      "english": "GENERIC"
+    },
+    {
+      "key": ".agents.addForm.assignKey.agentNameFallback",
+      "english": "your-agent"
+    },
+    {
+      "key": ".prompts.info.environmentVersion",
+      "english": "(v{{version}})"
+    },
+    {
+      "key": ".prompts.info.versionLabel",
+      "english": "v{{version}}"
+    },
+    {
+      "key": ".skills.addForm.placeholders.sourceUrl",
+      "english": "https://github.com/org/repo or https://bucket.s3.amazonaws.com/my-skill.zip"
+    },
+    {
+      "key": ".skills.addForm.placeholders.keywords",
+      "english": "search, web, api"
+    },
+    {
+      "key": ".claudeCodePlugins.sources.githubDisplay",
+      "english": "GitHub: {{repo}}"
+    },
+    {
+      "key": ".keyDetail.keyInfoView.overview.tpm",
+      "english": "TPM: "
+    },
+    {
+      "key": ".keyDetail.keyInfoView.overview.rpm",
+      "english": "RPM: "
+    },
+    {
+      "key": ".keyDetail.keyInfoView.settings.tpm",
+      "english": "TPM: "
+    },
+    {
+      "key": ".keyDetail.keyInfoView.settings.rpm",
+      "english": "RPM: "
+    },
+    {
+      "key": ".apiKeys.keyTableColumns.cells.tpm",
+      "english": "TPM: "
+    },
+    {
+      "key": ".apiKeys.keyTableColumns.cells.rpm",
+      "english": "RPM: "
+    },
+    {
+      "key": ".keyTeamHelpers.modelMaxBudgetEditor.ofLimit",
+      "english": " of ${{limit}}"
+    },
+    {
+      "key": ".keyTeamHelpers.tagRateLimitEditor.rpmPlaceholder",
+      "english": "RPM"
+    },
+    {
+      "key": ".projects.detail.idLabel",
+      "english": "ID: "
+    },
+    {
+      "key": ".projects.detail.team.idLabel",
+      "english": "ID: "
+    },
+    {
+      "key": ".projects.detail.team.ofBudget",
+      "english": " / ${{amount}}"
+    },
+    {
+      "key": ".budgets.panel.deleteModal.tpm",
+      "english": "TPM"
+    },
+    {
+      "key": ".budgets.panel.deleteModal.rpm",
+      "english": "RPM"
+    },
+    {
+      "key": ".budgets.table.cells.notApplicable",
+      "english": "n/a"
+    },
+    {
+      "key": ".budgets.table.cells.windowLimit",
+      "english": "${{amount}} {{period}}"
+    },
+    {
+      "key": ".budgets.table.columns.tpm",
+      "english": "TPM"
+    },
+    {
+      "key": ".budgets.table.columns.rpm",
+      "english": "RPM"
+    },
+    {
+      "key": ".costOptimization.usage.savings.rangeUtc",
+      "english": "{{range}} (UTC)"
+    },
+    {
+      "key": ".costOptimization.autoRouter.rangeUtc",
+      "english": "{{range}} (UTC)"
+    },
+    {
+      "key": ".costOptimization.shadowEval.cost.notAvailable",
+      "english": "n/a"
+    },
+    {
+      "key": ".costOptimization.shadowEval.job.remainingSuffix",
+      "english": " · {{remaining}}"
+    },
+    {
+      "key": ".workflows.metadata.pr",
+      "english": "pr"
+    },
+    {
+      "key": ".workflows.metadata.state",
+      "english": "state"
+    },
+    {
+      "key": ".workflows.metadata.worktree",
+      "english": "worktree"
+    },
+    {
+      "key": ".workflows.metadata.grillSession",
+      "english": "grill session"
+    },
+    {
+      "key": ".workflows.metadata.session",
+      "english": "session"
+    },
+    {
+      "key": ".policies.flowBuilder.testPanel.close",
+      "english": "x"
+    },
+    {
+      "key": ".policies.flowBuilder.versionsSidebar.versionNumber",
+      "english": "v{{number}}"
+    },
+    {
+      "key": ".adminPanel.ssoSettings.providers.google",
+      "english": "Google SSO"
+    },
+    {
+      "key": ".adminPanel.ssoSettings.providers.microsoft",
+      "english": "Microsoft SSO"
+    },
+    {
+      "key": ".adminPanel.ssoSettings.providers.okta",
+      "english": "Okta / Auth0 SSO"
+    },
+    {
+      "key": ".adminPanel.ssoSettings.providers.saml",
+      "english": "SAML SSO"
+    },
+    {
+      "key": ".adminPanel.ssoSettings.providers.fallback",
+      "english": "{{name}} SSO"
+    },
+    {
+      "key": ".adminPanel.hashicorpVault.authMethods.token",
+      "english": "Token"
+    },
+    {
+      "key": ".adminPanel.hashicorpVault.fields.vaultToken",
+      "english": "Token"
+    },
+    {
+      "key": ".adminPanel.hashicorpVault.editModal.groups.tls.title",
+      "english": "TLS"
+    },
+    {
+      "key": ".caching.settings.redisType.options.sentinel",
+      "english": "Sentinel"
+    },
+    {
+      "key": ".caching.settings.fields.ssl.label",
+      "english": "SSL"
+    },
+    {
+      "key": ".caching.coordinationRedis.redisType.options.sentinel",
+      "english": "Sentinel"
+    },
+    {
+      "key": ".caching.coordinationRedis.fields.ssl.label",
+      "english": "SSL"
+    },
+    {
+      "key": ".accessGroups.detail.idLabel",
+      "english": "ID: "
+    },
+    {
+      "key": ".tagManagement.table.modelId",
+      "english": "ID: {{id}}"
+    },
+    {
+      "key": ".tagManagement.info.details.modelId",
+      "english": "ID: {{id}}"
+    },
+    {
+      "key": ".routingGroups.modal.latencyArgsExample",
+      "english": "Example: { \"ttl\": 3600, \"lowest_latency_buffer\": 0 }"
+    },
+    {
+      "key": ".routingGroups.modal.defaultArgsExample",
+      "english": "Example: { \"ttl\": 60 }"
+    },
+    {
+      "key": ".aiHub.publicModelHubColumns.rpmLimit",
+      "english": "RPM: {{value}}"
+    },
+    {
+      "key": ".aiHub.publicModelHubColumns.tpmLimit",
+      "english": "TPM: {{value}}"
+    },
+    {
+      "key": ".aiHub.modelHubTable.agentDialog.skillId",
+      "english": "ID: {{id}}"
+    },
+    {
+      "key": ".publicModelHub.tabs.mcpShort",
+      "english": "MCP"
+    },
+    {
+      "key": ".publicModelHub.linksMenu.version",
+      "english": "LiteLLM v{{version}}"
+    },
+    {
+      "key": ".publicModelHub.format.modes.ocr",
+      "english": "OCR"
+    },
+    {
+      "key": ".publicModelHub.format.mcpAuth.oauth2",
+      "english": "OAuth"
+    },
+    {
+      "key": ".shell.nav.items.lens",
+      "english": "Lens"
+    },
+    {
+      "key": ".shell.nav.items.customers",
+      "english": "$t(customerPortal.entities.organizations)"
+    },
+    {
+      "key": ".shell.sidebarUsageCard.meterValue",
+      "english": "{{used}} of {{total}}"
+    },
+    {
+      "key": ".shell.commandPaletteUtils.ctrlShortcut",
+      "english": "Ctrl K"
+    },
+    {
+      "key": ".shell.shortcutLabel.ctrlShortcut",
+      "english": "Ctrl K"
+    },
+    {
+      "key": ".onboarding.formBody.sso.title",
+      "english": "SSO"
+    },
+    {
+      "key": ".shared.budgetPeriodTooltip.spendLine",
+      "english": "{{label}}: ${{amount}}"
+    },
+    {
+      "key": ".shared.scopedSavingsTab.rangeUtc",
+      "english": "{{range}} (UTC)"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.jan",
+      "english": "Jan"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.feb",
+      "english": "Feb"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.mar",
+      "english": "Mar"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.apr",
+      "english": "Apr"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.may",
+      "english": "May"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.jun",
+      "english": "Jun"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.jul",
+      "english": "Jul"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.aug",
+      "english": "Aug"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.sep",
+      "english": "Sep"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.oct",
+      "english": "Oct"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.nov",
+      "english": "Nov"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.dec",
+      "english": "Dec"
+    },
+    {
+      "key": ".shared.tableCells.spendBudgetCell.meterValue",
+      "english": "{{spend}} of ${{budget}}"
+    },
+    {
+      "key": ".playground.chat.inspector.code.sdk",
+      "english": "SDK"
+    },
+    {
+      "key": ".playground.chat.inspector.code.openai",
+      "english": "OpenAI SDK"
+    },
+    {
+      "key": ".playground.chat.inspector.code.azure",
+      "english": "Azure SDK"
+    },
+    {
+      "key": ".playground.chat.mcp.trigger",
+      "english": "MCP"
+    },
+    {
+      "key": ".playground.compliance.library.csv",
+      "english": "CSV"
+    },
+    {
+      "key": ".playground.compliance.results.falseNegativeShort",
+      "english": "{{value}} FN"
+    },
+    {
+      "key": ".playground.compliance.results.falsePositiveShort",
+      "english": "{{value}} FP"
+    },
+    {
+      "key": ".playground.chatUi.a2aMetrics.secondsSuffix",
+      "english": "s"
+    },
+    {
+      "key": ".playground.chatUi.searchResultsDisplay.quotedQuery",
+      "english": "\"{{query}}\""
+    },
+    {
+      "key": ".playground.chatUi.sessionManagement.uiLabel",
+      "english": "UI"
+    },
+    {
+      "key": ".playground.chatUi.sessionManagement.apiLabel",
+      "english": "API"
+    },
+    {
+      "key": ".playground.chatUi.realtimePlayground.ai",
+      "english": "AI"
+    },
+    {
+      "key": ".playground.chatUi.chatUi.audioSize",
+      "english": "({{size}} MB)"
+    },
+    {
+      "key": ".chatUi.responseMetrics.labels.timeToFirstToken",
+      "english": "TTFT"
+    },
+    {
+      "key": ".guardrails.gardenCard.f1Label",
+      "english": "F1: "
+    },
+    {
+      "key": ".guardrails.gardenCatalog.tags.pii",
+      "english": "PII"
+    },
+    {
+      "key": ".guardrails.gardenCatalog.tags.rag",
+      "english": "RAG"
+    },
+    {
+      "key": ".guardrails.customCode.modes.loggingOnly",
+      "english": "logging_only"
+    },
+    {
+      "key": ".mcpServers.oauthFormFields.interactive.tokenStorageTtl.placeholder",
+      "english": "e.g. 3600"
+    },
+    {
+      "key": ".mcpServers.gatewaySessionsTab.idle.seconds",
+      "english": "{{seconds}}s"
+    },
+    {
+      "key": ".mcpServers.gatewaySessionsTab.idle.minutes",
+      "english": "{{minutes}}m"
+    },
+    {
+      "key": ".mcpServers.gatewaySessionsTab.idle.minutesSeconds",
+      "english": "{{minutes}}m {{seconds}}s"
+    },
+    {
+      "key": ".mcpServers.toolTestPanel.duration",
+      "english": "• {{seconds}}s"
+    },
+    {
+      "key": ".mcpTools.authTypes.bearerToken",
+      "english": "Bearer Token"
+    },
+    {
+      "key": ".mcpTools.authTypes.token",
+      "english": "Token"
+    },
+    {
+      "key": ".mcpTools.authTypes.oauth2",
+      "english": "OAuth"
+    },
+    {
+      "key": ".mcpTools.authTypes.awsSigv4",
+      "english": "AWS SigV4 (Bedrock AgentCore MCPs)"
+    },
+    {
+      "key": ".logs.common.spanTypes.llm",
+      "english": "LLM"
+    },
+    {
+      "key": ".logs.common.spanTypes.mcp",
+      "english": "MCP"
+    },
+    {
+      "key": ".logs.detail.drawer.secondsSuffix",
+      "english": "s"
+    },
+    {
+      "key": ".logs.detail.drawer.tokens",
+      "english": "{{count}} tok"
+    },
+    {
+      "key": ".logs.detail.requestResponse.json",
+      "english": "JSON"
+    },
+    {
+      "key": ".logs.detail.routing.cause.llmV2Classifier",
+      "english": "FUSE v2"
+    },
+    {
+      "key": ".logs.detail.guardrails.durationMs",
+      "english": "{{ms}}ms"
+    },
+    {
+      "key": ".logs.detail.guardrails.lifecycle.offset",
+      "english": "T+{{ms}}ms"
+    },
+    {
+      "key": ".logs.detail.tools.json",
+      "english": "JSON"
+    },
+    {
+      "key": ".logs.detail.sectionHeader.tokens",
+      "english": "Tokens: {{value}}"
+    },
+    {
+      "key": ".logs.audit.drawer.token",
+      "english": "Token:"
+    },
+    {
+      "key": ".usage.agentCatalog.descriptions.openaiAgents",
+      "english": "OpenAI Agents SDK"
+    },
+    {
+      "key": ".usage.agentCatalog.descriptions.litellmSdk",
+      "english": "litellm Python SDK"
+    },
+    {
+      "key": ".organizations.view.overview.tpmLabel",
+      "english": "TPM: "
+    },
+    {
+      "key": ".organizations.view.overview.rpmLabel",
+      "english": "RPM: "
+    },
+    {
+      "key": ".organizations.view.settings.tpmLabel",
+      "english": "TPM: "
+    },
+    {
+      "key": ".organizations.view.settings.rpmLabel",
+      "english": "RPM: "
+    },
+    {
+      "key": ".organizations.table.columns.tpmSort",
+      "english": "TPM"
+    },
+    {
+      "key": ".organizations.table.columns.rpmSort",
+      "english": "RPM"
+    },
+    {
+      "key": ".organizations.table.limits.tpmLabel",
+      "english": "TPM: "
+    },
+    {
+      "key": ".organizations.table.limits.rpmLabel",
+      "english": "RPM: "
+    },
+    {
+      "key": ".teams.teamInfo.rateLimits.tpm",
+      "english": "TPM: "
+    },
+    {
+      "key": ".teams.teamInfo.rateLimits.rpm",
+      "english": "RPM: "
+    },
+    {
+      "key": ".teams.teamInfo.rateLimits.perModelLine",
+      "english": "{{model}}: TPM {{tpm}}, RPM {{rpm}}"
+    },
+    {
+      "key": ".teams.virtualKeysTable.rateLimits.tpm",
+      "english": "TPM: "
+    },
+    {
+      "key": ".teams.virtualKeysTable.rateLimits.rpm",
+      "english": "RPM: "
+    },
+    {
+      "key": ".teams.memberTab.rateLimits.rpm",
+      "english": "{{value}} RPM"
+    },
+    {
+      "key": ".teams.memberTab.rateLimits.tpm",
+      "english": "{{value}} TPM"
+    },
+    {
+      "key": ".teams.myUserTab.rateLimits.tpm",
+      "english": "TPM: {{value}}"
+    },
+    {
+      "key": ".teams.myUserTab.rateLimits.rpm",
+      "english": "RPM: {{value}}"
+    },
+    {
+      "key": ".teams.table.columns.tpm",
+      "english": "TPM"
+    },
+    {
+      "key": ".teams.table.columns.rpm",
+      "english": "RPM"
+    },
+    {
+      "key": ".addModel.switchyardConfigFields.responseFormats.jsonSchema",
+      "english": "JSON schema"
+    },
+    {
+      "key": ".addModel.providerAuthTypes.githubApp.label",
+      "english": "GitHub App"
+    },
+    {
+      "key": ".addModel.autoRouterClassifierTabs.approach.fuseV2",
+      "english": "Fuse v2"
+    },
+    {
+      "key": ".modelsAndEndpoints.autoRouterRows.types.fuseV2",
+      "english": "Fuse v2"
+    },
+    {
+      "key": ".passThroughModelHub.displayNamePlaceholder",
+      "english": "Clinical NER"
+    },
+    {
+      "key": ".users.bulkCreate.upload.fileMeta",
+      "english": "{{size}} KB • {{date}}"
+    },
+    {
+      "key": ".users.table.filters.ssoId",
+      "english": "SSO ID"
+    },
+    {
+      "key": ".users.table.columns.ssoId",
+      "english": "SSO ID"
+    },
+    {
+      "key": ".deploymentPricing.tierRange",
+      "english": "{{low}}–{{high}} tokens: {{prices}}"
+    },
+    {
+      "key": ".deploymentPricing.tierPrice",
+      "english": "{{price}} {{charge}}"
+    },
+    {
+      "key": ".deploymentPricing.tierPricePerUnit",
+      "english": "{{price}} {{charge}} per {{unit}}"
+    },
+    {
+      "key": ".deploymentPricing.rowLabel",
+      "english": "{{charge}} / {{unit}}"
+    },
+    {
+      "key": ".deploymentPricing.withModality",
+      "english": "{{modality}} {{charge}}"
+    },
+    {
+      "key": ".deploymentPricing.withCacheDuration",
+      "english": "{{charge}} ({{duration}})"
+    },
+    {
+      "key": ".deploymentPricing.tiers.flex",
+      "english": "Flex"
+    },
+    {
+      "key": ".deploymentPricing.tiers.ultrafast",
+      "english": "Ultrafast"
+    },
+    {
+      "key": ".customerPortal.hierarchy.organization",
+      "english": "$t(customerPortal.entities.organization)"
+    },
+    {
+      "key": ".customerPortal.hierarchy.team",
+      "english": "$t(customerPortal.entities.team)"
+    },
+    {
+      "key": ".customerPortal.hierarchy.member",
+      "english": "$t(customerPortal.entities.member)"
+    },
+    {
+      "key": ".customerPortal.hierarchy.teams",
+      "english": "$t(customerPortal.entities.teams)"
+    },
+    {
+      "key": ".customerPortal.hierarchy.members",
+      "english": "$t(customerPortal.entities.members)"
+    },
+    {
+      "key": ".customerPortal.list.title",
+      "english": "$t(customerPortal.entities.organizations)"
+    },
+    {
+      "key": ".customerPortal.list.columns.customer",
+      "english": "$t(customerPortal.entities.organization)"
+    },
+    {
+      "key": ".customerPortal.list.columns.members",
+      "english": "$t(customerPortal.entities.members)"
+    },
+    {
+      "key": ".customerPortal.list.budgetUsage",
+      "english": "{{spend}} / {{max}}"
+    },
+    {
+      "key": ".customerPortal.detail.tpm",
+      "english": "{{val}} TPM"
+    },
+    {
+      "key": ".customerPortal.detail.rpm",
+      "english": "{{val}} RPM"
+    },
+    {
+      "key": ".customerPortal.analytics.customers",
+      "english": "$t(customerPortal.entities.organizations)"
+    },
+    {
+      "key": ".customerPortal.analytics.teams",
+      "english": "$t(customerPortal.entities.teams)"
+    },
+    {
+      "key": ".customerPortal.analytics.members",
+      "english": "$t(customerPortal.entities.members)"
+    },
+    {
+      "key": ".customerPortal.analytics.member",
+      "english": "$t(customerPortal.entities.member)"
+    }
+  ]
+}
