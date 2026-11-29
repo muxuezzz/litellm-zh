@@ -1,0 +1,4395 @@
+{
+  "language": "zh-CN",
+  "fingerprint": "8e63268904f241063c80d90982f61acf3af54ca07391c3cf945845e0b8a29af9",
+  "ui_source_path": "ui/litellm-dashboard/src",
+  "replacements": 8140,
+  "staticReplacements": 8140,
+  "nativeReplacements": 0,
+  "files": [
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/access-groups/_components/AccessGroupsDetailsPage.tsx",
+      "sha256": "7f58b41fdc2b4ef468d6c814a496b493b03cb2308fcd1da04632ab9edefebbd6"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/access-groups/_components/AccessGroupsModal/AccessGroupBaseForm.tsx",
+      "sha256": "07a9c787174d97100106d37fd6bb3d1cb5371b16a4e36193fde3de9d8226d739"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/access-groups/_components/AccessGroupsModal/AccessGroupEditModal.tsx",
+      "sha256": "c3c9e15b6d139166be9631a9810e6b847b921313f93327ab204d83d9c4024997"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/access-groups/_components/AccessGroupsPage.tsx",
+      "sha256": "82a851077b4a666e7faf5bc7a6b245a35706a757ee7f2249df541f4e96b3c9b0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/access-groups/_components/AccessGroupsTable.tsx",
+      "sha256": "7df22d7ab540bc75a8e1f4e933ad8fba192047bb703baca52dedf5a426144e5a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/access-groups/_components/AccessGroupsTableColumns.tsx",
+      "sha256": "bcd530135418b0dcea982df708540f23b09541aace7bbf70813f73ac0c92ee00"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/access-groups/_components/access-group-create/AccessGroupCreateDialog.tsx",
+      "sha256": "7c97c17ea9432e1cb808de5aec87e40097ba238b42bccb8cf1cf45ea4d925627"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/admin-panel/_components/AdminPanel.tsx",
+      "sha256": "56299a160ea7d13fe410df25347c46186692055e81e78ff25c153eff16d55ca4"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/AgentIdentityDetails.tsx",
+      "sha256": "6d6e57de0a586b415e9716d872a6d7000e43814c6dcaa44d19a9e1254684f039"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/AgentIdentityFields.tsx",
+      "sha256": "860594c2eb40e0850979b0ffd225b72b6147a640b35b93104dc5764ab910c7f3"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/AgentKillSwitchDangerZone.tsx",
+      "sha256": "60e5519c0633c7196ad725eb8489921f74f7133a4c88753da667ae8c8ea6df45"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/AgentsPanel.tsx",
+      "sha256": "2260cd1f4154e54c621da0c94ac96d8811308a12f1a263df472954d10d925b05"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/AgentsTable.tsx",
+      "sha256": "f98818db4731815949e0efdf33b90db8dadd7a947c8cfdaf7367e8bb5c3e4581"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/AgentsTableColumns.tsx",
+      "sha256": "7bd6ec01578ebcc0d7ecc959b910a37ba032639d18cfdb862bb07f853dab052c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/KillSwitchFormFields.tsx",
+      "sha256": "c0fa3575dcb918164aa90a47fe400002978c21fd2a8beeafe9fa564f741a36ee"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/add_agent_form.tsx",
+      "sha256": "da9a846c75b0fb80f13b851e4a61acd0bc5c4a582afe6692430afed670d9564e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/agent_card_discovery.tsx",
+      "sha256": "29666a0579696162587476dd174912385ce5478d446ea6abe97ef29fb82fb5c8"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/agent_cost_view.tsx",
+      "sha256": "2e26ddc1d90ab78ab3bbec4e0d77ca879be9dcb50025f2379172a3e1dc4baf95"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/agent_form_fields.tsx",
+      "sha256": "41fd41e06e6e16bce8faaaa17e83594f6608cbeda0fb0abc4cbb42d2ca99e9d2"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/agent_info.tsx",
+      "sha256": "f5577cddfa3766767959d54b12633b84e7fd36d6279e1321744c227f0eb1955f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/agent_virtual_keys.tsx",
+      "sha256": "9ccbc96bc83a6b4a40507ad2ae1b4ddaf86b91edf43ecb908a932916255afc4f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/dynamic_agent_form_fields.tsx",
+      "sha256": "a66d485e1a0b53bffcd0e670e748dc54ac00bfd9896c7e9ec65aa9343801d25e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/api-reference/_components/APIReferenceView.tsx",
+      "sha256": "b2e6c26ea5941ece8d41ab49b1449b24aed62e8dcc8beaf9b55d66f9aadf7928"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/api-reference/_components/DocLink.tsx",
+      "sha256": "423d350705040a254343796d2ae5e1e92f4ea751fb0d5278ff0abcdcf3d6ae78"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/budgets/_components/BudgetTable.tsx",
+      "sha256": "618d7cc5b7681d6fe5cce3e70ea1a8dbddc99865ccd32a545dd7bc2c07841679"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/budgets/_components/BudgetTableColumns.tsx",
+      "sha256": "6e43a632e5a07223c43a989b5988302e23bffaa50fb6ff45cbdf5232092543f8"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/budgets/_components/budget_modal.tsx",
+      "sha256": "95012d27ca213e0e90fda8900cdd9959bf4a2f2711d23ffe70511fe9df4872fa"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/budgets/_components/budget_panel.tsx",
+      "sha256": "42fb47d4b6e2321802da9ab617b600bea6a9a672ed7a229d610542505d417fac"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/budgets/_components/edit_budget_modal.tsx",
+      "sha256": "cf7a349a3e8da9bacd5f2c99f93eb18b9256f2209848d977651bdb7651e922e1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/caching/_components/ErrorDrilldown.tsx",
+      "sha256": "4ba47042e2f43ad5e83a78a038431b192fac2aff812e85ef79ee40f06afa46d0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/caching/_components/cache_dashboard.tsx",
+      "sha256": "d4dcc47af4f05ebb37477ed26bcc5f0252711ec9d5b62508403c8926b515003b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/caching/_components/cache_health.tsx",
+      "sha256": "abf57faab8556f1715d98374aa90336902a4dd26fe075dbb04e3bf7e806cb3e7"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/caching/_components/cache_settings/CacheFormField.tsx",
+      "sha256": "5a2f2089594cc35ebe534f546b24d73bdb32dbbe17b43bedc3071ec558aab819"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/caching/_components/cache_settings/RedisTypeSelector.tsx",
+      "sha256": "319a829a780e581069f9890bb5d1bad49d5009dfb0a47060654dbd11369cbb83"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/caching/_components/cache_settings/index.tsx",
+      "sha256": "0caca6139ae72c444a7bac9496a0823a4430db13131295496280caac3f1156f4"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/caching/_components/coordination_redis_settings/CoordinationRedisTypeSelector.tsx",
+      "sha256": "8c51058109a2e412d697d198dc117126297e348be482ab933f1a408e843696dd"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/caching/_components/coordination_redis_settings/index.tsx",
+      "sha256": "be400866111ad6a155eff31181d6602797b5dbf89e3b1b6e34c12dbde1e1a402"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/change-password/ChangePasswordForm.tsx",
+      "sha256": "c73b189c6c5f65da45e1bf14274922fbc8774ff971d6fa7f61e18922405ed842"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-optimization/_components/AutoRouterBenchmarksTab.tsx",
+      "sha256": "fb434e4defab51e0c516257b967b6df2c2cf07803f7a21a783ed3272cfbdcff6"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-optimization/_components/AutoRouterSummaryTable.tsx",
+      "sha256": "7632e09f612dcab6f86d84a6309132816fdf4d917b9e1688beaaf047fbaee3b4"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-optimization/_components/CacheLeakageCard.tsx",
+      "sha256": "1cd9f38138776b2fedf8452e8b4bad92d0b42ea15992a70267115ef610b2dcb1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-optimization/_components/CostOptimizationView.tsx",
+      "sha256": "dc6a78afb96875f12fb1174972c890564ff59b2df7a72e8da51a1f5e20848f8c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-optimization/_components/PromptCachingRequestsTable.tsx",
+      "sha256": "31ef5431f451282068efbe301cb4198157cb07a9305b9f8f016385f08d6a5a66"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-optimization/_components/PromptCachingTab.tsx",
+      "sha256": "66eb4913d6d4187a58233c703586fff4d851ab99915883174700d086c6154d35"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-optimization/_components/PromptCompressionTab.tsx",
+      "sha256": "0a3515980c3c03c72724754562adfec424b47371602b92673a1d1aeb0ae2e889"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-optimization/_components/ShadowEvalSection.tsx",
+      "sha256": "442f0c3d27fa30efe81c52de084b3a219bbe14f086a35dbe1b8055c2a75d215d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-optimization/_components/ShadowEvalStartForm.tsx",
+      "sha256": "8b04fdfff659a88e86c0fe91ab5a45b0f35cac63242208f634b1322ead096806"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-optimization/_components/TierTurnsChart.tsx",
+      "sha256": "20ae5600ebe89c37a70c467268bc0acb2e07c90ec9f6d9a772772d5ae3883a9b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-optimization/_components/UsageTab.tsx",
+      "sha256": "a3832bc6f3c8cb049e0033d90de33142c2423df636db47a1eb9f8e572fc8ed42"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-tracking/_components/add_margin_form.tsx",
+      "sha256": "c7768ecf5ef8c85f2519f3e3df7cbe82cec2f38da680c9f6daecb9af82f9c93b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-tracking/_components/add_provider_form.tsx",
+      "sha256": "42667254bbe2897341aecd195866bbaf339dee6a3f22671cd313bf4756171a16"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-tracking/_components/cost_tracking_settings.tsx",
+      "sha256": "f2feb16e110ae8431ff69df1692ab12d77fbd5bb6903984e98e56d57dac68797"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-tracking/_components/how_it_works.tsx",
+      "sha256": "939f38aa7a015aabea1d1d4651b9b4f6df3d3245575bb4626338bb6816323818"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-tracking/_components/pricing_calculator/index.tsx",
+      "sha256": "a446ce88ea21aaa737769410266e818aa3212d98881e7b8cef90901d9d09e619"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-tracking/_components/pricing_calculator/multi_cost_results.tsx",
+      "sha256": "0bdf2c56b409a45d3a5ea2b9f2b846dfaa47e57b99cb052668c7c00a86d37f36"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-tracking/_components/pricing_calculator/multi_export_dropdown.tsx",
+      "sha256": "111a6f234853353690261adfdfc250f742eefc0786375ff18e0947b9fe78aced"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-tracking/_components/provider_discount_table.tsx",
+      "sha256": "cec0a7106ec25d0a97238811e8def0d897d2793bd556160325cdf811f2590277"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-tracking/_components/provider_margin_table.tsx",
+      "sha256": "b11d97dfd89129369ff7201ff7c459c20cd3455ec6cf500be0ec271da0788682"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-tracking/_components/use_discount_config.ts",
+      "sha256": "03fed5b8d8af0107c8132066bf21a53a8591afbb059488ae4966d491407840d8"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-tracking/_components/use_margin_config.ts",
+      "sha256": "79ccb33f1484d27c48834a38b5b9fc271ae6555d91e76258857c21a000f69416"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/GuardrailFormField.tsx",
+      "sha256": "5fe257ba3a6d0a2d9e286cb550695b9171a887c270fe2e2976cb38bb9af02ec9"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/GuardrailModeDisplay.tsx",
+      "sha256": "f908f4f6c6ac73857f59c9b35ddac6ea1ea60f898c2def79c791bba2f3d25a1a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/GuardrailReadOnlyDetails.tsx",
+      "sha256": "d6c5950dffd661a0829d69dba3f11bf42356a1b498e46a13eb1ef83d986d6b49"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/GuardrailTestPanel.tsx",
+      "sha256": "8b250ddfa9a1f0623aa9aa22b393bf79714135b81504b5ab2dd5c808fcbf8df9"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/GuardrailTestPlayground.tsx",
+      "sha256": "c652871a67b6ab01b874e680d60c44fb226b34c6384508649f6de887f9ce1f4a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/GuardrailTestResults.tsx",
+      "sha256": "48799321b0a35dff2baa17400e7540aeaf347a7c3619fa8bb0e91bf4a304a849"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/GuardrailsPanel.tsx",
+      "sha256": "0d00b3a8d7f2006404c4575e823caf75cf2b31d83c839c13edbd08a25e854edf"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/StreamScopeFields.tsx",
+      "sha256": "12c0b7b62f31e09aaaf2b78868570efa4927bf7363c95387f7a239f536f790c0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/TeamGuardrailsTab.tsx",
+      "sha256": "f37c95bfdc76e35425b9b82ee64f0497f8251629d355665e23c4eefc844d8eab"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/add_guardrail_form.tsx",
+      "sha256": "c553410d183d3cb1f0758f138f7185297a3e98facc45b058aa3dd0ac9b3595d5"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/content_filter/CategoryTable.tsx",
+      "sha256": "6874375071930de1dfc54366e234818512cb2ce3cd294febafcc64bcc1011652"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/content_filter/CompetitorIntentConfiguration.tsx",
+      "sha256": "329ac98cc04b94dc5fc47e7ef68d16be73956c97c9efa23b116f6208c6ed933a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/content_filter/ContentCategoryConfiguration.tsx",
+      "sha256": "59c1c40544aba5bd306f0492d1eab20707b5559def2d83f5a8d76a99bac604de"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/content_filter/ContentFilterConfiguration.tsx",
+      "sha256": "7be7eb1e9a064411e26f59e0fd43dedbd059ac3498e6929700b7427c0bad6df2"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/content_filter/ContentFilterDisplay.tsx",
+      "sha256": "81d2fed6e8f94f950c1605036619a3ced6a37d90053b2d08040b608475ccdff9"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/content_filter/ContentFilterManager.tsx",
+      "sha256": "12ae8975c91d252f16459adc259bb4cf1616a7b1e5c32f23c832baff1d6d7acc"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/content_filter/CustomPatternModal.tsx",
+      "sha256": "7700e330235ab5d647cd7d0e8f0a64a878098792451e14a0ba1604a780304f7c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/content_filter/KeywordModal.tsx",
+      "sha256": "9c879744dcd46653f9cc5e6cdfac9cd8990b98ac37820a6035b8e540d0b0d2c4"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/content_filter/KeywordTable.tsx",
+      "sha256": "61a72447eb245a266575d7788bd26e616803a6c478e9e76716395116c490d1c3"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/content_filter/PatternModal.tsx",
+      "sha256": "7312c9ab05152368a27f0fbd6ab2a452f3f92b6ce38aa00c17cdb7c1c4b08395"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/content_filter/PatternTable.tsx",
+      "sha256": "9e0cf2fdb3877578e257afaf4c0e5b5c56182b6026418ff512b27845c41580e3"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/content_filter/TagsInput.tsx",
+      "sha256": "0f505b5efb7fdfbf07f15c716ae9df60025de064024419ab69d8cc4adfa49c94"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/custom_code/CustomCodeLoggingOnlyScope.tsx",
+      "sha256": "6119f0a19c313a1c398b81941dda9266f1bd2ede55e84f9d3b62d5e89991f8a1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/custom_code/CustomCodeModal.tsx",
+      "sha256": "650991994ff4238bd04f841bb2ef2b7c8756d631afdf348b5769da19930f036b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/decision_model/DecisionModelFields.tsx",
+      "sha256": "7c69d42bab2572b0875601ba7280d2e8a4e4ae5d85a2decbf8b039c82cf26401"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/decision_model/DecisionTestSection.tsx",
+      "sha256": "2dfa79509d7b942a955ae74d3b3cd94100269a6ea3c9d5990065b9296e17f2c8"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/guardrailTableColumns.tsx",
+      "sha256": "9e937a9234ac831165b9847e0d9971ff05c9a12750cc44b822429dd11fe9278e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/guardrail_garden.tsx",
+      "sha256": "206dc0d689be54eeeb22f8f8c9a96c9c147c561a01847189f3fc3e325d4c8346"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/guardrail_garden_card.tsx",
+      "sha256": "712752f24ffe454d6a276c2b5e68df9e47df9d77254b6560e354c140d4a69b70"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/guardrail_garden_detail.tsx",
+      "sha256": "c45a4502c82d2a6e2e8470e98c2c0d8a7e23aa744fb72b8030cd6b6aed1cdcad"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/guardrail_info.tsx",
+      "sha256": "32df905ad95c33371c086bc847d3e33d7fbce9e30f270dd1830c282e45e8e46f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/guardrail_optional_params.tsx",
+      "sha256": "49d457968fc2d169e7eff25ea5167fd3438bd4f90c3b432177a435cbef82a5ec"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/guardrail_provider_fields.tsx",
+      "sha256": "c3c89d39abe20d10df418eac3793ca347d5ebe20fda452ba1a12684b5d4a7fc1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/guardrail_table.tsx",
+      "sha256": "dc76f32079385d690e24edad06566d455acf4181465b1722be0ddfa4672d6481"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/llm_judge/LLMJudgeFields.tsx",
+      "sha256": "a31948113e2bf978abcc533b0714bd082f6f82272979f54b6a89b3be96a8c7e9"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/pii_components.tsx",
+      "sha256": "c2befafcec9cd910c339bbbd49ec295c20a55b74de127150dc51366adf688096"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/pii_configuration.tsx",
+      "sha256": "a8ad8b824596cd283b8cb45901767ebf23de1cd7b9dd913065e8162d60cc079e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/tool_permission/ToolPermissionRulesEditor.tsx",
+      "sha256": "009fc7063d6c9efeba927b763f23b4754a69a22ae2fb39bf44170b577554a6a8"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails-monitor/_components/EvaluationSettingsModal.tsx",
+      "sha256": "1e649edd90951a3da1aef4eccc5e7f241d2141ec20a160c64938a4c805a34b99"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails-monitor/_components/GuardrailDetail.tsx",
+      "sha256": "ee92dc9e23d44cbbe9160cf089403ac261c595f4120e07440da69566a0d5ae94"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails-monitor/_components/GuardrailUsageBreakdown.tsx",
+      "sha256": "2ad989bcd88c6e825b7faf84a1dd35ab088860e00ebb91b360e46b62f2d165d4"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails-monitor/_components/GuardrailsOverview.tsx",
+      "sha256": "12f8407e987a48cb2cae0e456fedc6e698e9cfb1c0522adac77615e280523fa5"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails-monitor/_components/ScoreChart.tsx",
+      "sha256": "464f9f05dd9ecb17e0741db8eb8618d0b564590c1d1ae6b5b5242ae6fa5cdfb3"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/home/_components/HomePage.tsx",
+      "sha256": "b467d9c719d65ebec50864742637a580905d8652bccd1395a3718f623fe21974"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/home/_components/UpdatesFeed.tsx",
+      "sha256": "039efbf617c02049e8b4456e9eeaf9acec85ac3b710ae04811f61963f55100d5"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/layout.tsx",
+      "sha256": "0c74b72603f94272bdbaecad344919761278e00779055b881e9597a51e81ebfd"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/logs/page.tsx",
+      "sha256": "aab54fb6e1b2f2a28b16a1385f5869a686846913ee4a7ebb17ccb3e58c080b3a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/AwsSigV4Fields.tsx",
+      "sha256": "49ecb1e7a36542c12faadbb364ba33f6f3a54248f4609288649291a37871ee9c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/CreateMCPServer.tsx",
+      "sha256": "535c5287de6219acfe02028e2b862f5d771151e2357ed3d4d9b6dc48500d72a1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/DcrBridgeToggle.tsx",
+      "sha256": "da1569ed1f5cc94d9be3b2350dac850418d63bb9319840c602448a7fbaca8647"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/EnvVarsSection.tsx",
+      "sha256": "b01a9549720a299f988738ebdb278e2e020cfa4adde3e39f2b31c6291f348fdc"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/IdJagFormFields.tsx",
+      "sha256": "404a5520981f763aeed4c7babee1eaa452ac5d98065afee1fbdcc4318923c4c8"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/ImportMCPServers.tsx",
+      "sha256": "d2b54d5f259d041384751e345b0c7bc6c4c33837515fb6bf45f5e0ac7e1831a3"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/MCPGatewaySessionsTab.tsx",
+      "sha256": "67818d2b216242cba346583a2e5d00b3d88537a5dda99cced84d06314015e88f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/MCPLogoSelector.tsx",
+      "sha256": "16766806f746dbcf1e55c38eb49c9750f050342afd1fd4aa60ef6fac4c7beaff"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/MCPNetworkSettings.tsx",
+      "sha256": "f978964a35665b62b30d8826a3bb2f865afae800ac3dcaaa209b310ec51f64e5"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/MCPPermissionManagement.tsx",
+      "sha256": "289b5cc8553b6a7f56d50d913120e21e6eeeeb52d634a9337918365ca322c26d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/MCPServerCard.tsx",
+      "sha256": "49f1e3ea8657f23bc3fc0bf2a5eec42338e62f7104e1c547f5adf0bd7e76d01f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/MCPServerUserCredentialsPanel.tsx",
+      "sha256": "d77ff623e67a588ae2387b2a40fa08a9b09c93f904ca46c59dd6e58fc5d8dc6e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/MCPSubmissionsTab.tsx",
+      "sha256": "d9e137605244b9001d75978811b94675dd453a2147c32f7b265cbe9af600a43b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/MCPToolsetTableColumns.tsx",
+      "sha256": "fceff3d6c3b4faf591b5e063933091f461cc374dfd1453b7b00dbe86c39bc6c1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/MCPToolsetsTab.tsx",
+      "sha256": "a0cf022d795fac66053a569b37b165457a020885e36500333821d8282174fff1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/McpFormTestHarness.tsx",
+      "sha256": "6e9a27b6733e64107b24815cfaf8b948bdfe606af253e1156ca2eda46c170444"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/OAuthFormFields.tsx",
+      "sha256": "afee31b7c16e92478868b848cbe65a93ef5c763808d965224522ce11a0227cca"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/OpenAPIFormSection.tsx",
+      "sha256": "3cee3d588fb5e6e5e29ef4fd29a32f14312ad17c18ba540d9fb7c6d5b949a5dd"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/OpenAPIQuickPicker.tsx",
+      "sha256": "ac62e8f34aac4d69d310ce3ff2ff015cccba9dc0a958e467a2b5cc90dc190dd5"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/OpenApiByokFields.tsx",
+      "sha256": "605422dc34eb854d0ddb04e4e79681699d1430c9b49e89f63ee0f1e63a50329b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/PassthroughAuthorizeSection.tsx",
+      "sha256": "690fa6b1630299a5834f50b9f952e4b7e836a5228bbd42b7b2cdf4d3fa5c588e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/StdioAvailability.tsx",
+      "sha256": "fc8bd24ed97f2e0726c5fdd77d6ae5c050401e471ccfdc941888f53771b626ef"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/StdioConfiguration.tsx",
+      "sha256": "7741eb08630ee52283ba9585716c3d600966188b430b63471f6637fb487f8abe"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/TokenEndpointAuthMethodField.tsx",
+      "sha256": "c94c23445b5a735038254c0790c1e1125a60e7e1922598c38da53e6e1df7d532"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/TokenExchangeFormFields.tsx",
+      "sha256": "c4ce02b5ca4abc2614d16239fcfaea5cca8a0813cd3a0d80081b9b8a40a8803d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/ToolArgumentsForm.tsx",
+      "sha256": "a1045cd1440562b8ddf2cea5ea30a3933325a43b1a16f636047909abbc01967e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/ToolTestPanel.tsx",
+      "sha256": "e5d0f118d20c692c1440ef47f7098e1a8e0b2fdcf9be00f5075d1f8aaf81fea9"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/TruePassthroughWarning.tsx",
+      "sha256": "671129f3462be04d5656078a557d26825e54d983d0d2906dab8fc456faff3272"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/UpstreamTokenHeaderField.tsx",
+      "sha256": "e91292d59bc556313a52c053e61ef6e39fe7698555345739a15b538a6153e2a6"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/UserEnvVarsModal.tsx",
+      "sha256": "84314435113375f61bce00fe4b6f72826ee0f9d15e777bc2e8c8b0649746373f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/mcp_connect.tsx",
+      "sha256": "d1a7a99a83f08650d1c13fa210fe401cd4ba05f9b308fae2e4d5486692c3986e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/mcp_connection_status.tsx",
+      "sha256": "5469341e1c4957f3151189404969f67077ad764e8ae188cbd194f39dd6b8f302"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/mcp_discovery.tsx",
+      "sha256": "c94d329671866c93dddafbe1db987fc734067d340c623d6b09cd86d1d6df8f72"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/mcp_server_cost_config.tsx",
+      "sha256": "20ce6e2db4f4d433388a2457eed4a03947eee028e75e51052ffc5a1048d3026e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/mcp_server_cost_display.tsx",
+      "sha256": "e62227894384a7d654cc331a48920610726c4aa9d87f9b5964f5c998e675d0ff"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/mcp_server_edit.tsx",
+      "sha256": "ad7abb38c7344dc3169af1c25a8cb4a0f3308c6c6bef6e62daace8b76ba385ce"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/mcp_server_view.tsx",
+      "sha256": "1f8b3ed31d92f0ccc8bcedd702b949f9a54e88c49d4b2de438d2f7bc0218a97d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/mcp_servers.tsx",
+      "sha256": "4017d6a055b328905e8251fe57af39f748be6980c82a0faf7d6b6cea1c669cac"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/mcp_tool_configuration.tsx",
+      "sha256": "15c1c4c6b4a49e83f8d9b20ebdcd3cc7a28c9c13fe1fd1b76ae88f60bfd939ee"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/mcp_tools.tsx",
+      "sha256": "f4371eefbb51061e9956132a85a5cf0142768a38cc5264e3343ff440034db5b0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/memory/_components/MemoryDetailDrawer.tsx",
+      "sha256": "d1773add38220385a33cd293addec0efaf083ff50ff96f82d8d7207efc83d4cc"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/memory/_components/MemoryEditModal.tsx",
+      "sha256": "94ba035d556e0e8a1e57fc0e68ca39d42ad6ce3f9829999e0396ee2ae8fdee2a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/memory/_components/MemoryTable.tsx",
+      "sha256": "6dc9c3a555106cbd5dc63d9eff47d447de3a4d931806450d30b71370a15c57c8"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/memory/_components/MemoryTableColumns.tsx",
+      "sha256": "a2d98f27c8c3da542775bfa7eb2d468b6c87854d8880820c684cd8cc713c332c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/memory/_components/MemoryView.tsx",
+      "sha256": "33563192044d4100eff205afa931c92d60d8a38c25e7319fe2773528096645b9"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/model-insights/_components/ModelInsightsView.tsx",
+      "sha256": "327a6471353a42dba815f2131fa8b49eb0131e0d870eee5f66b5150ea649c77e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/models-and-endpoints/components/AccessGroupBudgetColumns.tsx",
+      "sha256": "26eb60128ed984e6745035ddf13e5b4f84130051f176a25635b8db645c7c08db"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/models-and-endpoints/components/AccessGroupBudgetModal.tsx",
+      "sha256": "4169cb24ccd9aa45f9053b3aa1227d1aebbc81549a6d64326f1a0f58eb71691c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/models-and-endpoints/components/AllModelsTab.tsx",
+      "sha256": "7ec781a01b342d4617fbc39c3dae364cf0f834e400f16349e3a0f44276afa1d0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/models-and-endpoints/components/AllModelsTable.tsx",
+      "sha256": "ee1022d321527c9c81aa764a20b6325ef347489c4f5e48263127bf9fb3d939f4"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/models-and-endpoints/components/AutoRouters/AutoRoutersPanel.tsx",
+      "sha256": "5bb032f3bd848210cb1ec7b323fd82a934c2e4a41ec40e84b2e94e1cb5fe42f3"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/models-and-endpoints/components/AutoRouters/AutoRoutersTable.tsx",
+      "sha256": "68fa66721cb45c11370d5e260af2ee72695bdf29b37c4c18443dcdb9b9e3598e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/models-and-endpoints/components/AutoRouters/AutoRoutersTableColumns.tsx",
+      "sha256": "e8490189403e5151dc34a3f75e212c30d942402477ef91798e3812e88894c9e1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/models-and-endpoints/components/ModelRetrySettingsTab.tsx",
+      "sha256": "2e2396cf2042fad10762c66bda8a4c1d037d1a2db301e90991a997812be68732"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/models-and-endpoints/components/ModelsTableColumns.tsx",
+      "sha256": "69efeb96af6b545215cf72ff2b7ad615b9f7a74a6e72d7dfd537f83131635b18"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/models-and-endpoints/components/PriceDataManagementTab.tsx",
+      "sha256": "f25bdd01c47f7ad964c0903601bd021a8e1e4d5d2a20c741f281789498e02e27"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/models-and-endpoints/page.tsx",
+      "sha256": "04ad69e374cba1ff83e9e23087e0bd19cc313ee0d76159228328fba71ba3d720"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/models-and-endpoints/panels/AccessGroupBudgetsPanel.tsx",
+      "sha256": "c3899d0b0bc99b309bc5cecfe9345f0a8765c2094e973c0f1d5205ce97a65cc0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/models-and-endpoints/panels/ModelRetrySettingsPanel.tsx",
+      "sha256": "9d1c7d8e1c570a439416ddc5943cd802e960b8fa597ce58a6cfd9fe4faebe488"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/old-usage/_components/usage.tsx",
+      "sha256": "3af3568f062c73d8dc7c878e6b509872265a73efcc8c06dcf0cf87ab20bd7c10"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/organizations/OrganizationFilters.tsx",
+      "sha256": "289d73d722956529ea2c0750ef06ccc4efae0505a3edf07f3d6a8bc6ceb4e91f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/organizations/_components/OrganizationsPanel.tsx",
+      "sha256": "e123bb797c8a4a82e7de112728b2d3e97f6080fdec539df53d849e43b862d042"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/organizations/_components/OrganizationsTable.tsx",
+      "sha256": "760961d0268ab35f0df81abe9878f1e9c11c0465c533e279da3779b3f8f6356d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/organizations/_components/OrganizationsTableColumns.tsx",
+      "sha256": "cb1b3a49576fcf70b9aa2d13d065642bb156ad2cc12aae1fb75b8e9862477f2f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/A2AMetrics.tsx",
+      "sha256": "70179696674cd332d71bb25c88d7ce590c2492d9a466184b0c859b76adc5cc1c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/AdditionalModelSettings.tsx",
+      "sha256": "debd230101d343527b3c612c5be9bbf508d1908765d964ab18137b9453b7ebfa"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/AgentBuilderView.tsx",
+      "sha256": "14bbb71a85c8ad6d2645ba4fd4b583618b176a2c19674e44898eeca2687fb881"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/AudioRenderer.tsx",
+      "sha256": "6423f58b30462966af2c495775e6b243bdffd8b86dcf357c0758d1a070258f30"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/ChatComposer.tsx",
+      "sha256": "b6c5fbf1d900f8311001f1c478da1cb2aeb2604cc00efb8aebe50d1e8cf424ad"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/ChatImageRenderer.tsx",
+      "sha256": "d6bb4c892b963dfae2d32a328be6747ae3725bf7b07c23497a1e22a2373634e6"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/ChatImageUpload.tsx",
+      "sha256": "39b6150727852dc93d99b968deccd93c3071af4baf3c4496b826337a5f0da627"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/ChatMessageBubble.tsx",
+      "sha256": "3aad6d65f95e53604ef1460aaec1089cbf4c06c328ed32d110887fa5050d97de"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/ChatUI.tsx",
+      "sha256": "e4125f47e5d01d55675773ec7c0577b686ce31eb688f643430ac388ff2886020"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/CodeInterpreterOutput.tsx",
+      "sha256": "f19ab7a415337217171f1f86565acf58082f1f99d3622cf9da9ae5051a43eb98"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/CodeInterpreterTool.tsx",
+      "sha256": "788d387fc998de7fc421f2aaad6b04026a207d3ee007c95d00d79b49db572f89"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/EndpointSelector.tsx",
+      "sha256": "b3cde950f6b0bebf60ac03743fb592b8313cdf06b79de0ad0584e8f1e6afb720"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/FilePreviewCard.tsx",
+      "sha256": "e1855059363c4f0492c45f02e958a37b3537f5c1356d09436d03cd99c6fc3359"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/RealtimePlayground.tsx",
+      "sha256": "a7762dacae918be7fbe3a05dbd35e81840988c53b6e615439497db087dfa56fd"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/ResponsesImageRenderer.tsx",
+      "sha256": "5bf97f6c6c1d0b4273a33435d1eb9e48166f5ed5f7ace7d1a6fa309c29b1e088"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/ResponsesImageUpload.tsx",
+      "sha256": "62a0bbb24f7889701d42805cb3766303d7d6c3031923d76a9dc0706d5bc4f369"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/SearchResultsDisplay.tsx",
+      "sha256": "a8559170e3771d94ee2f67f0d2fa82faa58c1724c4c85b3ecbf6db1a5537e51c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/SessionManagement.tsx",
+      "sha256": "023380d2548341074bb82a57ffd2e908e789da5c96b103b68d2ea2c71b544d5f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/compareUI/CompareUI.tsx",
+      "sha256": "7157c6d91a8a7b492ddabacc93875c240cd1c44c7280a7c24caa92cc19a4ad80"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/compareUI/components/ComparisonPanel.tsx",
+      "sha256": "de31b8666c669ae59fbe46eeb0aeb24c111bc8f6e603a4790bbea5915ff00a95"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/compareUI/components/MessageDisplay.tsx",
+      "sha256": "3b9b58708840fb2c1efd0bdd3aa5454fccae60b2cb5bb492ef3611ac85fb5bad"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/compareUI/components/MessageInput.tsx",
+      "sha256": "c331ae909d22e64aaf892dcec50645bcc9becb14ef14a496377fdd76b63aa04c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/complianceUI/ComplianceUI.tsx",
+      "sha256": "fabd1ac3d5bbec4bfefd939666485d195c72383f7ab7ae41a5faae761c67785c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/systemOneUI/CurlPreview.tsx",
+      "sha256": "1d6369d8ee70817c020dd55e38aae704a5be0a56cd53993927d2b761836d348a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/systemOneUI/DecisionFormControls.tsx",
+      "sha256": "8f48a5ff4ca3b276d9b8ec14476f47a107a4db48ac9e43c65e4738a90862c4c5"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/systemOneUI/OpenAIDecisionsForm.tsx",
+      "sha256": "63deae220ae4631e72cf6399bccc61391a87af46e1b4c264743ec8c8a5d97470"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/systemOneUI/ResponseView.tsx",
+      "sha256": "960738ab8e9bde86690ac1aed8e13de8b61faefa1ca6e4b6729ceabc9864634b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/systemOneUI/SystemOneForm.tsx",
+      "sha256": "414b60e2f56f08f5b6a424f91ac0eb449881daba7c5e3f3f196f868656922c51"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/systemOneUI/SystemOneUI.tsx",
+      "sha256": "f629733bb5927160f5c47c8b26d93a3379a59ba667474d5798a47ebcf5455a1f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/systemOneUI/ValidationFeedback.tsx",
+      "sha256": "0cf8e00cf370d08e74387dab6696ec361f733614327c7ebf4b7faa7da19a5d85"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/llm_calls/audio_transcriptions.tsx",
+      "sha256": "dea6dbd7eeb6f2ade0b28c02d046c84117937a36a1a51628fe5510a8d5296c79"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/page.tsx",
+      "sha256": "595bf00b23c3c00b0e56af845ab88e754cf7f0a597f6d2f8c8cf1e03e47a5d7d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/AttachmentTable.tsx",
+      "sha256": "9363a6509709ca1c69428209232da10e082a7f7327792abe0c186b445c955014"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/AttachmentTableColumns.tsx",
+      "sha256": "2c02f8b4c0a8392982243b3438cc6c36a97e5c39a32acd2ddb4c074c9e8ff38f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/PolicyTable.tsx",
+      "sha256": "b880e8fa53a71ba6aad66d002680957a872d9f7ec9c9ee5f31b226ca48c2d69c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/PolicyTableColumns.tsx",
+      "sha256": "dfbcb24f7e71819abce87545753cd11c1245a559b395a9a1cd77770af096229f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/add_attachment_form.tsx",
+      "sha256": "658b877fe1e9b50dffa8f90433dbe2ee4a665c7b425105898fab0c7fd5c2a3a8"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/add_policy_form.tsx",
+      "sha256": "81c515169af7eea9778248cbfa9611284faee35900b231774581fedd132c4525"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/ai_suggestion_modal.tsx",
+      "sha256": "7a747602f5cb1ee2742fba6eeebc434b7a1b08b51a652e41cf6dccc35de7f05c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/guardrail_selection_modal.tsx",
+      "sha256": "83b4c69e7a239e044e11a3e101c6b99a5256fb9841cd210093ced53389c94d5b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/impact_popover.tsx",
+      "sha256": "154c12e507450adf83740db8bdf840031e33a2242b5e5694314bf211d9415ac4"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/impact_preview_alert.tsx",
+      "sha256": "0d12b823238ab41c8d1614bba022b61f89c9a46f162c1c5eb7a05a039b050bcc"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/index.tsx",
+      "sha256": "da5f1ed9bd70058c437ba61285aa536a858e3d70e2534fd4765fe8e5883016fe"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/pipeline_flow_builder.tsx",
+      "sha256": "add8c56a9614751e4500fa7964b5bc869dec98e7ac882c224eb1b892d3c00d12"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/policy_info.tsx",
+      "sha256": "7b047bdeed3d9aa959498af2487e5967e8bd2963281001e2636aa8d0fd921674"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/policy_templates.tsx",
+      "sha256": "079d2d61aae57caf270fbfbb7175506d221c4894655baa67c791c8b7ea5ce13d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/policy_test_panel.tsx",
+      "sha256": "769ccd3151181776aa82c66b5ccdbaf519f25adbd4b2f575e6f340389a2a7b0f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/template_parameter_modal.tsx",
+      "sha256": "6956f9cb1f5fbde240f9cecdcb0192c5adf47b9c1eaf4cbfd54cc0d39d59589b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/projects/_components/ProjectDetailsPage.tsx",
+      "sha256": "da361edea4aa09a6c77c2433b9c08ed1693cd7999f6b49e9414460400a7b71cb"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/projects/_components/ProjectKeysSection.tsx",
+      "sha256": "7edd6e89d21d511ca6b863f0cbc119b0574677e59eb28be1681885497a962cb0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/projects/_components/ProjectKeysTable.tsx",
+      "sha256": "9e14d63a96434d4724691ee8d550bb9b9065ca5b52b743f60c3040440f084d42"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/projects/_components/ProjectModals/CreateProjectModal.tsx",
+      "sha256": "d582d5b2353ba122c794655b72ec699ad83909404e1a02a0efeb98a01595638f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/projects/_components/ProjectModals/EditProjectModal.tsx",
+      "sha256": "a332db27c16591c83fc2eb0fdb457a8c515dafb68a5816f11a2821d740aeca6c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/projects/_components/ProjectModals/ProjectBaseForm.tsx",
+      "sha256": "bf23b4b33038024c4510c0e1a4d922a18518968c8053169d54e4bb0b3f432d35"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/projects/_components/ProjectsPage.tsx",
+      "sha256": "d9c0cb2c254951d1570010933bded58bd41517783f2065a5a8aeb47e8f265759"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/projects/_components/ProjectsTable.tsx",
+      "sha256": "9e8d8e9b25743ef7ea0666660f49ab6de29a5dcd21c8668574a319cd638e078e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/projects/_components/ProjectsTableColumns.tsx",
+      "sha256": "4e0eb3ad7d3d920c4aa7d29a854acd2b53bde03ee399be8963f527625c502f7b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/PromptTable.tsx",
+      "sha256": "0585552bad0e5758625e6c2ada173b21961c79aa494782aa68b36ea8b33566af"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/PromptTableColumns.tsx",
+      "sha256": "0c9be29a57a5da11708d0c91999031052d1365b9a5dd4bf5df3c9331440221fb"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/add_prompt_form.tsx",
+      "sha256": "435b5d9706e3c6dd70e0abbb856c72a81a5ba24a96b51ff4b7411322b6eb48a6"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/index.tsx",
+      "sha256": "c48750f7d36c1a947c5e2d367e754b6a4b16d721cf49b5c2dbc0d0901a4b46c3"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/DeveloperMessageCard.tsx",
+      "sha256": "ff2ac9ac5500914ee1509743858d5b1f67d294b439c7c9fdb4342aca83d6ff47"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/DotpromptViewTab.tsx",
+      "sha256": "73698efedb6c54af8c14df9c78c1a3f399ef6460aad8b4b4c6f82c21b1c10aaa"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/ModelConfigCard.tsx",
+      "sha256": "6edd5f16ca2e0ea98306270d633077b3f79eaec73b339370347ba1213cb50302"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/PromptCodeSnippets.tsx",
+      "sha256": "621647d712623f67a520187f495d36ba5a9eeb525565cf2e91c4db846aa4742f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/PromptEditorHeader.tsx",
+      "sha256": "6091a6d9320438d823a4b9da7f9f499975b4c0d3464750c99734a827d5ef6622"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/PromptMessagesCard.tsx",
+      "sha256": "8afd3b4c699ba62470d9ae26d4ce9e18703b578ab1dbde862e1869cbef83dd47"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/PublishModal.tsx",
+      "sha256": "7642dfdc9291b29f2f36356aa0f07f80e675bb2194d5d491449f28b1619278a0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/ToolsCard.tsx",
+      "sha256": "b5fce0ceb5f8e581462dbf488056a4ef9c80a0094404dd4771e94b10aba84410"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/VersionHistorySidePanel.tsx",
+      "sha256": "7c2ee09075d2d668afc52e70fdc6fa71fb216af33f11beb24a557a305a3006ba"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/conversation_panel/EmptyState.tsx",
+      "sha256": "8a390ea7880d50fdfc546f27414d6ea9a3d25bd17309a36b4aec333c3b6fc2cc"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/conversation_panel/MessageInput.tsx",
+      "sha256": "494c418f0e76b11f4d4b819d5ae0d3a0c5b8cc567f63d69247520728113f3f79"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/conversation_panel/MessageList.tsx",
+      "sha256": "ecaf6f291bd29d351dbbe70a7f5e3550e44bc8b844e40c43acf57f3554079e16"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/conversation_panel/VariableInput.tsx",
+      "sha256": "25aa004bad5206f2a576f137009fdf89429e464f0c23315d8015e73682fa3e32"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/conversation_panel/VariableWarning.tsx",
+      "sha256": "fd9246b338b7d9c9d2dc33af3ccffca59129e99570c6376c004cf59352e195eb"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/conversation_panel/index.tsx",
+      "sha256": "1f2d8a003e036d039b9d90568ce0d3e359d1040dfe7d00b6dc03cad75f6efd05"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/conversation_panel/useConversation.ts",
+      "sha256": "61f23c4fe2304d3cff8ecca9ed4a1b158352b53ba9da47c167143935db26ab19"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/index.tsx",
+      "sha256": "531a7e818cc92ae48c133ff3ad2b885a952366e9adb6b44eb2d82ebd9599a0e9"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_info.tsx",
+      "sha256": "f76f16d73b706d9f5da6525a0b71e4514b88c9a67e74df35c42b55690d9b4b94"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/tool_modal.tsx",
+      "sha256": "65ace6748e4a24f52db4510d9fb6fe0a0ae6559013c40afed1b1e3d90e606150"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/variable_textarea.tsx",
+      "sha256": "c13cc93b7e5f53afd014a42af692d1eeddeb5429a8db74b29ffc8430c50db846"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/router-settings/_components/general_settings.tsx",
+      "sha256": "1e4ac93cf92f39607eb695501b832494acd1ea5131c0619114cae5388f79afe9"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/search-tools/_components/CreateSearchTools.tsx",
+      "sha256": "da76358ed0eb47c1989649975c3d0e9101bfae58c659e9d9af2273f08643b225"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/search-tools/_components/SearchConnectionTest.tsx",
+      "sha256": "a2de5866b73b1f35164d60e6a11e68de7d634acafd2dcb249b227bdb919e33c5"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/search-tools/_components/SearchToolTable.tsx",
+      "sha256": "4397b8d7e42bdfc594349f280160ff22875c5657dee631889ce7bfddac928c9e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/search-tools/_components/SearchToolTableColumns.tsx",
+      "sha256": "7165fe2bf6db9e832a5e01f0ce1a8c662e14da6e4000cb995897752d66987cd6"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/search-tools/_components/SearchToolTester.tsx",
+      "sha256": "a9e32754a96afc8135d245f9c5e27b8774aa28e1a4670031e0e9a0427d932f00"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/search-tools/_components/SearchToolView.tsx",
+      "sha256": "224b0e5aa7cfb7612bd85804c2813c023626279048d42e47a9419ec8fd86dde2"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/search-tools/_components/SearchTools.tsx",
+      "sha256": "34196763e0dad40eaa7444586b21c50a3468361fddeef64b1331d12e0a506515"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/skills/_components/ClaudeCodePluginsPanel.tsx",
+      "sha256": "1671e1130f3aae3fe55595a8b63868fcdae161b06818d8ff352548fe22066192"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/skills/_components/PluginTable.tsx",
+      "sha256": "1dde245e927d7c43425f58faf9fe6b465e400f3237fa0d9a3d9fa35bacf235a7"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/skills/_components/PluginTableColumns.tsx",
+      "sha256": "18b2014a759c95c35c67b3aed1ae32b6d7c6281ea4532c302a6b1cba7a2c58e0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/skills/_components/add_plugin_form.tsx",
+      "sha256": "e74c3b8ee2e4636ce1ff78944ad2e2a36480265f01d59433c92cd8a137ea76f2"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/tag-management/_components/TagTable.tsx",
+      "sha256": "38f3ff9b601a518a40eec1769be4bf6ee934d024e5ed2d37f0852118269586d2"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/tag-management/_components/components/CreateTagModal.tsx",
+      "sha256": "28e0ac674bbc496311e95e6beff76be2f748e75887b0abda1bf282eb90563f80"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/tag-management/_components/index.tsx",
+      "sha256": "df125713d8f4c4bd8b29924f8bae5a9dff65084658d5e921d995d1d82e75e74b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/tag-management/_components/tagTableColumns.tsx",
+      "sha256": "229d31bff5cfce33937fb5172776a009e6a0164f34047b1a04f6931f645d0e9f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/tag-management/_components/tag_info.tsx",
+      "sha256": "0510914c978b7774318d8a121c1c254ac7f847e3e9ae3af51e851f5ce267073d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/telemetry/_components/TelemetryEnterpriseDialog.tsx",
+      "sha256": "b56b9e23f8be4ad46c8a005ef3d926f9199f37b740cdd7ac37ec41132e899e35"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/telemetry/_components/TelemetryEnvBanner.tsx",
+      "sha256": "a9c298f024037fda6fcb97c28100dfc88d5a399f0b8555642cdab16d8c2021a2"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/telemetry/_components/TelemetrySettingsPage.tsx",
+      "sha256": "dc673309f6c4dd0d20fc781f59ba4d1e4ce65cd17424a66d8182132d50ada134"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/transform-request/TransformRequestPanel.tsx",
+      "sha256": "1a4b205f5869dad61ad5aedea2d1fd73c79822d96052f43e78bcd01875b06a26"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/ui-theme/UIThemeSettings.tsx",
+      "sha256": "5a23bc0c13499dc8fc43fcc513a0065c31809b4e18e396679b9473ff0189d02a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/usage/_components/components/EndpointUsage/components/EndpointUsageBarChart.tsx",
+      "sha256": "0984d824be4a5ba2080f0fa5433d1706d382df9868f716b882ad55f9bf364648"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/usage/_components/components/EndpointUsage/components/EndpointUsageLineChart.tsx",
+      "sha256": "1fe5335dd649f43eff227634d6ea73c4f6fb8671f4b899a930346d98955fb776"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/usage/_components/components/EndpointUsage/components/EndpointUsageTable.tsx",
+      "sha256": "fb7d544b2a1a51a49ca2d8994a83db2f3db9df13fd9d48faa15ca2b70073d36c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/usage/_components/components/EntityUsage/EntityUsage.tsx",
+      "sha256": "874db4957fbefa0fa96cccffe3ec18a14eda058cb6ee3ec0a41ff76587343711"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/usage/_components/components/EntityUsage/SpendByProvider.tsx",
+      "sha256": "90c562a25f5272499994455ab75ed510a2bb9cecb19fcfb404f9bc8f8cba2322"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/usage/_components/components/EntityUsage/TeamUserSpendCard.tsx",
+      "sha256": "1428aefb5e57725f2fc3be8c5fefde91c82d13d129867f5404a6351867904cd1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/usage/_components/components/EntityUsage/TopModelView.tsx",
+      "sha256": "e610598b23a913e9e7b4ac262bd0b84b2590adb479f0382fe51bf32c653be699"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/usage/_components/components/UsageAIChatPanel.tsx",
+      "sha256": "5c394a9f2676494be0e756a725b81ab31881ee6074fd04b6e82bbf6cbcc3a96e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/usage/_components/components/UsagePageView.tsx",
+      "sha256": "e01c6697e9ad54328f40d860eb5c11bba9a2912046ce4fd3ce3e5e645ef687af"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/usage/_components/components/errors/ErrorsTab.tsx",
+      "sha256": "249bb5ca3c9ecedde99cc0f65ec2000bbc3635a69ce8335be421a50828e7b098"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/usage/_components/components/overview/BreakdownChart.tsx",
+      "sha256": "9389aec317c5c1da56ee4408908b8d6e1188b1d84e4d3b042769ef69fd897d1e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/usage/_components/components/overview/TopAgents.tsx",
+      "sha256": "19a45040618dc06609248cc215ae8bbb0f951f2fea00e717f964b040e96c79bc"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/usage/_components/components/overview/UsageOverview.tsx",
+      "sha256": "8266b8e28264f282de009e90ba30b19f256ccd96b6122660f894f1c374d7caa5"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/usage/_components/components/overview/UsageStatStrip.tsx",
+      "sha256": "ce80e924dc10985d8afe808d0682b4e062a6c8c1fc28eb2a843b166f1d427049"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/users/_components/BulkEditUsers.tsx",
+      "sha256": "1fed03dfb0d9a37b3309d2ff361052a1819705723cfed35e32085eaed9b4a04e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/users/_components/default-user-settings/DefaultUserSettingsForm.tsx",
+      "sha256": "90d0532ba5effddd2492cf53c38d86158ca18812c77b45d067dcdcfd754d348a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/users/_components/user_edit_view.tsx",
+      "sha256": "64093582f08d65a86bc53adecf7224f0d841797dfb8ae224ab860142d92f405d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/users/_components/view_users/UsersTable.tsx",
+      "sha256": "c1a86e1e902403cba359362db4b63cb5bbafe205fa6314b93cf96c52db826756"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/users/_components/view_users/UsersTableColumns.tsx",
+      "sha256": "b9dff6e130ecdd2120e05844fcc329571b4bb6eb143336dec86d967f53037e5d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/users/_components/view_users/user_info_view.tsx",
+      "sha256": "3d7b8ecdf518d71bf22b773a5810d1f5c4cc2be9a0f2ded0b52e6fecbb6006aa"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/users/_components/view_users.tsx",
+      "sha256": "a1b531590fb41fc4eaa53472e1df8744430c62ca25809d9dc7beb8cf63b78f01"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/CreateVectorStore.tsx",
+      "sha256": "cd092bdb0198cb58a32e0207b174e87b8fc2bc4b90e99545483bc519a9220322"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/DocumentsTable.tsx",
+      "sha256": "c233ae25c15b423e2e77cc1ba4ff5e77e1171f482f504455dc221ff419e4b9cb"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/DocumentsTableColumns.tsx",
+      "sha256": "fdd3cc9823a3fe97bc01ece8863c3241bd05f8daddcc9ee209a6ea7c85083aa4"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/IndexesTab.tsx",
+      "sha256": "d87e1c22176f5858666e11703e369b2984078e3848a6b183c8e8625684a87787"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/IndexesTable.tsx",
+      "sha256": "cc41d72229651eb9499a37ee6acc7990411eddbb2f31e205d19bdde57b8bee28"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/IndexesTableColumns.tsx",
+      "sha256": "a3b1d2450d8d38dd03fdd9dad4f89c8ee31e13f7683ff6a2dde2a16c06f7e77e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/S3VectorsConfig.tsx",
+      "sha256": "304f6a02f8a9b6eb7eda42dbc7c43a9e273c5b5329178a05d70b50e1a64ac682"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/TestVectorStoreTab.tsx",
+      "sha256": "c6ed463827c0a3038a11b23e205b180019b82f37304e9dbdeba28175d588ae59"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/VectorStoreForm.tsx",
+      "sha256": "8b05f3f1f8058283c521c2bf652c5956df1d7af26119f4eb5e6be67874064d65"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/VectorStoreTable.tsx",
+      "sha256": "579f50e5bf18a68e1e48ff6f618cd07a9d068061d4f31093a7c21170b072a3d9"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/VectorStoreTableColumns.tsx",
+      "sha256": "dbfb7f6631a5384e66f81caedc3645a611e8ec5bb05e161e8a420575657f1145"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/VectorStoreTester.tsx",
+      "sha256": "8729e45afc41c3b25d963489a40c36f7904379a36fee637511e58ba2aaf5dca1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/index.tsx",
+      "sha256": "284632068203adaa76a2340fbf72658d9df46d1a6b62f0a83b2575f3ebc55193"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/vector_store_info.tsx",
+      "sha256": "a7186001247248c57fd1bd061019def719cd099a17c7ca26cb579de7d9335554"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/workflows/WorkflowRuns.tsx",
+      "sha256": "9fc904f56a4a141a907fffadd42a88a7604d39691afe054df5d953649fa061dd"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/chat/page.tsx",
+      "sha256": "0c3e46bfce9e5ae5b33548207291fff1ce354bfda96864567a49abeeaea0b4ae"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/login/LoginPage.tsx",
+      "sha256": "1fa5209c6dfd14790ee920a65b45f6e804237ebcaaeff7198498c0fe5ef5adc0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/mcp/oauth/callback/page.tsx",
+      "sha256": "55d4e96493ea2810f45f1eedb0636315f2274eaadec9cdbfa145632b61bd2d9f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/model_hub/page.tsx",
+      "sha256": "ba454986f5eecd418e2f25a313be915239153880f1cf530c3cf8a9629b25adbc"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/model_hub_table/page.tsx",
+      "sha256": "e02205b4aa1a302b2b4710d7d9a5a91a4c8f1cb93b1cb3b0ee643edbd4d760fa"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/moyai/page.tsx",
+      "sha256": "05fd69b4e2da06eba72460f6d91224698f76fbdbb3e5ebc600e627587a6762fb"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/onboarding/OnboardingErrorView.tsx",
+      "sha256": "f984dc0065c73ee92551f06e0c301085ab10634565483832a8799a7b7e4f453d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/onboarding/OnboardingFormBody.tsx",
+      "sha256": "db8d048660f14b48f22444e194b6578bd90a688c56e721442fc20df534a2b911"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/onboarding/OnboardingLoadingView.tsx",
+      "sha256": "0fb3817c6d468067bb37a00c6fcc18e903c988feb0e07b68b9da6947e4602241"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/onboarding/page.tsx",
+      "sha256": "d80e2e2323cbd8bd2a85cde66fbbb7a55e30304f0d18ecb6781310dcd6f3d2ba"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/AIHub/AgentHubTableColumns.tsx",
+      "sha256": "30bd340147b5d6ff129e8669d1d4e6b880a95f1d05cf2f56655cb311bd874d46"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/AIHub/DecisionModelGarden.tsx",
+      "sha256": "f8df146cb1a284d57fb7ec714ef8489ddb1a9360fad59aafe1e51983381c281c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/AIHub/MCPHubTableColumns.tsx",
+      "sha256": "8592525ace02bdf089d624643592ea8fa0b047c3df2901fe231336c5e63aec63"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/AIHub/ModelHubTable.tsx",
+      "sha256": "6fe9a230a04b6cda3a34b92b989ec7d16a64efe8caceaddaef54cd5b2c062b2f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/AIHub/ModelHubTableColumns.tsx",
+      "sha256": "1366cdb2dfc9ee087687f32200865d55bdfd4a6748088b977dff7a9b6c513613"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/AIHub/SkillHubDashboard.tsx",
+      "sha256": "762952aab0f709a6cfca368c2bdc0d9a1029ba03ce80166814631997692f2c55"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/AIHub/SkillHubTableColumns.tsx",
+      "sha256": "2c0560472ef21c7930bd5103b9ee2b77c70cf15aa16f0afb4ad81c78a76dc3ae"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/AIHub/UsefulLinksManagement.tsx",
+      "sha256": "1553ff76b0f0b71e19ab6d97dddd9425f7eaae1ddbf60cd8cdb47cf45c88327b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/AIHub/forms/MakeAgentPublicForm.tsx",
+      "sha256": "395466193efa675952332fda4da69b44b4427a8daecfbe305d00c9281a71a125"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/AIHub/forms/MakeMCPPublicForm.tsx",
+      "sha256": "49c72ddd0f8cd973034a73ef9a6153798b2eaf5f2c6b7bd07ff1f6ac399f82cf"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/AIHub/forms/MakeModelPublicForm.tsx",
+      "sha256": "1fd0b4ccab07e7b8ed733c2243e64c259cbf33d80dcc1fb425f4601fa4631dc0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/BetaBadge.tsx",
+      "sha256": "66900c828937b6249cc06222f3661f799f79924db9a9a29d2932e003a77418a2"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/CloudZeroCostTracking/CloudZeroCostTracking.tsx",
+      "sha256": "e7a27749bbf69e0b89c0852b81892f92b3fa94cee9d4ccca8326952a8488933c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/CloudZeroCostTracking/CloudZeroCreateModal.tsx",
+      "sha256": "d2a81bba3b52f08574203ee1b78faf7f24e1bb84fbf96ef1e2bb8597e89405c9"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/CloudZeroCostTracking/CloudZeroEmptyPlaceholder.tsx",
+      "sha256": "03ea10215188b135de6590d5f146396645ac0def39cc345faa83f673dbfdbfdb"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/CloudZeroCostTracking/CloudZeroFormControls.tsx",
+      "sha256": "8dd8ca1b434aadd2dcb101531597bace2b850a5f4ae6e942bd71eb46cffb020a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/CloudZeroCostTracking/CloudZeroIntegrationSettings.tsx",
+      "sha256": "3545160de8eaa059812d48eae5f73958960afe93608ca9880b3f7c3786bd7188"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/CloudZeroCostTracking/CloudZeroUpdateModal.tsx",
+      "sha256": "b39f924c22cdc24d10db0793765117c276a25c11025f609150658ae463171480"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/CodeBlock.tsx",
+      "sha256": "403232c1cd542211772b1bab208ac17dbc92cc7d3fff7bcc60bc73a0e9191188"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/CommandPalette/CommandPalette.tsx",
+      "sha256": "2ae426851a466298258f9517fd1180da5d22043af6489aed58194c160439d66c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/CommandPalette/CommandPaletteHint.tsx",
+      "sha256": "7965c5662e8d306249bd1c2ed405a0c8fb68d257cd6b52ffdd0d86685ae40b6e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/CommandPalette/CommandPaletteTrigger.tsx",
+      "sha256": "713858fdc87939b535d9460548b0e4e30ff2e385239b3dbb9cc8f4bd8b1dcc16"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/CreateUserButton.tsx",
+      "sha256": "dc59250d92cb7498cda45a490b55526d4b4093b6e1c0561392ff69c4cf2ceabd"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/DashboardHeader.tsx",
+      "sha256": "af92ee4e509d6729f7a2e1f4969d54e8a51f41e906739698614d26e32e20e88d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/DeletedKeysPage/DeletedKeysPage.tsx",
+      "sha256": "421b353ab7226ef0b150d5d9d1e0afd1fbcb796eadf0244af82536d1669e5663"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/DeletedKeysPage/DeletedKeysTable/DeletedKeysTable.tsx",
+      "sha256": "b31bde67b60941d5bc9f93fab02ff26d06af490dd699d5e40ec12980a7d1ac45"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/DeletedKeysPage/DeletedKeysTable/DeletedKeysTableColumns.tsx",
+      "sha256": "7edc516abb0e276283228ad15e571cc3e0e76571b922cf0728beaa843c0724be"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/DeletedTeamsPage/DeletedTeamsPage.tsx",
+      "sha256": "0e49d1145c8067112fbae1b01197fc49c70c4214a711be4746328ce4e9c03351"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/DeletedTeamsPage/DeletedTeamsTable/DeletedTeamsTable.tsx",
+      "sha256": "be2ace34eca4e2862218224c1624c1384ec14cc7df250540605d809f635af8f3"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/DeletedTeamsPage/DeletedTeamsTable/DeletedTeamsTableColumns.tsx",
+      "sha256": "6dc7aeeb69563b0e99553c70b600494dd2969a1a9064ead12d38cd2d888365f7"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/DeploymentHealth/DeploymentHealth.tsx",
+      "sha256": "ef829d71dbbee5f40222753230272ce528fa459a64b3b0a11c9d8b8aace085cb"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/DeploymentHealth/DeploymentHealthPanel.tsx",
+      "sha256": "ede3ce399e89b00e98abedec24e1c7b52eed376ed6f8a8bc0faabc0864d9eab4"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/DeploymentHealth/DeploymentWarningContent.tsx",
+      "sha256": "fa6f6d39987d0690d9091a638487cb36a47205bb46ac09758a2841ae7bb3fb1b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/DeprecationBanner.tsx",
+      "sha256": "418edbf197cba43aacfb891b3a961b58fa2522dfd3a7b8e1d7bd713ac6f5ae32"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/EntityUsageExport/EntityUsageExportModal.tsx",
+      "sha256": "3e24bab6893f4c438a63bcfca97c45816ff4dc90562a2a18c0043c219d7c8a6b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/EntityUsageExport/ExportFormatSelector.tsx",
+      "sha256": "46cc6371c247a6b24e48696f3ae78ce1ba97823098a0200099cc4c5a9d4775dd"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/EntityUsageExport/ExportTypeSelector.tsx",
+      "sha256": "6d95ccaa649fbdcedea7603c043f3e292ce170651b1944c5c42f63b532969610"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/EntityUsageExport/UsageExportHeader.tsx",
+      "sha256": "16ee404b76386774ed76e2b8e0d945308e905d80cb3ccdc39f50568407f8aefa"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/GuardrailSettingsView.tsx",
+      "sha256": "2f60f78a0afaa83ec1974916e9b97a83c9424c7705d4ac832e1f85aa3cf73086"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/GuardrailsMonitor/CalcPopover.tsx",
+      "sha256": "d60c3272fb5801e492f24cade399e9d047b6c89e51e8cc3a75430b2585325e33"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/GuardrailsMonitor/LogViewer.tsx",
+      "sha256": "86534de7438265c26789015dd8f28a51a6bf77c4ae1373f4f6bd4413b6f44c2f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/GuardrailsMonitor/UnpricedNote.tsx",
+      "sha256": "3456aac03ddb99708d4fecbe6d6d0af4c521192dfa223a70e6f063c6277abf2b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/MSTeamsSettings.tsx",
+      "sha256": "b04088a10fa6d83c73e95bf34998c2d19f7b21c082c8bfc90005d299f60b1a85"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/ModelInfoEditForm.tsx",
+      "sha256": "12524b1bdc17442d49db6a028368145b70378e9c9e0193c75df2a15f6070811f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/ModelSelect/ModelSelect.tsx",
+      "sha256": "eb83134d7b6ebef69c7ef7fb860060d99eb0abf243419c853f208ea63383e18b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Navbar/BlogDropdown/BlogDropdown.tsx",
+      "sha256": "e48948bb88757d431e284d557c6d92ea9cf3302ddf38bf4a53ad18aa816a6463"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Navbar/CommunityEngagementButtons/CommunityEngagementButtons.tsx",
+      "sha256": "ae58851a844df4ae08b21b98939873b030674f3c186a0c114978a4b8fcf0c41c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Navbar/DocsLink/DocsLink.tsx",
+      "sha256": "986b464dc98b82dae1c5c6a0a6d9169b0bbee43fdfebaaf71ae62c58941875fe"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Navbar/NotificationsBell/NotificationsBell.tsx",
+      "sha256": "60ef19eb306c39fb3180151dc24b3584f3e4bf278b47248499fee83455d21638"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Navbar/UserDropdown/UserDropdown.tsx",
+      "sha256": "1d541d7226c16df5eda47e5d26d4c65cedf3ec6cbcbee82cb0445854a4a4935b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Navbar/ViewSwitcher.tsx",
+      "sha256": "4928c1f032d117dcc1819a07a6e5d84913db6e4d34161ffda17ff35ca4a67cc2"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Navbar/WorkerDropdown/WorkerDropdown.tsx",
+      "sha256": "8d69b6d3639d341635cdeaeedc2dd100a7f59fd0c0a1aa4dc9d6d23ef2e84279"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/PassThroughSettings/PassThroughEndpointsTable.tsx",
+      "sha256": "fba509887676b0d490170047a619b334bf0f112a04c74b4df96745c92267a69d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/PassThroughSettings/PassThroughEndpointsTableColumns.tsx",
+      "sha256": "026b5d65a9d9202bed458ad3f39fac4f2237313d474fa089b63fa9f78c93e54c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/PassThroughSettings/PassThroughSettings.tsx",
+      "sha256": "5ca13357d4eabc87d1a134d69d8e57a19e3f710043bdac9f006fee0b1c19a542"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/PublicModelHubTableColumns.tsx",
+      "sha256": "da66f3cca959e281d5dfe467e983c49da9ff6aa259945497994ad3c98a2b19ae"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/SCIM.tsx",
+      "sha256": "cd567e1558334c14be153d91c88d90427bea4aa876450c94915b7c1bd1626e7a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/SSOModals.tsx",
+      "sha256": "b12f0f1e704bb147ee7c6d8d4dd87d2ca493b378b8141f399da0086e63d15ecd"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/CyberArk/CyberArk.tsx",
+      "sha256": "e09585af681c654e7c9e7f0d88c3ebe8c12b45bcbfa1c57501e77968b3e6d7b6"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/CyberArk/CyberArkEmptyPlaceholder.tsx",
+      "sha256": "f4f9253841a4b6a5c13fd523c6a5d89b0bda15d0b56dcda05878bbf974ad1f94"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/CyberArk/EditCyberArkModal.tsx",
+      "sha256": "66ba57bb3b35cbee2e288073ed8dbbb034ecebec9e1d8bb04c66823046f52dd0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/HashicorpVault/EditHashicorpVaultModal.tsx",
+      "sha256": "eed9e93c96ad72b914b746426865364fa14a0824cd3e1cb4da11f668cadece65"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/HashicorpVault/HashicorpVault.tsx",
+      "sha256": "5b349e33ee522ba3c81f8f8df81856a82e76ff4dea02b91da41cd8f213f3b026"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/HashicorpVault/HashicorpVaultEmptyPlaceholder.tsx",
+      "sha256": "261344d32d021a9794175278db7e0feef495a20cb75667cf2cac913ed27b2c4b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/LoggingSettings/LoggingSettings.tsx",
+      "sha256": "b1177de3d7a6a46b74f36099924b65028c6d10ecd8c40fd813b081dc5dd1a129"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/MCPSemanticFilterSettings/MCPSemanticFilterSettings.tsx",
+      "sha256": "0aef06d139cd71b85436d61eedbc45ac5dbb9690bed5864fae602e2054530c90"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/MCPSemanticFilterSettings/MCPSemanticFilterTestPanel.tsx",
+      "sha256": "c02c42945a28627c6b1b41c75142bc749e2acc3b7a4b1e5f2581eaabc180167a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/MCPSemanticFilterSettings/semanticFilterTestUtils.ts",
+      "sha256": "3590d41f853382b271c7938032b448611db5429a7d50cb817edf814df83d00a4"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/MCPToolSearchSettings/MCPToolSearchSettings.tsx",
+      "sha256": "60ad89c634f74399163081709bc2dc0f307a7ec91b3a8d5de76ffd39f9e43df2"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/PluginSettings/PluginSettings.tsx",
+      "sha256": "ec16be596ffd79cf1236237bc78363ef91e2876df8e5479afa279486a7a8c4ea"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/SSOSettings/Modals/AddSSOSettingsModal.tsx",
+      "sha256": "39629b5856ce7721825bf40ecc913e9a11b41bdc70445fcf0781fa1013b45e41"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/SSOSettings/Modals/BaseSSOSettingsForm.tsx",
+      "sha256": "96801ca1b590cec4b79fce37276f688e33d5b80b7d22f33d1406729579916d18"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/SSOSettings/Modals/DeleteSSOSettingsModal.tsx",
+      "sha256": "5d46d02dce3cb5fe79731b50f3241a84ced7d72ec803241ea3c16bc461f63ca0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/SSOSettings/Modals/EditSSOSettingsModal.tsx",
+      "sha256": "1a1f1da246a2129c25c2a567a12675507092f3ef6f6a55b26fe3b81db1fae2ea"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/SSOSettings/RedactableField.tsx",
+      "sha256": "af9ca8cd26c92d5e9d7e75f88d8ba3157536bcf36fd3a71021bd3d629def6f57"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/SSOSettings/RoleMappings.tsx",
+      "sha256": "da0e47f43d59af548d9adf6d0b0a971103ec4165fa73809aff84cada676fbb94"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/SSOSettings/SSOSettings.tsx",
+      "sha256": "003594795f4ee199b205621c1601864d7747e765b0bab7a4af32e02faf1a1f01"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/SSOSettings/SSOSettingsEmptyPlaceholder.tsx",
+      "sha256": "4009e07fefc838ccb25e8aaf77dffbf7789a1f2b6b811cdde193528784da7665"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/SSOSettings/SSOSettingsLoadingSkeleton.tsx",
+      "sha256": "afd66f9ad9f9e2262d260177155bff72dd353d4b32e0036456384f6b942b86ba"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/UISettings/PageVisibilitySettings.tsx",
+      "sha256": "3d9612b2fa6b1d83f1f7745f235622608b75aee5e3d96f8427fd3a3dfa336db6"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/UISettings/TeamAdminEditableFieldsSettings.tsx",
+      "sha256": "e272911c5397b212a64f9c3014191aefa5cec334fccd2b75cbcee4c3ec32e3c6"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/UISettings/UISettings.tsx",
+      "sha256": "dd699460356232eadb102c56f60b6f31b606cdb76fc1b44689b0ada023583443"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/UserBannerSettings/UserBannerSettings.tsx",
+      "sha256": "bc400766038b0b3a1f059cd5e1a15b9d46052344270e99f7031f6f5265d6e667"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/WebSearchInterceptionSettings/WebSearchInterceptionSettings.tsx",
+      "sha256": "ae8069829a87ee6ffa5d88de5297d6e261f1ac194a476b3efdefa94a2be9d89d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/LoggingAndAlerts/LoggingCallbacks/LoggingCallbacksTable.tsx",
+      "sha256": "52ccc16a58737c313a1ac25b6f9e73a26821e8fca4494a1d7f6372ead263c009"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/LoggingAndAlerts/LoggingCallbacks/LoggingCallbacksTableColumns.tsx",
+      "sha256": "c0dbe5a7647c8d29bf3bdd6531f599fede7a4044e757ba6e52207465ddeb9d6b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/RouterSettings/Fallbacks/AddFallbacks.tsx",
+      "sha256": "f41623facdbc7962ea4c308380033242697a9f9fe68876f86e735328e43ca8b1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/RouterSettings/Fallbacks/AddFallbacksModal.tsx",
+      "sha256": "60d535f9b04cd67c42e5e13e6e45dc21d1f2dc9676635b7e1d0c982d640015ce"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/RouterSettings/Fallbacks/EditFallbacks.tsx",
+      "sha256": "734e5ccd8bac2856cd082ccec89f9fdfcdc01b8cf73075f86ab70b191fcc0d9c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/RouterSettings/Fallbacks/FallbackGroupConfig.tsx",
+      "sha256": "a509f66e2c3f0ac2d4f3c64ef34f9a4c02c5af03d7ecc539327ceb8e7147dfc7"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/RouterSettings/Fallbacks/FallbackSelectionForm.tsx",
+      "sha256": "ea87f197294c6c09ad085b2f3b19cae0e694a156e33088974824f49a520f6e8a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/RouterSettings/Fallbacks/Fallbacks.tsx",
+      "sha256": "90633cc0f2af1905f32589ff8f47bdf88900ba65be417e3844dfec8abc4a3405"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/SidebarAccountMenu/SidebarAccountMenu.tsx",
+      "sha256": "f00691ae2db837aa181cee18008756d77a580c95d3cf03ce61eeffc83ba8e4dd"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/SidebarUsageCard.tsx",
+      "sha256": "70a90fb432ddb0023093d264d4cc6899350c52b56e1e45a4b2d04cf7bdf42530"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/TeamSSOSettings.tsx",
+      "sha256": "ac0930dc52dad17b96d655d86101fbb7719bb12a640e3b5f398376a2454d2798"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Teams.tsx",
+      "sha256": "1a94201125cbbb7e4f1514d4148416a52c1d6616b9e43b0363877d8c255b8934"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/TeamsPage/TeamsTable.tsx",
+      "sha256": "6d6e7c15f38eb6b2da9743508674de5749b310d02a1f1cff75783c447176b3e0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/TeamsPage/teamTableColumns.tsx",
+      "sha256": "acecbc1b6d53f837bf854a840d65e051608cb3c15971f2c277e05e19e2096726"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/ToolDetail.tsx",
+      "sha256": "e5c14d6304c50274db2c6fcac54c254f04d7aec5bc95776ba9cf423d44582352"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/ToolPolicies/ToolPoliciesPanel.tsx",
+      "sha256": "cd50c91e21cbe9d967d4a2223e007d1251fdab6f966a258194f80c8ae1a0f360"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/ToolPolicies/ToolPoliciesTable.tsx",
+      "sha256": "cf5133fa19f27b1dd42d8c6b1bfae5720c4f949805c2e30f5e1579d3c447b554"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/ToolPolicies/ToolPoliciesTableColumns.tsx",
+      "sha256": "c4278d24958137c6c9fc6b8b5ac077bd060fd3878ee9128c2956ecf6bd9ba59d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/ToolPoliciesView.tsx",
+      "sha256": "bd99a8b3e9efe362653416511d67446911c224526abbfa212a8828ca8a1d1408"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/UIAccessControlForm.tsx",
+      "sha256": "0bc65e7b6488bdf5b36e0efdd7889ffbd91f6e8ffcd054e6b399f70caf13cd70"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/UsagePage/components/EntityUsage/TopKeyView.tsx",
+      "sha256": "0b760a7dd8d214bcdb213a97da9b1492138a5553ce4797a5e460b52b25c9a9b5"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/UsagePage/components/KeyActivityPanel.tsx",
+      "sha256": "97173e8de4753b7d7d652de032868b2b3ac0f08c6689313d6f66f13b027d1a65"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/UsagePage/components/KeyModelUsageView.tsx",
+      "sha256": "4ee737cfd3c130e3bc7e17f7f3defb55f6f221ec41671f9c5f0ce0f517d82a24"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/UsagePage/components/TopUsersView.tsx",
+      "sha256": "1658bbee7128312bd51213777a1add4cb309ccbdc009843308e5faff5fe5c0dc"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/UsagePage/components/UserActivityPanel.tsx",
+      "sha256": "4f8789fd526cf25252c3a172c3aa8cea0ae68437eeab90a7b525bec4cb6bdf26"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/UsagePage/components/UserActivityTable.tsx",
+      "sha256": "ca3b5d02dedfd33267dda0794a6bb58783ebc58631a9584159ae3f16f17bce28"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/UserBanner.tsx",
+      "sha256": "75030cb9b1f370b498143be68f9052d1361e6d311190b0900326261a530f7a53"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/VirtualKeysPage/VirtualKeysTable.tsx",
+      "sha256": "e7355dca205c3456357d1b3e092392d4289650d53bd34c8e571bc5fc1179c148"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/VirtualKeysPage/keyTableColumns.tsx",
+      "sha256": "f97b59a266016ace14b72bb87897ceabbf180f59aefdfa391f3773e0c292fdea"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/activity_metrics.tsx",
+      "sha256": "50838c4ed97ae8d4ae652acb3804a91cb46f2c35c5d1d90c15a71d921159d8a9"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/AccessGroupTagsCombobox.tsx",
+      "sha256": "016213a3b442330b8a457249a0c7ef35e71c8429d5f6f20b9b7b6bca9039f2ae"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/AdaptiveRoutingConfig.tsx",
+      "sha256": "5a6ff83c91066ca55677b417ff14cf9d0a1231f42e71fe152c476cac001ff8fe"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/AddModelForm.tsx",
+      "sha256": "eac137cfdf77bef9397ad5f1a872195bf1836f6e0345c21e8509fe3623186b3f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/AffinityControls.tsx",
+      "sha256": "e371982d353579eec01a6ef28e185713cf49e6c0ca3f90da9d5c358e46ddff82"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/AutoRouterAvailability.tsx",
+      "sha256": "1b7c6ec7769153319406bc2d146fb6c22a56c1149876016ec91859888a203d38"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/AutoRouterClassifierTabs.tsx",
+      "sha256": "9dc29de6ae1475fad152224279978d351fd249cb8fb00b114e783a036eafabb2"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/AutoRouterRoutingTest.tsx",
+      "sha256": "06c9004698ab4013090fe14e6bbb9e4edde0a6f31e668bc3bfd436a126e02612"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/CacheAwareRoutingConfig.tsx",
+      "sha256": "50c6d1db37e8497bc393a41b5d82174b556564091099addaa3bf89b2b266232a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ClassificationMethodConfig.tsx",
+      "sha256": "2de9608c121b0ee1a980bf3e77318debec9e76cf19a612a802045c433603c7a6"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ClassifierCircuitBreakerConfig.tsx",
+      "sha256": "0a6d5333d071c6d77d8422c6baa8ab401c0bcf4de6f8031e5c81032268be79c2"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ClassifierPluginTimeoutField.tsx",
+      "sha256": "307a7cabdda2a34c88cd85875d0d38694f42808a9470828d8d6cbbefc769d1dc"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ClassifierPrimarySettings.tsx",
+      "sha256": "442efafbdf1ec099df062a11a012dba1b83ee2155c3ad1f761e4c6f0379fb227"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ClassifierPromptEditor.tsx",
+      "sha256": "a0d9976b90751ac2377a087cb95692fed6c14e2a38d3db14980d5a680888c421"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ClassifierReasoningEffortSelect.tsx",
+      "sha256": "1e13eae9814cc8df1d2b711f6205a82c5031472b37b8d905625cd9654886f919"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ClassifierTypeRadios.tsx",
+      "sha256": "126ec167ead9b0edb1f072916fbf0cb654549af1444d6a2a453d1bc859d3707e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ClassifierVisionConfig.tsx",
+      "sha256": "3d17f4ecf38823fd67428717b42a568502cd04bb31f4a254a62777b8baa6be3e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ComplexityRouterAdvancedSections.tsx",
+      "sha256": "c7174303badf8016393b1cc43ed04437fdd9ad031e1367cfd89479f422f00d1a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ComplexityRouterConfig.tsx",
+      "sha256": "17fb9d3ab63ff078849733654231bd6171fc4b18c629d21e1f55e1151fdb02f7"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/CompressionControls.tsx",
+      "sha256": "621a62dd40da8872bbc03f18bd377e4c29819220a3486f5c15de8017fd9571c1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ContextWindowEscalationConfig.tsx",
+      "sha256": "e25eaa7e930ee565df3d6d4c5b01f400f8820d18e531660cf7cf5e5890f60903"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/CustomDimensionRows.tsx",
+      "sha256": "e410ee3ed01fa14189888d269c6975c459cf18ae59938dd747076862b92e18c2"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/DecisionModelNote.tsx",
+      "sha256": "29b33cfb64feb23e01562fad0035345a541c84f9f4ba703f31a19441955a3f21"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/DecisionModelSelect.tsx",
+      "sha256": "96cfbd15c82ab0567f397c0f91fbeef5dacefb8a48c1a6c4827574c22a729705"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/DefaultModelField.tsx",
+      "sha256": "32d6317806a4abe0eec4e20de9e808d501a423ce63fe740a130584cf2c90a0fe"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/EscalationKeywords.tsx",
+      "sha256": "2a7b13d70195172a4bc72bb5598a0f653abb22b94a248d9bd96e2ac35714fe15"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ForecastClassifierConfig.tsx",
+      "sha256": "293b882b9b8d00d8c673aebd8f45ff84423e3c5b8af12a62b232c3594b7bf385"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/FuseProfilePresets.tsx",
+      "sha256": "059dccd8d225893ace259a29f51c46524574c773d048ad998a8bedba5068de02"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/HeuristicKeywordOverrides.tsx",
+      "sha256": "9d1bf906d68bc5c93c18462e8ea1b34e6475cbff9e9b8212fc949bf512bdb94d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/HeuristicScoringConfig.tsx",
+      "sha256": "cde437be380b7aa6a34f249e398b4364eda9d3e65a5e585163ef36e2ba1f9450"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/HousekeepingRoutingControls.tsx",
+      "sha256": "471cb6eb7ed91f08bf9583d2ac56e77b0bdb71e4bafce6d81fe716f3d99bda18"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/JevClassifierConfig.tsx",
+      "sha256": "a02ba4eb6b6839e43e6e9efc575743644650bc3f275a659ff0265d313f765203"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/KeywordTierRules.tsx",
+      "sha256": "17ccb95717b2939fc7038b049a2ae00efb47296e12c842abe1d5953265f4cc45"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ModalityRoutingControls.tsx",
+      "sha256": "5c8c57e420df9f30d2dad82067283d5905caa493ed7f0da3faac20363b650570"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ModelChoiceCombobox.tsx",
+      "sha256": "d38f3cc3332e575b0ff4b4135796486ae47c295ef9d73e814a679ffa8442b219"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/NonReasoningTierToggle.tsx",
+      "sha256": "0e3dda4e97677fce082b7296cbf1c344ed5383d77bb81854edbde7f8961bda07"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/OpeningPromptEditor.tsx",
+      "sha256": "f78834ea330889471c9e6c0e7216db030d59b810d322e12e772682e80f3e6ea0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/PlanModeOverrideControls.tsx",
+      "sha256": "fb710f7d00966870546fb02dd4ed2bb6c89947ca33a86066643c6b4a85dfc349"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ReminderMarkers.tsx",
+      "sha256": "f99f96b3a382ab8b18f3c12f12cdae5ae82f61fa43a8fa18c8991711c4b95a05"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ResponseFormatControls.tsx",
+      "sha256": "c0f276f7bc56dbdfd1349a86de27b5c9932430dc6a9e524ce188863d33c048a6"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/RouterConfigBuilder.tsx",
+      "sha256": "8997de305a889896093dcd828095c3faaf3ba0bb2653d2f1762d156aafceee8b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/SemanticKeywordMatching.tsx",
+      "sha256": "bc62a48a70e8f33d8c6f2b4b90b23afc9665abdcd7c68a174601d3940690bb3b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/StallEscalationConfig.tsx",
+      "sha256": "1f3bf835a1bfc7e792d2ae3be1455fde64b0766966b468467f989dc10653a847"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/TierConfigIntro.tsx",
+      "sha256": "b277c4678ff0cf284ae0825e0d3d898ce659104e573350fdaa126c7d15a420ab"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/TierModelEffortRows.tsx",
+      "sha256": "18771598a3bff241e44ff11b293bf3ad25a2daed220938576f8896ee28c44764"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/add_auto_router_tab.tsx",
+      "sha256": "bcbe00a05a531cf9140e227f14bdb29c1d55811214c9e13327b77075b219f7d9"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/advanced_settings.tsx",
+      "sha256": "73d8771facf25347105dcde232b07791eeb79d39b81d155508f2df5aab58aa17"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/auto_router_connection_test.tsx",
+      "sha256": "8f0cbd67c99bff868877e0a2bc5a7eb6ee10f666fac32b62af7c6ed20f5e7a35"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/cache_control_settings.tsx",
+      "sha256": "0bff61d5204f74516b8724eceb4cf2fc88d003cc20fd76ef9f713439c66ef722"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/conditional_public_model_name.tsx",
+      "sha256": "3fe83141f10002066ff6b77c8f270865b4c5a1992eccbba8265e0ea9a1b174ab"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/litellm_model_name.tsx",
+      "sha256": "7d54692c5e8db8ec1094e81906301bb71a4026aa7f608555b6e7daae16b57026"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/model_connection_test.tsx",
+      "sha256": "a6db969ca7bf3325830ee45b1f59dff90e5f8a55716ed6e971c4cb034e4c03a1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/provider_specific_fields.tsx",
+      "sha256": "3cbf7a7449a42704b0193b92927370dfcbe788de0568992d7c2366c212d96ddd"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_pass_through.tsx",
+      "sha256": "d5f7195714033fc8b14ba0e4f5bb4141208289138951072ed496d533e15e158f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/agent_management/AgentSelector.tsx",
+      "sha256": "5498eaaa48e99960a95317ae1fd00ab212ca083b866acbe7e184dc34eab7757a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/alerting/alerting_settings.tsx",
+      "sha256": "22c7caf3e8767f923a1d4ab49620ae4501c5c44aaba7f044fcafc32c1274bb06"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/alerting/dynamic_form.tsx",
+      "sha256": "eb432dcac61ad79c2d2c593c39d9ef87ccffd78c60ba07ee52d6fca58cfd8b13"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/bulk_create_users_button.tsx",
+      "sha256": "91d94282fe3f81c48533d36e76bfe59b74ae13d0c9b8aa875d5323d11bd1922d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat/ChatMessages.tsx",
+      "sha256": "cb23963bdbcedac001edaeedea597e7d226c795937b3e1af8cfd467a4005e82a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat/ChatShell.tsx",
+      "sha256": "00b7e5cb40653f8a1b8e1f544c5a451d3cff51317e8151958297313eb80e7527"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat/ConnectFlowBanner.tsx",
+      "sha256": "0fa0833bb7fb7d4344034ae6b0147690b1718a9a53485924ddabba5478e3d60e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat/ConversationList.tsx",
+      "sha256": "77d8527ed2b91de757d56f584288ecf9cd76c4211147f805ffc7de35161a6c6b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat/KeysPanel.tsx",
+      "sha256": "1804ed76786ebaded10e94ec02360154d4a4e4c3ebe8be35eab65e93b191470a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat/LogsPanel.tsx",
+      "sha256": "8c7c3ec6fc139afcf8fb10db9b94e42c55e8c2167ed8a215feef9653384fbb67"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat/MCPAppsPanel.tsx",
+      "sha256": "6c0fb340203f9bba44f375be85885fbb9f88042ce90b0780034c29c34e344e11"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat/MCPConnectPicker.tsx",
+      "sha256": "6f1399082bb700102aa9e92fc0ce7d40c6431af597ce13ab0fef46456be6e9e9"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat/MCPCredentialsTab.tsx",
+      "sha256": "c98f34b40cf225ce0314bfcc01fc40eadd743211f6afdb06ead8ac0ff99f6ce2"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat/UsagePanel.tsx",
+      "sha256": "9753a05e4c7e3063812f6318d97043e77cd2eeb04e892565fd5a2ea0d3df9545"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat_ui/MCPEventsDisplay.tsx",
+      "sha256": "d8f379f8265a91fd44bff8036be98ef50a4412e2baad67928ef24b582966f39c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat_ui/ReasoningContent.tsx",
+      "sha256": "3f03e9d6d656b3a6b1d796b1859e0f8178d3ba3cc4acf2f6ce54af63868c5954"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat_ui/ResponseMetrics.tsx",
+      "sha256": "f183836e62eb72e0453d75e37652d9601fb4837fcb28e1f120dda12cece715a9"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/claude_code_plugins/MakeSkillPublicForm.tsx",
+      "sha256": "1747ebe91340a0ab372d5e6ac645c3b20171cf26856489a70331c49628ffda90"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/claude_code_plugins/skill_detail.tsx",
+      "sha256": "5ebea2c63d61e235d333597af62c757103af8d4b921411d5da1dcce9fa15042f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/cloudzero_export_modal.tsx",
+      "sha256": "44dbe4654249d52297aaeec6a3da32307c316f7a995ab267d86126d2b6a41a2c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/AccessGroupSelector.tsx",
+      "sha256": "fc21785984ff947ba49cde550a0de211ffb0c077c87a6ca856a146206506017a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/AutoRotationView.tsx",
+      "sha256": "d17ccab75c3ac05f8a44d0292ff3d8a8afe4494008e79d1f9b005f3be5af2abd"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/DefaultProxyAdminTag.tsx",
+      "sha256": "9849cfa7b03f277556f01c7fcd183be577717c75e3cb971aac4b53b8c7ea8d37"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/DeleteResourceModal.tsx",
+      "sha256": "78cfcc83cc5e98b0d3b65d6557beddcd3cf0e6d839081738aa6fe426cff8eb3e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/KeyLifecycleSettings.tsx",
+      "sha256": "ab3fdee922daeb618a398014368708fd92d8680d2d723f8bd71d4d4e96cc0ac1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/LoadingScreen.tsx",
+      "sha256": "97de88bc049d041e161cdf59a51c1187fb9b234c2a982ba328d4e5522ed53352"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/MemberTable.tsx",
+      "sha256": "9e0d49a7a1350789c1668afa011e3174a0071bcf7280833e642939a80cc1036a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/MetadataKeyValueFields.tsx",
+      "sha256": "74e4dd80e9be82bdfbc42d71499cd94ab34912eb6372b3966cfcd35afd0a4d75"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/ModelAliasManager.tsx",
+      "sha256": "738468fbcfb105f5c651c67b8e609d1f84f96b7fcc27a5c6ad213069efbdd440"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/ModelSelector.tsx",
+      "sha256": "b10cf0dd6e7606474b0158d6b91760d67342539d17d8e96b862930bc98a24605"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/OrganizationDropdown.tsx",
+      "sha256": "34946a556b194ed88702ee56137485d4fccd77fa86486762751e89536eb48a47"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/PassThroughGuardrailsSection.tsx",
+      "sha256": "64457a4f8af681c6f010fcfa50a382b52e3c9ddf7078775454a4c67b4218b296"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/PassThroughRoutesSelector.tsx",
+      "sha256": "a540077decc18c896ef89a1e8f487567f5ab6757d4bd6cfba9776025dabde50b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/PassThroughSecuritySection.tsx",
+      "sha256": "27e2071d838b560772cf7037f7d2e6558fbbc68de44005bf0e0cc20b7954f952"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/PremiumLoggingSettings.tsx",
+      "sha256": "a626e7b6fc682a5183543c336ab7ff12da3c66c728ce71e68355e89190b4e529"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/ProjectDropdown.tsx",
+      "sha256": "4adc8ca3bfa4187bce401e4f4539740faa62a4c384a4935f36307981ad3bf83f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/RateLimitTypeFormItem.tsx",
+      "sha256": "571cb37354d427920b3b6c5522ca451897c64fe6a49399abe34326709801e54c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/RouterSettingsAccordion.tsx",
+      "sha256": "4a27b2e759eabe14780ed7610ab9c089657c55efeb42db1d9bf5a6ae1d2af859"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/RouterSettingsSummary.tsx",
+      "sha256": "d682a106ec88061a5cd9141a00a16439c94078476d9df2a52e936c18b29d149d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/UserDropdown.tsx",
+      "sha256": "f04be313c058a02e3d9d2461ed22a49f8f71040faf49dc446f3b766bd6fb3b33"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/budget_duration_dropdown.tsx",
+      "sha256": "555e0384695b085aa1c7619d606b11300890d72af68b6ebdaca2dced900604c7"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/check_openapi_schema.tsx",
+      "sha256": "555935427f0db1a46cc03145410fe10b84abd3c7a3b88e3a6511f39f80b8af8c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/team_dropdown.tsx",
+      "sha256": "ad5408469b947d3a8b94d55dd8294fb481b36f775ddbfd490278befe1658a4eb"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/team_multi_select.tsx",
+      "sha256": "ce50b46377d05fe0ba552d1c04cc48f95ad84581c54fb6bba8f36f2677572b8a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/user_search_modal.tsx",
+      "sha256": "e886b73198331d08af9e1d6af28c036117a4af342f041beeb9ce126ca9e6286e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/edit_auto_router/edit_auto_router_modal.tsx",
+      "sha256": "26ce519c5bd95693500a1138f3ab685e5ebb46e85630fbe75a9ac70fb5e4bd84"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/email_events/email_event_settings.tsx",
+      "sha256": "98d6d8a5766607a8428dad7004a92e539d45f8e78fd882ef8109345d374102b5"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/email_settings.tsx",
+      "sha256": "89847e9fb0aa43a3e7f2a29ed4ab6c668aee1192699b8bdcc62a9682c8ba05c4"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/guardrails/GuardrailSelector.tsx",
+      "sha256": "f8df43657f676da088b2731c1936c8dc941c6704a8e4ae5e9abc61bfa367a10b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/key_team_helpers/BudgetFallbacksEditor.tsx",
+      "sha256": "b98ad4715af1240f4e898d1826bc78a5ef6b744a01cef1c20bed14f2c4bc13b7"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/key_team_helpers/BudgetWindowsEditor.tsx",
+      "sha256": "8c909e21f79c49aa75c8c30c3ef22fcfecdf52e0fa58d6ed4e2b7e623e7c9b23"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/key_team_helpers/EndUserBudgetSelect.tsx",
+      "sha256": "02e3db38da277958a048ccf04fb7971aeda647af9b516be52af82a36f32dc61f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/key_team_helpers/ModelMaxBudgetEditor.tsx",
+      "sha256": "368d48193fe809c793230145ec44db108908e5f2e05907f6aa28822dc07d8fca"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/key_team_helpers/TagRateLimitEditor.tsx",
+      "sha256": "6cbd1ccd2a233a39fca632215bd497080b0ae9f7e64ac5fe4f4ecbd987a8d053"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/key_value_input.tsx",
+      "sha256": "10bb0ed83ccca8c1a7726c9f3499347e5c798599425ee7d7d5494db7c5064f19"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/leftnav.tsx",
+      "sha256": "2aea39851dfe5a06df93a8605dda830b2e88fc937a3cb37c985d5e508ef64847"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/liteadmin/LiteAdmin.tsx",
+      "sha256": "a621a85609a69531329380b1d08205cbe40db806d9ad429ada01dd5a5678784a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/liteadmin/LiteAdminConversation.tsx",
+      "sha256": "b0ef09f5f4ea95974db9a81a8226b1065a9a4304ba7a39fb8fab6b868272146d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/liteadmin/LiteAdminHomeComposer.tsx",
+      "sha256": "e43d41b5e9da35f227f91e079d9f3711541b6eab3d6f70f62efa22b63b00d83d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logging_settings_view.tsx",
+      "sha256": "7ca93284b5c119d27e320571743665c4ee2b0f4656b2f33a26e110bbbb2512c9"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/audit/AuditLogDrawer/AuditLogDrawer.tsx",
+      "sha256": "d3f3da1a65f6ff51783de915ce5e0e5de140c454ac924b487c8c74db7ef737b5"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/audit/AuditLogsPanel.tsx",
+      "sha256": "e18559d69a2016595523125c6fe75b9f8700a72fa5732d3e5ebf22bb7fd4b65e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/audit/AuditLogsTable.tsx",
+      "sha256": "793dd8281bafb5fd930b54d5911204162e18635893ec8aade83d80c2acedfb5c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/ClassifierAuditView.tsx",
+      "sha256": "cab7035cc4201636f8e7749fb9f7fb11bc47b131e9e5b2506a200c25b34a970c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/ClassifyTag.tsx",
+      "sha256": "0124ca715352a0396df8426df3a9519a79056589bdf39df2f87bf9f830ccd51b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/CollapsibleMessage.tsx",
+      "sha256": "be160cdba01b1b02ef99b223d881d0ee73056c5802ee7012e964376936e50f3a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/DrawerHeader.tsx",
+      "sha256": "8b5afc492fd5831ad5bd0f0730ee19fab338c525822d468b71f65592b459e15d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/HistoryTree.tsx",
+      "sha256": "e963bb35ef49ef1c5b0cdddb0cdca77c8b4e8d502d6f6e341792206141fc6a2f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/InputCard.tsx",
+      "sha256": "b6e54bf4372245f8c31584ac9d25c9851aa31f0a42619b3b5e84aaf43336f702"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/JsonViewer.tsx",
+      "sha256": "8d188e9ccbc24677b2406fdf754aa77e1db98e7094e8a723c1719403f3f3c2fd"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/LogDetailContent.tsx",
+      "sha256": "267c8d06919962b99b6b414f2cfa6a7e18f8425e0cb8ab7a684affbf3c27fb9a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/LogDetailsDrawer.tsx",
+      "sha256": "f54669a95a0211e8fbb61b160820751fd33dd0fca6b3399c3854d34511a8e809"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/OutputCard.tsx",
+      "sha256": "47dd1242167423c609d281fd6ce47c2fadd36df43c0b470c7dc47ae1cd647f92"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/RealtimePrettyView.tsx",
+      "sha256": "ac79cb82cdb36f6476dac7f85d2472c19af46b21529199bd4a71bef76bff61b1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/RoutingDecisionCard.tsx",
+      "sha256": "554803a42ad69aaa2b07b84f7c92f6da5547f2491a497783ee63469cb7bdae9c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/SectionHeader.tsx",
+      "sha256": "c4101cc428af70e62fba53e1e04d7fdb88156686424ba73c4509ae16fe2cf5b0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/SidebarToggle.tsx",
+      "sha256": "f97a539f38013b9b7fa0162186061c1419eee843c0e80d0c267a52dd1f7a1a6e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/SimpleToolCallBlock.tsx",
+      "sha256": "dab4fca64d92ef3c592ddc9a6d86687fc65e6f8bd8b9835c1669d137019443ae"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/TokenFlow.tsx",
+      "sha256": "e8c420da55380208fa5dca81263f34df2e427d436b7d33b2d0665bccdbe04c17"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/TruncatedValue.tsx",
+      "sha256": "0394f53fe1aeb4d10286ddbd0d08380e46ae5cc4bf5a7cdde6a1548fd891192e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/sections/ConfigInfoMessage.tsx",
+      "sha256": "27cfa1a195bfd566b39b85b12e0dd3a7a8b12257dc8b38c607cfb635150feda1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/sections/CostBreakdownViewer.tsx",
+      "sha256": "d74a6ab2fad5bb1c737b8e0e8b02865c320eca51948a950e6c657111b9f4e13c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/sections/EvalViewer/EvalViewer.tsx",
+      "sha256": "eef412befe908e731d65380b3854d6b936136c89574505650fac05e702cd7fbb"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/sections/GuardrailViewer/BedrockGuardrailDetails.tsx",
+      "sha256": "b966efab7d1c77849b91d735f3d767d1aabbda947e42eef186c0290ad041e8d1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/sections/GuardrailViewer/CompliancePanel.tsx",
+      "sha256": "beba9398cca45611ac810f320880296463c3c4bfd72c3ae07017db008e951686"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/sections/GuardrailViewer/ContentFilterDetails.tsx",
+      "sha256": "6c7f92e5d0a33f925a66f46072a4cfdcbd006919ecb68073fa374f4583104d18"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/sections/GuardrailViewer/GuardrailViewer.tsx",
+      "sha256": "69c7e5fc243f37ebfaee04f01fb8f698f5fddd991270b8885fcff49329915d0e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/sections/GuardrailViewer/PresidioDetectedEntities.tsx",
+      "sha256": "7fa9f9293522f6be786cc19f0260d42e00275f9c42087699ec7fb53b8e90be7a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/sections/ToolsSection/FormattedToolView.tsx",
+      "sha256": "723b7383d2366e2ae73f25e4374063ee780f939031e03f025cd5a7e5041cab79"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/sections/ToolsSection/ToolExpandedContent.tsx",
+      "sha256": "3bf58aef20e801feb4d6ab3a4fed2dc77c458882863473934299c5c5bec37f46"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/sections/ToolsSection/ToolItem.tsx",
+      "sha256": "6019feab445f9c4f01678eeb1057db04ac3779a7a108ad1b3cc1ae94343e1d4d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/sections/ToolsSection/ToolsSection.tsx",
+      "sha256": "215428564ae3c54b2eaaf06ca3b57155321b5bd4416c656cac4aa871c2dc6abc"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/sections/VectorStoreViewer.tsx",
+      "sha256": "1ac9af781ed9692aeb453359a8dbbac9794e818d58af4188586962388ee2ce01"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/request/LogsTableToolbar.tsx",
+      "sha256": "6facad12892c44aa3cbe11f91deaa1308343e88867bb1d6649aabb5609f6d0c3"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/request/RequestLogsFilters.tsx",
+      "sha256": "2b970dcac47ee8e52713043e598477b80f90f62d1fbaebfa3fef9c6b468f1521"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/request/RequestLogsPanel.tsx",
+      "sha256": "ec7700128ba4ce2f777bbb3841dad6119049e8bbf3f8c731899e76015f25de3e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/request/RequestLogsTable.tsx",
+      "sha256": "e68dc5969b34483787bf492cb17d1e713789fa570ca10d86ad441b6c74936342"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/request/RequestLogsTableColumns.tsx",
+      "sha256": "d405d9ca2c822cb76be39e9ff96d99f356ad2b39a6151ce295ef0efdd3c15369"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/request/TypeBadges.tsx",
+      "sha256": "88cadcada6ee104c10725322c56b2316a3fed227d5d5f8d271df72794038a9cf"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/mcp_server_management/MCPServerSelector.tsx",
+      "sha256": "fca4969f0abde4fad3e073accd255e788407a6451a3ffc309f4087e88c944d49"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/mcp_server_management/MCPToolPermissions.tsx",
+      "sha256": "311725e312bded89819e881fbec19d26019bc0d9c2d534d809f701eb4576f25a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/mcp_tools/ByokCredentialModal.tsx",
+      "sha256": "57d3d1a5b9c0602c1c7168114f5c19c767d289b174308edaa82ddf0bcf903277"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/mcp_tools/MCPToolArgumentsForm.tsx",
+      "sha256": "c22dcb4ba27042001cc163b276fa586c6631370cff61522a29ebe4b03fd592cc"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/mcp_tools/McpCrudPermissionPanel.tsx",
+      "sha256": "16a8793ca0c2d775afed35ba08bc9b36d9eec6244510d8906f0aa72f09702a29"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_add/CredentialModal.tsx",
+      "sha256": "930bd811f7b36abb34bace1e0a417716f160925d4f4e87a5fa9c5e196f57fb69"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_add/CredentialsPanel.tsx",
+      "sha256": "2784c7613703ce05eb1d82fabf3c23e1ffe69665d09f78b00d1cdb583ebf045d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_add/CredentialsTable.tsx",
+      "sha256": "6091a8cc9395da898eaf43feb2760da1c3d013410b5fbb8022dadc09499608ff"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_add/CredentialsTableColumns.tsx",
+      "sha256": "9e19627d7d999d639dcbfcc414cb70e64e77f34256c1d9490cc7117437aa2949"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_add/FederationFields.tsx",
+      "sha256": "62330bbc188761f61b039e69cfc8356611c8627e60d2019a4ea3b69090b8d10a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_add/GithubCopilotConnectModal.tsx",
+      "sha256": "4ddccba0c9f8fdb162201d2612b39515787ac880eed468df04f9a6fbe60e0d9b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_add/InternalIssuerJwks.tsx",
+      "sha256": "f3ae22424a80a864a2d5e68bc279f7142e792acb57bc4e677c16c791ee15c6f3"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_add/UserConnectionsPanel.tsx",
+      "sha256": "c4cde20696e0df45fd3a71fde889a7a951f642578679275a686257b5b4f2bddc"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_add/reuse_credentials.tsx",
+      "sha256": "c6b9ac4acb5b76111e0efefa325ecd026b3269d53e572d266ff9efabac680d2c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_dashboard/HealthCheckComponent.tsx",
+      "sha256": "6df81166b8d91f37cee851f45d4154f7085bc2b00120594fbba74884d8deec21"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_dashboard/HealthChecksTable.tsx",
+      "sha256": "911dc7db60c6288ec5b64e913b85943d835377ae28b0e034c4f7c99101745326"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_dashboard/HealthChecksTableColumns.tsx",
+      "sha256": "5e6402146bbc2de0780ccebcc0f54053e40188d25c2e0d986071b125b5949fe9"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_dashboard/ModelSettingsModal/ModelSettingsModal.tsx",
+      "sha256": "b80f83106d7902d2b0a972b18c5c4792b3e883cfb4741cba4711166c3a988970"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_filters.tsx",
+      "sha256": "ef34e331f4b8c17216b5c11b5b1a8ffc3ae8f7bfef9d059b180feec497659add"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_group_alias_settings.tsx",
+      "sha256": "b1509d24fe93ebf91868108b3c7970fc9270e66ba4dd26c0ffe89aef2e1545ea"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_info_view.tsx",
+      "sha256": "11f86f3b41472602fd4735e4a61b64529768789b8a14bd463f6766310b55a153"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/molecules/DecisionModelsBanner.tsx",
+      "sha256": "fe7b094688d2e7a3546cac8b5330d13f2f31e7a7dfff25da7ddab9e8e6693903"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/molecules/models/ModelPricingSummary.tsx",
+      "sha256": "7b24095d90e437af092536ba2a58fcd72c1ccc325cce5e12db768fa66b4ffde8"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/moyai/MoyaiConnected.tsx",
+      "sha256": "4ea09883ba01bf1e28519da0163c3e6e50ecd9dd334e501d9a77cd99c682aa5d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/moyai/MoyaiLanding.tsx",
+      "sha256": "7206102688dae0b6a4fc2f66c6530530cab5d64193ea246c13b05eca3efb85db"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/navbar.tsx",
+      "sha256": "0d6db6d58bd6a3392051955514d08b9856a1e6cbc2601f244ed20180feb6cc1b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/networking.tsx",
+      "sha256": "58214ee272ae8ef0e744231b6d390a3d2230c3ec6d1eabc78c43547f093d79e5"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/object_permissions_view.tsx",
+      "sha256": "e7a1bcfdc22bd2cb061f5635c68d5d568e1a940041b2bad85b6ccc03070c46d1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/onboarding_link.tsx",
+      "sha256": "3e71638c0726800aae84c67a2b4eedc9ce8f9e91ee8c7b1ad988aa503ddd5c62"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/organisms/RegenerateKeyModal.tsx",
+      "sha256": "f7d326e786ceea196d5da81c34541c86e2cdd1a10a384d46aa0e8ba5dc5f6f8b"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/organisms/create_key_button.tsx",
+      "sha256": "81e82f2b78b5b08ec02892ea15e0fb20765ac662f7fb1eaab36e41bf754334ba"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/organization/org-create/OrgCreateDialog.tsx",
+      "sha256": "f91ec69f23cc881e0d1512abe01f327e5c0db828a8a7c13c341c238757ae9caf"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/organization/org-settings/OrgSettingsForm.tsx",
+      "sha256": "31cc3d4eef8d956d1d2a73b3e65390e80a58a67ff3fde093a8fba3aea247b9f5"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/organization/organization_view.tsx",
+      "sha256": "8f859d5df582d600f621e220af3063f8ba29d1040a8b6a99986d99c7f4826f38"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/pass_through_info.tsx",
+      "sha256": "34f062f97d00a83baf63951e1d71abb0c31ab45ca77d2bec2e0cfa4f668be8a0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/per_user_usage.tsx",
+      "sha256": "ee551d9ebc45d8dedab453a33b16045ea80fb51ff674acab1811da75d57ee771"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/permissions/AgentPermissions.tsx",
+      "sha256": "ced7d64e28e51740bd2dd0cda1776bb69f556994d3b3022756e87d5131e53afc"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/permissions/MCPServerPermissions.tsx",
+      "sha256": "2c3c4226d487208b33647f0710981b8f735921d13100773806fd4946b077f95d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/permissions/VectorStorePermissions.tsx",
+      "sha256": "e1e562e2ed5676b9f0d4b7f2a33f8617d994b1be17b82e17096e6e0e9e2e964c"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/policies/PolicySelector.tsx",
+      "sha256": "d7f900d4ec77ab5a24c174a9040578ac887d7924d6ea75055fbf19ee3ce08faa"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/price_data_reload.tsx",
+      "sha256": "99ff572d4c4e4ee1dcd118794168a2e55715823d84989600de43729da62dda75"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/public_model_hub.tsx",
+      "sha256": "bc0acdec82929cea70958e80c10f27108e7a15444be630332f3f63775cf36849"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/query_param_input.tsx",
+      "sha256": "e1b10aeab7040018a86310f0574881e94954dd8cafff378ae1e6356697f399a2"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/route_preview.tsx",
+      "sha256": "52b20a9873533e01168a684997a9019be93c781a9ea98b56c23e7cd1c0d30653"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/router_settings/LatencyBasedConfiguration.tsx",
+      "sha256": "1a4421132de6d49b72edabc9d67ea44b4f1d3c53e96025680780969c803a10d0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/router_settings/ReliabilityRetriesSection.tsx",
+      "sha256": "c3103418887354716413703ade3c5e5402b762d0306cd9a44a57606e4c573deb"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/router_settings/RouterSettingsForm.tsx",
+      "sha256": "fed726a3450b6cab4a7d9faf3b89457fe83a37984506bd0e650d22ae48804e9e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/router_settings/TagFilteringToggle.tsx",
+      "sha256": "c32fe25526137f9c9b03ad0634443feb70e57c99bf07fbee093ba5fc0da92707"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/router_settings/index.tsx",
+      "sha256": "ca436b6e8bee232560092c5b40caf96efab5d1efd8793f9133ece62e9a16e3db"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/routing_groups/RoutingGroupModal.tsx",
+      "sha256": "844b1dac1857b76905ed00574a2c1a48a224d1b9c031a35c4d9debcd04b44b5a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/routing_groups/RoutingGroupUsagePanel.tsx",
+      "sha256": "96cf5855bc3ce04a2d893a33a636ebc2dd144c399aaf4830e803b38331cd0ffd"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/routing_groups/RoutingGroupsTable.tsx",
+      "sha256": "38adfd9727afd7c0dc6fcec9e018385053219449427636fe3b4ab6cfd8c9aac8"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/routing_groups/RoutingGroupsTableColumns.tsx",
+      "sha256": "2db0027e54162569e6b7e15924ea0cc41dc52ef8f3c2cf08a4c8a7aa6a821d37"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/routing_groups/index.tsx",
+      "sha256": "7a8ba3e2708f8a86d1ad73082e36520aa85db7f536ba2e6bf88e5cb82a10cbe7"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/search_tools/SearchToolSelector.tsx",
+      "sha256": "16b095a60c1249a8531f546cd2f527c4ad41acb4664b40244d46a8f2284a972a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/settings.tsx",
+      "sha256": "30abf2aa7420863d2294c802f5150ca0fbe4a0d646e54f427ee73139cf8a6153"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/AdminOnlyNotice.tsx",
+      "sha256": "9b067e25ef821a27b9ca65b7616257f54e3b790564cecf934e6d7b819fbac698"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/CreatedKeyDisplay.tsx",
+      "sha256": "69593d7b4b3c23aa903947c5b8270c69c58d7d8270fb551fa6b964bdfb345ec3"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/CredentialIdentity.tsx",
+      "sha256": "ca08c39da0aaf9ed300898afdeca12bf8abaac1693388c6406d7ee0e29a1f850"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/DataTable/DataTable.tsx",
+      "sha256": "c0c476fe9b8279d7c303b16739db07020bb7ee5f40c6ffad035377553e3824e7"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/DataTable/DataTablePagination.tsx",
+      "sha256": "c425d5f22d9f01927092cfde2f312167c21eeac299d6cdb1018b9acc98c2ff57"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/DataTable/DataTableSelectionColumn.tsx",
+      "sha256": "b0b5dadf19a9920b5a35408998bce1f636a7d188f6dc8442f8455363708d8e24"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/DataTable/DataTableSortHeader.tsx",
+      "sha256": "c1f1ce7cc03a229987c0ceb3d555c24c0a1d26cb0cdd561f39fe181e8938e62e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/DataTable/DataTableToolbar.tsx",
+      "sha256": "9c71bc3e138073861293170d5218d4f50bd07b1a84fdd09b75b1d4e9350f2d5f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/InheritedBudgetHint.tsx",
+      "sha256": "79f1e0a71f5066baf128fea0a5a39e73d9984a2846af32b124c85a5dcfdb2248"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/Inspector.tsx",
+      "sha256": "2b19eb3cfec0a9d1ff22004c8acfcb073416398f5749e43bec851dc3bb97c990"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/MultiSelect.tsx",
+      "sha256": "5549f599d38bea54cfe995697c6998476669a8ab9cb5b4ea24f6ec8e22ed0ed2"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/PageHeader.tsx",
+      "sha256": "d5a68849047a05a0b35ee9f5877bfe7c75d58d877243f649132464980ffd52fa"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/PasswordInput.tsx",
+      "sha256": "f73b1c321448b7e9d85fb99c529ffcf289d785ade4fc4a56c54e7d2d252bf615"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/SavingsTiles.tsx",
+      "sha256": "d53117be6c9f15780c5bb14d10f0172ecb70fcef4d84a74a1dd9fd65e019b3f3"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/ScopedSavingsTab.tsx",
+      "sha256": "72a03e707734ec206792b7115630d478dc2facf2905c5a976673a038e6b889a0"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/ShortcutHints.tsx",
+      "sha256": "69b971006c9660f3d6fe49d355d9daaa99ec3cacbfa7cd39958028fb2d1b7104"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/advanced_date_picker.tsx",
+      "sha256": "b06cccf73bd38798c1c9873e2c7812bf8b8670df467d8ae40a18b04725ed7056"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/chart_loader.tsx",
+      "sha256": "d1e7f67d727ecdc57a72cead219c9262578cbd80abc2c201281a6705ca28c90d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/charts/area_chart.tsx",
+      "sha256": "dc5aecfa540b1d49b3413902151cdc0c83e9730f9e3ab041bd0bfba061959e6d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/charts/bar_chart.tsx",
+      "sha256": "1582b3864f444051b102734b71aafaf973dceda2652b21d3d9778063d496553d"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/search/SearchBox.tsx",
+      "sha256": "121ee6bf621c82edd47ca0fd549db7bbd29a6d34904b7a9846d47d58340cecc9"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/table_cells/models_cell.tsx",
+      "sha256": "921b5ea5b317867be9797811d38daad3cef7c1318f7269c0855074f467cb0c13"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/shared/timeline/Timeline.tsx",
+      "sha256": "dddda5e07387c3559a5693805499d165c5c63947c4b52da0ac16032874dafbd5"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/skills/SkillSelector.tsx",
+      "sha256": "8e02fe879bf8c4f9be2cbe4d6a71ae3768db47bbbb9f72a51a3c9fe5aef0a6b1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/tag_management/TagSelector.tsx",
+      "sha256": "8363643015a23f55ff125f9dd5634e70058f3c8d71b3a2993a3fa6207d4ae32a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/AvailableTeamsPanel.tsx",
+      "sha256": "7bf72f02dea177936b57f6e5d036577e71dcd6ef4eaa010b940e555eb6f47fe3"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/AvailableTeamsTable.tsx",
+      "sha256": "c293918acc5bbee85fbbb0c817a20d8b763667c6dc02123d1f48b47c19d55db2"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/AvailableTeamsTableColumns.tsx",
+      "sha256": "50e024bc38bf448abf35ce0a6e4197c298248d9eafd6386de45f51f22b603aad"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/EditMembership.tsx",
+      "sha256": "882ef2c4298371a72b3ba909677b923600efba791af5c8b24ea3b3dc4a0bd3bf"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/GuardrailsSelect.tsx",
+      "sha256": "9e79b4d7bd05a97766aa9a2bdd46f1f8468ef824f3eb40e2cc0560fc0fef6855"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/LoggingSettings.tsx",
+      "sha256": "06ea4c9a0b92fe03f7427f6e27857d30814a37bad87116fa5100cbfac4f2aa3e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/MyUserTab.tsx",
+      "sha256": "141808d6b2bb8283c5001b6e4cdfbab5ab79d5564103e57d9f634e34ac0647c1"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/ResetMemberBudgetsDialog.tsx",
+      "sha256": "01c2eaae494931b2b38e9d4330645bce972dc0e84bc15a4f3e90c12be25e66b8"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/TeamAdminSettingsForm.tsx",
+      "sha256": "01d97255bf3837d3990a5fc63d68b8950003d5700b3d1c7623504d7062650536"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/TeamInfo.tsx",
+      "sha256": "323aad68d4d5f3e85e04b42852af7e88f6d0226a97c95cadac8f1f9ff3514acd"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/TeamMemberTab.tsx",
+      "sha256": "62a1f8863612b95542e3cd56e998eae6f5d46fbd9aaab927290625be69bac2cf"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/TeamVirtualKeysTable.tsx",
+      "sha256": "5e34dedf6f4dabfe315c1872c153760414e5db2f4b68a2571eac0701b5e23c81"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/member_permissions.tsx",
+      "sha256": "4330b0de434f8ca52a8d015e57f045dfb1a0289fe63c668ab6fda23805856cde"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/useMemberBudgetReset.ts",
+      "sha256": "e63496e1ac49604c61d48698127e9841fd0b3907af4bc59f42e0bbb460c44c9e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/templates/KeyEditViewControls.tsx",
+      "sha256": "ae684e204ed1e814347f4e14cefc6aa13e9ad2c1d07a12835f4f8e72b6809b76"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/templates/KeyInfoHeader.tsx",
+      "sha256": "e6d8a792f4f32bd8c04a946e7afcf72c4d07effe1dde8426805cdbdc1389769f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/templates/KeyProjectField.tsx",
+      "sha256": "58bcb47af6aba7c97ed5c9799c52add3fd424c0ec4e18fdea7d9353e4f94044a"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/templates/key_edit_view.tsx",
+      "sha256": "e86079d494610c45ee98b1987ae12dd2d9132e241f29dd94ffef42b148b9e276"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/templates/key_info_view.tsx",
+      "sha256": "951db769c4de5c7a519c0356917ada3ccc93225edfc14f4a25547ea37be95959"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/ui/ResizableSheetContent.tsx",
+      "sha256": "6b6077f77d306dfb8791f1b532de1b73e1b914b2ef18a956ae49307a22e90b50"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/ui/breadcrumb.tsx",
+      "sha256": "442402abd1e0156c2cd39e19990f29d58dd89fc3d7c5156959825b9948950adf"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/ui/dialog.tsx",
+      "sha256": "b43bff42b02b4a6bb3016e5867c6f5556b98c41a87da3d6011dbd8d69db85196"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/ui/sheet.tsx",
+      "sha256": "85dc035af2efdd8fdd24c0261a0caee206e3f6e3722b2b56fd57615d34ec8ec5"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/update_model_credentials_modal.tsx",
+      "sha256": "784188a59b1546117cf8a3ddeb29afcbc934cfc1585e79e2046e5c6329d273f2"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/user_agent_activity.tsx",
+      "sha256": "8529f5bdc570d29abd794c5066977d72cbf65a6ba304e6b73cdf16c29856e8ca"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/view_model/ModelTeamSelect.tsx",
+      "sha256": "79745fdafb338b770d56eae7839da1c36d8395f83abb0841ea539edaef83997f"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/view_user_spend.tsx",
+      "sha256": "537be8058e4d04a4c5063d8a04a2a4ba5b7e7bbac76e021a02a4b1d058686006"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/hooks/policies/useDeletePolicyAttachment.ts",
+      "sha256": "d414c9b0e6f4d7a7de65f62f0dda816b5302ce666302068462df6d8149193304"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/hooks/useMcpOAuthFlow.tsx",
+      "sha256": "b2ebb5f8e653338c12e6a894d727862214c8b931f4f6e19f89d0767ffcda4b2e"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/hooks/useToolsOAuthFlow.tsx",
+      "sha256": "f9026163fd2587fe65544f4a02b1694be160cc63215fd47c168db23a1df55cd7"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/hooks/useUserMcpOAuthFlow.tsx",
+      "sha256": "33905fa8492015915f31343423843cb42bd0326c2e47d1c75704c0d601c81153"
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/layout.tsx",
+      "sha256": "9e6de2a7a24c023b735662766a1d158e02e936e419fab7e5733c986d916870b2"
+    }
+  ],
+  "missing": [
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/admin-panel/_components/AdminPanel.tsx",
+      "messages": [
+        "Are you sure you want to delete the IP address:",
+        "Go to &apos;Internal Users&apos; page to add other admins.",
+        "If you need to login without sso, you can access"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/AgentIdentityDetails.tsx",
+      "messages": [
+        "· Mode:"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/AgentIdentityFields.tsx",
+      "messages": [
+        "Agent.Invoke",
+        "LiteLLM verifies the agent&apos;s Entra token before matching this identity. Saving these fields configures the binding; an authenticated request provides verification. Runtime authentication headers are configured separately.",
+        "Users must first sign in through this gateway&apos;s Microsoft SSO. Subsequent delegated calls must satisfy both user and agent permissions.",
+        "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/AgentKillSwitchDangerZone.tsx",
+      "messages": [
+        "Calls the configured webhook to stop this agent&apos;s upstream runtime. This can cause an outage for everyone using the agent and cannot be undone from LiteLLM",
+        "immediately. Whatever that webhook does to the agent is outside LiteLLM&apos;s control and cannot be reverted here"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/AgentsPanel.tsx",
+      "messages": [
+        "Are you sure you want to delete agent:"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/KillSwitchFormFields.tsx",
+      "messages": [
+        "X-API-Key",
+        "https://example.com/hooks/kill-agent",
+        "{\"reason\": \"manual kill switch\"}"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/add_agent_form.tsx",
+      "messages": [
+        "Budgets &amp; Rate Limits",
+        "Enable &quot;Require x-litellm-trace-id on calls BY this agent&quot; in Tracing to configure budgets and rate limits.",
+        "GENERIC"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/agent_card_discovery.tsx",
+      "messages": [
+        "Paste the upstream agent&apos;s base URL. We&apos;ll try",
+        "Using the connection details you entered above. We&apos;ll fetch:",
+        "https://upstream-agent.example.com"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/agents/_components/agent_info.tsx",
+      "messages": [
+        "Click &quot;Edit Settings&quot; to modify agent configuration."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/api-reference/_components/APIReferenceView.tsx",
+      "messages": [
+        "Langchain Py",
+        "LlamaIndex",
+        "OpenAI Python SDK"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/budgets/_components/BudgetTableColumns.tsx",
+      "messages": [
+        "RPM",
+        "TPM"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/budgets/_components/budget_modal.tsx",
+      "messages": [
+        "A human-friendly name for the budget",
+        "Daily token budget for batch submissions. When set, batches are charged against this instead of TPM/RPM.",
+        "Leave blank for no LiteLLM limit. Provider rate limits still apply.",
+        "Max Requests per minute",
+        "Max Tokens per day (batch)",
+        "Max Tokens per minute"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/budgets/_components/edit_budget_modal.tsx",
+      "messages": [
+        "Daily token budget for batch submissions. When set, batches are charged against this instead of TPM/RPM.",
+        "Edit Budget",
+        "Leave blank for no LiteLLM limit. Provider rate limits still apply.",
+        "Max Requests per minute",
+        "Max Tokens per day (batch)",
+        "Max Tokens per minute"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/caching/_components/cache_dashboard.tsx",
+      "messages": [
+        "(cached input tokens from Anthropic, OpenAI, etc.) is not shown here; see &quot;Prompt Caching Metrics&quot; on the Usage page or individual requests in the Logs page.",
+        "Analytics for LiteLLM&apos;s"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/caching/_components/cache_health.tsx",
+      "messages": [
+        "litellm_settings.cache_params"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/change-password/ChangePasswordForm.tsx",
+      "messages": [
+        "Enter your current password and choose a new one. The new password must meet this proxy&apos;s password policy."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-optimization/_components/AutoRouterSummaryTable.tsx",
+      "messages": [
+        "Savings are estimated against each router&apos;s premium baseline. Token totals and unit costs are unavailable for usage recorded before token tracking; unit cost also requires nonzero tokens."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-optimization/_components/PromptCompressionTab.tsx",
+      "messages": [
+        "Applying compression to all requests is available to all users. Enabling it selectively per key or team is a LiteLLM Enterprise feature. Get a trial key",
+        "headroom-compression",
+        "https://your-headroom-endpoint"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-optimization/_components/ShadowEvalSection.tsx",
+      "messages": [
+        "Comparing",
+        "Each arm is priced as its completion plus its own routing classifier call, measured on the same judged turns; the judge&apos;s cost is excluded from both arms",
+        "Shadowing",
+        "traffic",
+        "via"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-optimization/_components/TierTurnsChart.tsx",
+      "messages": [
+        "Turns each tier served. Turns the classifier sent to the default model belong to no tier and are not counted here, so this can total less than the router&apos;s turns."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-tracking/_components/add_provider_form.tsx",
+      "messages": [
+        "claude-*"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/cost-tracking/_components/cost_tracking_settings.tsx",
+      "messages": [
+        "Click &quot;Add Provider Discount&quot; to get started",
+        "Click &quot;Add Provider Margin&quot; to get started",
+        "Select a provider (or &quot;Global&quot; for all providers) and configure the margin. You can use percentage-based or fixed amount."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/GuardrailTestPanel.tsx",
+      "messages": [
+        "Enter",
+        "JSON object forwarded to the guardrail as request_data[&apos;metadata&apos;]. Custom guardrails can read per-request configuration from it.",
+        "Shift+Enter",
+        "{\"forbidden_topics\": [\"tax\", \"finance\"]}"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/TeamGuardrailsTab.tsx",
+      "messages": [
+        "&quot;",
+        "When enabled, the caller&apos;s LiteLLM API key is forwarded as an",
+        "header to your guardrail endpoint. This allows your guardrail to authenticate model calls using the original caller&apos;s credentials.",
+        "https://your-guardrail-api.com/v1/check",
+        "{\"description\": \"Detects PII in requests\"}",
+        "{\"forward_api_key\": true, \"headers\": {\"X-Custom\": \"value\"}}"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/content_filter/CompetitorIntentConfiguration.tsx",
+      "messages": [
+        ": Log only; allow request. Below Low -&gt; allow with no action",
+        ": Treat as full competitor comparison -&gt; uses &quot;Competitor comparison&quot; policy",
+        ": Treat as possible comparison -&gt; uses &quot;Possible competitor comparison&quot; policy",
+        "Classify competitor intent by confidence (0–1). Higher confidence -&gt; stronger intent."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/content_filter/ContentFilterManager.tsx",
+      "messages": [
+        "You have unsaved changes to patterns or keywords. Remember to click &quot;Save Changes&quot; at the bottom."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/custom_code/CustomCodeModal.tsx",
+      "messages": [
+        "(post_call)",
+        "(pre_call)",
+        "(pre_mcp_call)",
+        "structured_messages",
+        "texts",
+        "tool_calls",
+        "{\"texts\": [\"test message\"], ...}"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/guardrail_garden_card.tsx",
+      "messages": [
+        "% &middot;"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/guardrail_garden_detail.tsx",
+      "messages": [
+        "litellm/"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/llm_judge/LLMJudgeFields.tsx",
+      "messages": [
+        "— must add up to 100%"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/pii_components.tsx",
+      "messages": [
+        "Select All &amp; Block",
+        "Select All &amp; Mask"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/tool_permission/ToolPermissionRulesEditor.tsx",
+      "messages": [
+        "^email@.*$",
+        "^function$",
+        "^mcp__github_.*$",
+        "messages[0].content",
+        "unique_rule_id"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails-monitor/_components/EvaluationSettingsModal.tsx",
+      "messages": [
+        "response_format: json_schema"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/guardrails-monitor/_components/GuardrailUsageBreakdown.tsx",
+      "messages": [
+        "Usage &amp; Cost"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/home/_components/HomePage.tsx",
+      "messages": [
+        "What&apos;s new in LiteLLM?"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/AwsSigV4Fields.tsx",
+      "messages": [
+        "bedrock-agentcore",
+        "us-east-1"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/CreateMCPServer.tsx",
+      "messages": [
+        "https://github.com/org/mcp-server",
+        "https://your-mcp-server.com"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/IdJagFormFields.tsx",
+      "messages": [
+        "https://upstream.example.com",
+        "https://upstream.example.com/mcp",
+        "https://upstream.example.com/oauth2/token",
+        "https://your-org.okta.com/oauth2/v1/token",
+        "my-signing-key-1",
+        "urn:ietf:params:oauth:token-type:id_token"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/MCPNetworkSettings.tsx",
+      "messages": [
+        "Define which IP ranges are part of your private network. Callers from these IPs can see all MCP servers. Callers from any other IP can only see servers marked &quot;Available on Public Internet&quot;."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/MCPPermissionManagement.tsx",
+      "messages": [
+        "Enable if this server should be &quot;public&quot; to all keys."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/MCPSubmissionsTab.tsx",
+      "messages": [
+        "&quot;"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/MCPToolsetsTab.tsx",
+      "messages": [
+        "tools)"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/OAuthFormFields.tsx",
+      "messages": [
+        "https://auth.example.com/oauth/token",
+        "https://example.com/oauth/authorize",
+        "https://example.com/oauth/register",
+        "https://example.com/oauth/token",
+        "https://issuer.example.com",
+        "{\n  \"organization\": \"my-org\",\n  \"team.id\": \"123\"\n}"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/OpenAPIFormSection.tsx",
+      "messages": [
+        "https://petstore3.swagger.io/api/v3/openapi.json"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/OpenApiByokFields.tsx",
+      "messages": [
+        "https://docs.example.com/api-keys"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/PassthroughAuthorizeSection.tsx",
+      "messages": [
+        "https://login.microsoftonline.com/<tenant-id>/oauth2/v2.0/authorize",
+        "https://login.microsoftonline.com/<tenant-id>/oauth2/v2.0/token"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/StdioAvailability.tsx",
+      "messages": [
+        ". Until then this server cannot start or be saved as stdio."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/TokenExchangeFormFields.tsx",
+      "messages": [
+        "api://<app-id>/.default",
+        "https://idp.example.com/oauth2/token",
+        "https://upstream.example.com",
+        "urn:ietf:params:oauth:token-type:access_token"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/ToolTestPanel.tsx",
+      "messages": [
+        "Configure the input parameters and click &quot;Call Tool&quot; to see the results here.",
+        "JSON"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/TruePassthroughWarning.tsx",
+      "messages": [
+        "Anyone who can reach the gateway can call this server without a LiteLLM key. The caller&apos;s Authorization header is forwarded to the upstream verbatim, per-key and per-team rate limits and spend tracking do not apply, and the upstream is fully responsible for authenticating callers. Choose OAuth Delegate instead if callers should still authenticate to LiteLLM."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/UpstreamTokenHeaderField.tsx",
+      "messages": [
+        "Authorization"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/mcp_connect.tsx",
+      "messages": [
+        "Cursor",
+        "LiteLLM Proxy",
+        "OpenAI API",
+        "Streamable HTTP"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/mcp_server_cost_config.tsx",
+      "messages": [
+        "Configure costs for this MCP server&apos;s tool calls. Set a default rate and per-tool overrides."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/mcp_server_edit.tsx",
+      "messages": [
+        "https://petstore3.swagger.io/api/v3/openapi.json",
+        "https://your-mcp-server.com",
+        "{\n  \"KEY\": \"value\"\n}"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/mcp_tool_configuration.tsx",
+      "messages": [
+        "&quot;",
+        "No tools found matching &quot;",
+        "Override how this tool&apos;s name appears to users. Leave blank to use original."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/mcp_tools.tsx",
+      "messages": [
+        "&quot;",
+        "No tools match &quot;",
+        "This server requires additional headers. Click &quot;Configure&quot; to provide values."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/memory/_components/MemoryEditModal.tsx",
+      "messages": [
+        "{\"tags\": [\"example\"]}"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/models-and-endpoints/components/AccessGroupBudgetModal.tsx",
+      "messages": [
+        "&quot;",
+        "Every key granted this access group by name draws from this one budget. A key that reaches the group&apos;s models through a wildcard or",
+        "budget for &quot;"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/models-and-endpoints/components/AllModelsTab.tsx",
+      "messages": [
+        "&quot; on the",
+        "To access these models, create a Virtual Key and select Team as &quot;"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/models-and-endpoints/panels/AccessGroupBudgetsPanel.tsx",
+      "messages": [
+        "A model access group can carry one budget that every key granted the group by name draws from together. Keys that reach the group&apos;s models through a wildcard or all-proxy-models are not charged against it."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/organizations/_components/OrganizationsPanel.tsx",
+      "messages": [
+        "This is a LiteLLM Enterprise feature, and requires a valid key to use. Get a trial key"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/AgentBuilderView.tsx",
+      "messages": [
+        "&quot;? This cannot be undone.",
+        "Are you sure you want to delete &quot;",
+        "This agent cannot be updated or deleted here (missing model id). Manage it from Models &amp; Endpoints.",
+        "litellm_agent",
+        "product@berri.ai"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/ChatUI.tsx",
+      "messages": [
+        "A &quot;GitHub Read-only&quot; toolset might include only",
+        "MCP"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/FilePreviewCard.tsx",
+      "messages": [
+        "PDF"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/SearchResultsDisplay.tsx",
+      "messages": [
+        "&quot;"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/SessionManagement.tsx",
+      "messages": [
+        "API"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/compareUI/CompareUI.tsx",
+      "messages": [
+        "PDF",
+        "file-pdf"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/complianceUI/ComplianceUI.tsx",
+      "messages": [
+        "CSV",
+        "Enter",
+        "Shift+Enter",
+        "prompts"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/systemOneUI/OpenAIDecisionsForm.tsx",
+      "messages": [
+        "This request has a shape the form can&apos;t show."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/systemOneUI/SystemOneForm.tsx",
+      "messages": [
+        "This request has a shape the form can&apos;t show."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/components/systemOneUI/SystemOneUI.tsx",
+      "messages": [
+        "/v1/decisions",
+        "/v1/systemone",
+        "cURL"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/playground/page.tsx",
+      "messages": [
+        "Agent Builder (Experimental)"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/add_policy_form.tsx",
+      "messages": [
+        "You&apos;ll be taken to the Flow Builder to design your policy logic visually."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/ai_suggestion_modal.tsx",
+      "messages": [
+        "Enter"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/guardrail_selection_modal.tsx",
+      "messages": [
+        "Select at least one guardrail to create, or click &quot;Use Template&quot; to proceed without creating new guardrails."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/index.tsx",
+      "messages": [
+        "). Use this to enforce policies across groups, e.g. &quot;all keys tagged",
+        "Learn more about attachments -&gt;",
+        "Learn more in the documentation -&gt;",
+        "Policy attachments control where your policies apply. Policies don&apos;t do anything until you attach them to specific teams, keys, models, tags, or globally.",
+        "get HIPAA guardrails.&quot; Supports wildcards ("
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/pipeline_flow_builder.tsx",
+      "messages": [
+        "Choose a test source above (quick chat or a compliance dataset) and click &quot;Run Test&quot;"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/policy_test_panel.tsx",
+      "messages": [
+        "Fill in one or more fields above and click &quot;Simulate&quot; to see which policies and guardrails would apply to that request.",
+        "Simulate a request to see which policies and guardrails would apply. Select a team, key, model, or tags below and click &quot;Simulate&quot; to see the results."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/policies/_components/template_parameter_modal.tsx",
+      "messages": [
+        "alternate spellings &amp; variations auto-generated for guardrail matching"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/projects/_components/ProjectDetailsPage.tsx",
+      "messages": [
+        "(Unlimited)"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/index.tsx",
+      "messages": [
+        "DOTPROMPT"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/search-tools/_components/SearchConnectionTest.tsx",
+      "messages": [
+        "Review the provider&apos;s documentation for any additional requirements"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/skills/_components/add_plugin_form.tsx",
+      "messages": [
+        "author@example.com",
+        "https://github.com/org/repo or https://bucket.s3.amazonaws.com/my-skill.zip",
+        "my-skill",
+        "plugins/my-skill",
+        "search, web, api",
+        "workflows"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/telemetry/_components/TelemetryEnvBanner.tsx",
+      "messages": [
+        "Set on this proxy:"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/telemetry/_components/TelemetrySettingsPage.tsx",
+      "messages": [
+        ". Changes apply from the next window",
+        "Could not load telemetry settings:",
+        "Helps catch:",
+        "Slices by:"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/ui-theme/UIThemeSettings.tsx",
+      "messages": [
+        "https://example.com/favicon.ico",
+        "https://example.com/logo-dark.png",
+        "https://example.com/logo.png"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/usage/_components/components/EntityUsage/EntityUsage.tsx",
+      "messages": [
+        "Fetching agent data failed, so the totals below may be empty rather than final. Reload the page to try again.",
+        "Fetching spend data failed, so the totals below may be empty rather than final. Reload the page to try again."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/usage/_components/components/UsageAIChatPanel.tsx",
+      "messages": [
+        "Ask AI",
+        "Ask a question about your usage",
+        "Ask about your spend, models, keys, and trends",
+        "Ask about your usage...",
+        "Clear chat",
+        "Enter to send",
+        "Filter:",
+        "Select a model (optional, defaults to gpt-4o-mini)",
+        "e.g. &quot;Which model costs me the most?&quot;"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/usage/_components/components/UsagePageView.tsx",
+      "messages": [
+        "&quot; in this date range",
+        "Ask AI",
+        "Fetching spend data failed, so the totals below may be empty rather than final. Reload the page to try again.",
+        "No models match &quot;"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/users/_components/BulkEditUsers.tsx",
+      "messages": [
+        "Users will be added with &quot;user&quot; role by default. All users will be added to each selected team.",
+        "user(s)..."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/users/_components/view_users/UsersTable.tsx",
+      "messages": [
+        "SSO ID"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/users/_components/view_users/UsersTableColumns.tsx",
+      "messages": [
+        "SSO ID"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/users/_components/view_users.tsx",
+      "messages": [
+        "selected)"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/S3VectorsConfig.tsx",
+      "messages": [
+        "Vector buckets and indexes will be automatically created if they don&apos;t exist",
+        "us-west-2"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/VectorStoreForm.tsx",
+      "messages": [
+        "Note the corpus ID from the Vertex AI console (now labeled &quot;RAG Engine&quot; in Google Cloud)",
+        "Note: Google Cloud has renamed this to &quot;Agent Search&quot; in its console — the steps below still apply.",
+        "Note: Google Cloud has renamed this to &quot;RAG Engine&quot; in its console — the steps below still apply.",
+        "You know the field names your documents use for their text and their embedding. If they are not &quot;text&quot; and &quot;embedding&quot;, set them below",
+        "and enter it in the Engine ID field. The Vector Store ID is still required as the LiteLLM-side name for this record, but it isn&apos;t used in the GCP URL when Engine ID is set.",
+        "https://github.com/BerriAI/litellm-pgvector",
+        "{\"key\": \"value\"}"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/vector_store_info.tsx",
+      "messages": [
+        "{\"key\": \"value\"}"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/(dashboard)/workflows/WorkflowRuns.tsx",
+      "messages": [
+        "data:",
+        "type:"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/chat/page.tsx",
+      "messages": [
+        "Chat history won&apos;t be saved in this browser session",
+        "Chat with 100+ LLMs + MCP tools; authenticate once, use them here.",
+        "How can I help you today?",
+        "Open Integrations -&gt;",
+        "Search models...",
+        "connected"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/login/LoginPage.tsx",
+      "messages": [
+        "By default, Username is",
+        "Single Sign-On (SSO) is enabled. LiteLLM no longer automatically redirects to the SSO login flow upon loading this page. To re-enable auto-redirect-to-SSO, set",
+        "and Password is your set LiteLLM Proxy",
+        "in your environment configuration.",
+        "🚅 LiteLLM"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/mcp/oauth/callback/page.tsx",
+      "messages": [
+        "LiteLLM MCP OAuth"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/moyai/page.tsx",
+      "messages": [
+        "Continue to"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/app/onboarding/OnboardingFormBody.tsx",
+      "messages": [
+        "SSO",
+        "🚅 LiteLLM"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/AIHub/DecisionModelGarden.tsx",
+      "messages": [
+        "across",
+        "decision"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/AIHub/ModelHubTable.tsx",
+      "messages": [
+        ", not",
+        "Decision models answer on",
+        "Make models, agents, and MCP servers public for developers to know what&apos;s available."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/AIHub/UsefulLinksManagement.tsx",
+      "messages": [
+        "Manage the links that are displayed under &apos;Useful Links&apos; on the public model hub.",
+        "https://example.com"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/AIHub/forms/MakeAgentPublicForm.tsx",
+      "messages": [
+        "Once you make these agents public, anyone who can go to the",
+        "will be able to know they exist on the proxy.",
+        "will be made public"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/AIHub/forms/MakeMCPPublicForm.tsx",
+      "messages": [
+        ". Legacy mode may still list servers with public IP access enabled",
+        "Anyone who can open",
+        "Saving replaces the publication list with",
+        "can discover published servers. Explicitly published server IDs also allow requests from public IPs. Authentication and access permissions still apply"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/AIHub/forms/MakeModelPublicForm.tsx",
+      "messages": [
+        "Once you make these models public, anyone who can go to the",
+        "will be able to know they exist on the proxy.",
+        "will be made public"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/CloudZeroCostTracking/CloudZeroCreateModal.tsx",
+      "messages": [
+        "UTC"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/CloudZeroCostTracking/CloudZeroUpdateModal.tsx",
+      "messages": [
+        "UTC"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/CommandPalette/CommandPalette.tsx",
+      "messages": [
+        "LiteLLM",
+        "No results for “",
+        "esc"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/DeletedKeysPage/DeletedKeysPage.tsx",
+      "messages": [
+        "Deleted key auditing is graduating from beta into our Enterprise audit &amp; compliance suite."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/DeletedTeamsPage/DeletedTeamsPage.tsx",
+      "messages": [
+        "Deleted team auditing is graduating from beta into our Enterprise audit &amp; compliance suite."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/DeploymentHealth/DeploymentWarningContent.tsx",
+      "messages": [
+        "Enterprise features are now disabled. Reach out to",
+        "Renew before it lapses to keep enterprise features. Reach out to",
+        "to restore access"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/DeprecationBanner.tsx",
+      "messages": [
+        "for details."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/MSTeamsSettings.tsx",
+      "messages": [
+        "Required *"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/ModelInfoEditForm.tsx",
+      "messages": [
+        "{\n  \"rpm\": 100,\n  \"timeout\": 0,\n  \"stream_timeout\": 0\n}",
+        "{\"gpt-4\": 100, \"claude-v1\": 200}"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Navbar/ViewSwitcher.tsx",
+      "messages": [
+        "Moyai"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/CyberArk/CyberArk.tsx",
+      "messages": [
+        "CyberArk Conjur"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/HashicorpVault/HashicorpVault.tsx",
+      "messages": [
+        "Hashicorp Vault",
+        "Secrets must be stored with the field name &quot;key&quot;"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/MCPSemanticFilterSettings/MCPSemanticFilterSettings.tsx",
+      "messages": [
+        "Filter MCP tools semantically based on query relevance. This reduces context window size and improves tool selection accuracy. Click &apos;Save Settings&apos; to apply changes across all pods (takes effect within 10 seconds)."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/MCPToolSearchSettings/MCPToolSearchSettings.tsx",
+      "messages": [
+        "Controls the",
+        "my_server-get_rates\nmy_server-list_accounts",
+        "virtual tool that native MCP clients call to discover tools. With an embedding model set, tools are ranked by the meaning of their name and description, so a query like &quot;FX&quot; finds a &quot;foreign exchange rates&quot; tool. Without one, keyword matching is used. Callers only ever see tools their key, team and server permissions already allow."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/PluginSettings/PluginSettings.tsx",
+      "messages": [
+        "Each plugin must expose",
+        "https://your-plugin.example.com",
+        "litellm-platform-plugin",
+        "returning nav items and capabilities."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/SSOSettings/Modals/BaseSSOSettingsForm.tsx",
+      "messages": [
+        "https://example.com"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/UISettings/UISettings.tsx",
+      "messages": [
+        "Moyai"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/AdminSettings/WebSearchInterceptionSettings/WebSearchInterceptionSettings.tsx",
+      "messages": [
+        "Interception is switched on for the cluster, but the proxy serving this page has not applied it. That is expected for about 10 seconds after a change or a restart. If it persists, check that proxy&apos;s logs: requests it handles are not being intercepted.",
+        "Serve web search tool calls from a configured search tool instead of passing them upstream, so models without native web search can still answer with fresh results. Click &apos;Save Settings&apos; to apply changes across all pods (takes effect within 10 seconds)."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/RouterSettings/Fallbacks/FallbackGroupConfig.tsx",
+      "messages": [
+        "(Max",
+        "fallbacks at a time)"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Settings/RouterSettings/Fallbacks/Fallbacks.tsx",
+      "messages": [
+        ", received model=",
+        ". See",
+        "Test model=",
+        "curl"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/SidebarAccountMenu/SidebarAccountMenu.tsx",
+      "messages": [
+        "LiteLLM"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/TeamSSOSettings.tsx",
+      "messages": [
+        "Default list of models that new teams can access."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/Teams.tsx",
+      "messages": [
+        "{\"namespace\": \"admin\", \"mount\": \"secret\", \"path_prefix\": \"litellm\"}",
+        "{\"region\": \"us\"}"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/TeamsPage/teamTableColumns.tsx",
+      "messages": [
+        "RPM",
+        "TPM"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/UIAccessControlForm.tsx",
+      "messages": [
+        "ui-access-group"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/UsagePage/components/KeyActivityPanel.tsx",
+      "messages": [
+        "&quot; in this date range",
+        "No keys match &quot;"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/AdaptiveRoutingConfig.tsx",
+      "messages": [
+        "% cost)",
+        "% quality /",
+        "Quality vs. Cost ("
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/AffinityControls.tsx",
+      "messages": [
+        "Refreshes after every request that reuses a pin. Empty tracks the backend default of"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/AutoRouterClassifierTabs.tsx",
+      "messages": [
+        "Bespoke Nimble",
+        "Databricks",
+        "Fuse v2",
+        "Jev",
+        "Laya"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/AutoRouterRoutingTest.tsx",
+      "messages": [
+        "Send a prompt through this router&apos;s classifier to see which model it would pick, and why. The prompt is only classified: nothing is sent to the model it routes to."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ClassificationMethodConfig.tsx",
+      "messages": [
+        "(or 2+ reasoning markers with a score of at least",
+        ": Score",
+        ": Score &gt;",
+        ": Score &lt;",
+        "Let the classifier read the assistant&apos;s replies, so difficulty the model stated rather than the user stays visible: a plan the assistant calls complex, approved with &quot;yes&quot;, is classified on the work being approved. Context Window Size then counts the last N turns across both roles rather than the last N user turns.",
+        "Under",
+        "characters there is no room to quote a turn that does not already fit, so a long conversation reaches the classifier with no context at all. Set Context Window Size to 0 to turn context off deliberately."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ClassifierPromptEditor.tsx",
+      "messages": [
+        "Prefilled from the",
+        "rubric this router would send at a context window of"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ClassifierTypeRadios.tsx",
+      "messages": [
+        "(default), rule-based scoring with no API calls and &lt;1ms latency"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ComplexityRouterConfig.tsx",
+      "messages": [
+        "&middot;",
+        "tier is required"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ContextWindowEscalationConfig.tsx",
+      "messages": [
+        "Fraction of a model&apos;s window the counted prompt must fit within, above 0 up to 1. Empty tracks the backend default of 0.95.",
+        "When a prompt provably cannot fit the decided tier&apos;s context windows, route it to the lowest tier whose window holds it instead of letting the provider reject it. Disabled by default. Off means requests dispatch on complexity alone."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/DecisionModelNote.tsx",
+      "messages": [
+        "(OpenAI format) or",
+        "(System One format).",
+        "For decision requests, call"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/EscalationKeywords.tsx",
+      "messages": [
+        "Optional: when a user message contains one of these phrases, the request is bumped one tier higher than it would otherwise route to. Matching is case-sensitive, so &quot;LITELLM ESCALATE&quot; only fires on the exact, shouted form. Leave empty to disable."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/KeywordTierRules.tsx",
+      "messages": [
+        "Optional: route requests containing specific keywords directly to a tier, e.g. route &quot;invoice, refund, billing&quot; to the medium tier."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/OpeningPromptEditor.tsx",
+      "messages": [
+        "- \"what is the capital of France?\" -> SIMPLE"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ReminderMarkers.tsx",
+      "messages": [
+        ", when choosing a model. Leave this empty to keep the defaults. Add custom opening and closing tags to ignore the text between them when routing. Custom pairs replace the defaults, so include any built-in pairs you still need. The selected model still receives the full message. Matching is case-insensitive.",
+        "</note>",
+        "<note>",
+        "Auto Router already ignores built-in reminder tags, such as"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/ResponseFormatControls.tsx",
+      "messages": [
+        "Cap max_tokens at the tier model&apos;s output ceiling",
+        "Replace the caller&apos;s max_tokens with the routed tier model&apos;s output ceiling so one client value fits every tier. Off forwards the caller&apos;s value unchanged."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/RouterConfigBuilder.tsx",
+      "messages": [
+        "No routes configured. Click &quot;Add Route&quot; to get started."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/advanced_settings.tsx",
+      "messages": [
+        "litellm.completion() call",
+        "{\n                  \"mode\": \"chat\"\n                }",
+        "{\n                  \"rpm\": 100,\n                  \"timeout\": 0,\n                  \"stream_timeout\": 0\n                }"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/auto_router_connection_test.tsx",
+      "messages": [
+        "(embedding)"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_model/conditional_public_model_name.tsx",
+      "messages": [
+        ", and choose",
+        "If you name your public model",
+        "LiteLLM sends",
+        "as the LiteLLM model",
+        "to the provider"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/add_pass_through.tsx",
+      "messages": [
+        "Add authentication tokens and other required headers",
+        "bria",
+        "https://engine.prod.bria-api.com"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/bulk_create_users_button.tsx",
+      "messages": [
+        "Add your users&apos; information to the spreadsheet",
+        "Budget reset period (e.g., &quot;30d&quot;, &quot;1mo&quot;)",
+        "Comma-separated allowed models (e.g., &quot;gpt-3.5-turbo,gpt-4&quot;)",
+        "Comma-separated team IDs (e.g., &quot;team-1,team-2&quot;)",
+        "Maximum budget as a number (e.g., &quot;100&quot;)",
+        "User&apos;s email address (required)",
+        "User&apos;s role (one of: &quot;proxy_admin&quot;, &quot;proxy_admin_viewer&quot;, &quot;internal_user&quot;, &quot;internal_user_viewer&quot;)",
+        "budget_duration",
+        "max_budget",
+        "user_email",
+        "user_role"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat/ChatShell.tsx",
+      "messages": [
+        "This is a pre-v0 feature. Do not use in production, it may change unexpectedly. Please share feedback"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat/ConversationList.tsx",
+      "messages": [
+        "No conversations yet",
+        "Start a new chat above"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat/LogsPanel.tsx",
+      "messages": [
+        "out)"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat/MCPCredentialsTab.tsx",
+      "messages": [
+        ". You&apos;ll need to reconnect to use it in chat again.",
+        "This removes the stored OAuth credential for",
+        "and click",
+        "to authorize an MCP server"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/chat_ui/ResponseMetrics.tsx",
+      "messages": [
+        "TTFT"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/claude_code_plugins/skill_detail.tsx",
+      "messages": [
+        "Don&apos;t have the marketplace configured yet?",
+        "If you see &quot;Plugin",
+        "not found in marketplace&quot;, update the catalog first:",
+        "~/.claude/settings.json"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/cloudzero_export_modal.tsx",
+      "messages": [
+        "CloudZero"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/KeyLifecycleSettings.tsx",
+      "messages": [
+        "When rotation occurs, you&apos;ll receive a notification with the new key. The old key will be deactivated after a brief grace period."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/LoadingScreen.tsx",
+      "messages": [
+        "🚅 LiteLLM"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/ModelAliasManager.tsx",
+      "messages": [
+        "&nbsp;&nbsp;# No aliases configured yet",
+        "&nbsp;&nbsp;&quot;",
+        "&quot;",
+        "&quot;: &quot;",
+        "Here&apos;s how your current aliases would look in the config:",
+        "model_aliases:"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/PassThroughGuardrailsSection.tsx",
+      "messages": [
+        "+ documents[*]",
+        "+ query",
+        "+ results[*]",
+        "• choices[*].message.content",
+        "• documents[*].text",
+        "• messages[*].content",
+        "• query",
+        "• results[*].text"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/PassThroughSecuritySection.tsx",
+      "messages": [
+        "Authentication (Premium)",
+        "Setting authentication for pass-through endpoints is a LiteLLM Enterprise feature. Get a trial key"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/common_components/PremiumLoggingSettings.tsx",
+      "messages": [
+        "Setting Key/Team logging settings is a LiteLLM Enterprise feature. Global Logging Settings are available for all free users. Get a trial key",
+        "✨ datadog-logging",
+        "✨ langfuse-logging"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/email_settings.tsx",
+      "messages": [
+        "Required *"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/key_team_helpers/ModelMaxBudgetEditor.tsx",
+      "messages": [
+        "Cap spend per model over its own window. A budget set on the bare model name also covers the provider-prefixed spelling of that model."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/key_team_helpers/TagRateLimitEditor.tsx",
+      "messages": [
+        "RPM"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/leftnav.tsx",
+      "messages": [
+        "Lens",
+        "LiteLLM"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/liteadmin/LiteAdmin.tsx",
+      "messages": [
+        "Add a chat model to your gateway to use LiteAdmin.",
+        "Approval needed",
+        "Ask LiteAdmin",
+        "Ask LiteAdmin…",
+        "Close LiteAdmin",
+        "Control your entire gateway.",
+        "LiteAdmin",
+        "LiteAdmin chats",
+        "LiteAdmin model",
+        "This gateway uses a different address. LiteAdmin will send your existing session credential to the address shown above.",
+        "Use a model you trust with your gateway data.",
+        "Wait for this change to finish"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/liteadmin/LiteAdminConversation.tsx",
+      "messages": [
+        "Check budgets, inspect usage, or manage keys and teams. You review every change before it runs.",
+        "How can I help?",
+        "LiteAdmin conversation",
+        "LiteAdmin is working"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/liteadmin/LiteAdminHomeComposer.tsx",
+      "messages": [
+        "Message LiteAdmin"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/audit/AuditLogDrawer/AuditLogDrawer.tsx",
+      "messages": [
+        "Token:"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/audit/AuditLogsPanel.tsx",
+      "messages": [
+        "Here&apos;s a preview of what Audit Logs offer:"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/DrawerHeader.tsx",
+      "messages": [
+        "x-litellm-call-id",
+        "x-litellm-call-id:"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/LogDetailContent.tsx",
+      "messages": [
+        "JSON",
+        "Loading request &amp; response data..."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/sections/GuardrailViewer/GuardrailViewer.tsx",
+      "messages": [
+        "Guardrails &amp; Policy Compliance"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/detail/sections/ToolsSection/ToolExpandedContent.tsx",
+      "messages": [
+        "JSON"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/request/RequestLogsTableColumns.tsx",
+      "messages": [
+        "MCP",
+        "x-litellm-call-id:"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/logs/request/TypeBadges.tsx",
+      "messages": [
+        "LLM",
+        "MCP"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/mcp_server_management/MCPToolPermissions.tsx",
+      "messages": [
+        "&quot; has 0 servers",
+        "Access group &quot;"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/mcp_tools/ByokCredentialModal.tsx",
+      "messages": [
+        "&apos;s API.",
+        "Connect &amp; Authorize"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_add/GithubCopilotConnectModal.tsx",
+      "messages": [
+        "Connected as @"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_add/InternalIssuerJwks.tsx",
+      "messages": [
+        "Register this JWKS with the Issuer URL and Subject above as a federation rule under Settings &gt; Workload identity in the Claude Console. Then fill in its Federation Rule ID and Organization ID at the top of this form and update the credential. The JWKS comes from the saved signing key, so update after changing the key and before copying."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_add/UserConnectionsPanel.tsx",
+      "messages": [
+        "Connected as @"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/model_group_alias_settings.tsx",
+      "messages": [
+        "&nbsp;&nbsp;&nbsp;&nbsp;# No aliases configured yet",
+        "&nbsp;&nbsp;&nbsp;&nbsp;&quot;",
+        "&nbsp;&nbsp;model_group_alias:",
+        "&quot;",
+        "&quot;: &quot;",
+        "Create aliases for your model groups to simplify API calls. For example, you can create an alias &apos;gpt-4o&apos; that points to &apos;gpt-4o-mini-openai&apos; model group.",
+        "Here&apos;s how your current aliases would look in the config.yaml:",
+        "router_settings:"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/molecules/DecisionModelsBanner.tsx",
+      "messages": [
+        ", or try them in the Decisions playground.",
+        "Call them at"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/molecules/models/ModelPricingSummary.tsx",
+      "messages": [
+        "/1M tokens",
+        "Input: $",
+        "Output (",
+        "Output:",
+        "Output: $",
+        "Overrides the model cost map for"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/moyai/MoyaiLanding.tsx",
+      "messages": [
+        "Moyai",
+        "github.com/BerriAI/moyai",
+        "https://moyai.your-company.com"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/object_permissions_view.tsx",
+      "messages": [
+        "Private plugin access is suspended: access group",
+        "not found. Only enabled (public) Claude Code plugins are visible until the id is removed or the group recreated."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/organisms/RegenerateKeyModal.tsx",
+      "messages": [
+        "Current expiry:",
+        "New expiry:"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/organisms/create_key_button.tsx",
+      "messages": [
+        "https://www.litellm.ai/enterprise"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/organization/organization_view.tsx",
+      "messages": [
+        "Created:",
+        "Max:"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/pass_through_info.tsx",
+      "messages": [
+        "https://api.example.com",
+        "{\"Authorization\": \"Bearer your-token\", \"Content-Type\": \"application/json\"}"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/permissions/MCPServerPermissions.tsx",
+      "messages": [
+        "No MCP servers — this key is blocked from all MCP servers, including its team&apos;s servers"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/price_data_reload.tsx",
+      "messages": [
+        "Scheduled every",
+        "This will automatically fetch the latest pricing data from the remote source every",
+        "hours."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/public_model_hub.tsx",
+      "messages": [
+        ") that matches this pattern.",
+        ", you can use any string (",
+        "Built with litellm: v",
+        "Finds every published model whose name contains what you type, across all pages. Try &apos;grok&apos;, &apos;claude&apos;, &apos;gpt-4&apos;, or &apos;sonnet&apos;",
+        "For example, with",
+        "This model uses wildcard routing. You can pass any value where you see the",
+        "symbol."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/route_preview.tsx",
+      "messages": [
+        "/v1/text-to-image/base/model"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/router_settings/ConfigOwned.tsx",
+      "messages": [
+        "config.yaml"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/routing_groups/RoutingGroupModal.tsx",
+      "messages": [
+        "fast-chat",
+        "{ \"ttl\": 3600 }"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/routing_groups/index.tsx",
+      "messages": [
+        "Calls to",
+        "Models in",
+        "will fall back to the proxy&apos;s top-level routing strategy. This cannot be undone.",
+        "will stop working. Direct requests to its member models keep their existing routing behavior. This cannot be undone."
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/EditMembership.tsx",
+      "messages": [
+        "(Current:",
+        "user@example.com",
+        "user_123"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/ResetMemberBudgetsDialog.tsx",
+      "messages": [
+        ". Reset",
+        "Keep custom",
+        "a custom budget, so the new team default of $",
+        "to the default, or keep the custom",
+        "will not apply to"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/TeamInfo.tsx",
+      "messages": [
+        ", RPM",
+        ": TPM",
+        "Default Per-Model Budget (",
+        "Per-Model Budget (",
+        "example1@test.com, example2@test.com",
+        "per",
+        "{\"gpt-4\": 4096}",
+        "{\"namespace\": \"admin\", \"mount\": \"secret\", \"path_prefix\": \"litellm\"}",
+        "{\"region\": \"us\"}"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/TeamMemberTab.tsx",
+      "messages": [
+        ". Their spend is kept. Future changes to the team&apos;s member budget will apply to them again.",
+        ". This is the value checked against the member&apos;s budget. Total spend and logs are preserved.",
+        "Remove the custom budget for",
+        "Reset current cycle spend for",
+        "and put them back on the team default of",
+        "in this team to"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/team/TeamVirtualKeysTable.tsx",
+      "messages": [
+        "more model",
+        "more models"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/templates/key_edit_view.tsx",
+      "messages": [
+        "{\"gpt-4\": 100, \"claude-v1\": 200}",
+        "{\"gpt-4\": 4096}"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/templates/key_info_view.tsx",
+      "messages": [
+        "Lifetime tracking started with LiteLLM v1.103.0 on September 19, 2026 and was not backfilled, so this key&apos;s lifetime spend only counts usage since that upgrade.",
+        "USD"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/ui/tooltip.tsx",
+      "messages": [
+        "question-circle"
+      ]
+    },
+    {
+      "path": "ui/litellm-dashboard/src/components/update_model_credentials_modal.tsx",
+      "messages": [
+        "Only the API key is rotated here. Models that authenticate with an Azure AD token, AWS credentials, or a Vertex service-account JSON aren&apos;t supported yet; update those from the model&apos;s LiteLLM Params for now.",
+        "Update this model&apos;s API key. Only the new key is sent; the rest of the deployment configuration is left untouched."
+      ]
+    }
+  ],
+  "nativeMissing": []
+}
