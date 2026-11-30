@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "留空检查最新正式版；或指定 vX.Y.Z，例如 v1.108.0"
+        description: "留空检查最新正式版；或指定 tag，例如 v1.108.0"
         required: false
         type: string
 
@@ -40,62 +40,28 @@ jobs:
         id: target
         run: |
           set -euo pipefail
-          if [ -n "$INPUT_TAG" ]; then
-            tag="$INPUT_TAG"
-          else
-            tag=$(node --input-type=module -e '
-            import { github, selectRelease } from "./scripts/release.mjs";
-            const [latest, recent] = await Promise.all([
-              github(`repos/${process.env.UPSTREAM}/releases/latest`),
-              github(`repos/${process.env.UPSTREAM}/releases?per_page=100`),
-            ]);
-            const release = selectRelease([latest, ...recent]);
-            if (!release) throw new Error("没有可用的正式版");
-            process.stdout.write(release.tag_name);
-            ')
+          tag="$INPUT_TAG"
+          if [ -z "$tag" ]; then
+            tag=$(gh api "repos/$UPSTREAM/releases/latest" --jq .tag_name)
           fi
           echo "TAG=$tag" >> "$GITHUB_ENV"
           echo "tag=$tag" >> "$GITHUB_OUTPUT"
-      - name: 校验输入版本
-        run: |
-          set -euo pipefail
-          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "tag 必须是 vX.Y.Z" >&2; exit 1; }
-          node --input-type=module -e '
-          import { compareVersions } from "./scripts/release.mjs";
-          import fs from "node:fs";
-          const min = JSON.parse(fs.readFileSync("config.json", "utf8")).minimum_version;
-          if (compareVersions(process.env.TAG, min) < 0) {
-            throw new Error(`tag 低于最低版本 ${min}`);
-          }
-          '
-      - name: 解析上游不可变提交
-        id: ref
-        run: |
-          set -euo pipefail
-          sha=$(node --input-type=module -e '
-          import { github } from "./scripts/release.mjs";
-          const ref = await github(`repos/${process.env.UPSTREAM}/git/ref/tags/${encodeURIComponent(process.env.TAG)}`);
-          let object = ref.object;
-          for (let depth = 0; object.type === "tag" && depth < 4; depth++) {
-            object = (await github(`repos/${process.env.UPSTREAM}/git/tags/${object.sha}`)).object;
-          }
-          if (object.type !== "commit" || !/^[a-f0-9]{40}$/.test(object.sha)) {
-            throw new Error("上游 Tag 未指向有效提交");
-          }
-          process.stdout.write(object.sha);
-          ')
-          echo "sha=$sha" >> "$GITHUB_OUTPUT"
-      - name: 按不可变提交检出上游
+      - name: 检出上游
         uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
         with:
           repository: ${{ env.UPSTREAM }}
-          ref: ${{ steps.ref.outputs.sha }}
+          ref: ${{ steps.target.outputs.tag }}
           path: source
           persist-credentials: false
       - name: 应用当前汉化层并生成报告
         run: |
           set -euo pipefail
-          node scripts/apply.mjs source
+          node --input-type=module -e '
+          import fs from "node:fs";
+          import { applyOverlay } from "./scripts/apply.mjs";
+          const dictionary = JSON.parse(fs.readFileSync("translations/zh-CN.json", "utf8"));
+          applyOverlay("source", dictionary, 0);
+          '
           cp source/.litellm-zh.json translation-report.json
       - name: 生成 issue 正文
         run: |
@@ -106,7 +72,6 @@ jobs:
             echo "报告标识：translation-report-$TAG"
             echo
             echo "- 上游仓库：$UPSTREAM"
-            echo "- 上游提交：\`${{ steps.ref.outputs.sha }}\`"
             echo "- 前端路径：\`$(jq -r .ui_source_path translation-report.json)\`"
             echo "- 词库指纹：\`$(jq -r .fingerprint translation-report.json)\`"
             echo "- 命中总数：$(jq -r .replacements translation-report.json)"
