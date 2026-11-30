@@ -1,0 +1,152 @@
+name: 汉化遗漏检查并报告
+
+on:
+  schedule:
+    - cron: "0 1 25 * *"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "留空检查最新正式版；或指定 vX.Y.Z，例如 v1.108.0"
+        required: false
+        type: string
+
+permissions: {}
+
+jobs:
+  report:
+    name: 检查汉化遗漏
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      issues: write
+    concurrency:
+      group: translation-report-${{ inputs.tag || 'scheduled' }}
+      cancel-in-progress: false
+    env:
+      INPUT_TAG: ${{ inputs.tag }}
+      UPSTREAM: BerriAI/litellm
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "24"
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: 确定检查版本
+        id: target
+        run: |
+          set -euo pipefail
+          if [ -n "$INPUT_TAG" ]; then
+            tag="$INPUT_TAG"
+          else
+            tag=$(node --input-type=module -e '
+            import { github, selectRelease } from "./scripts/release.mjs";
+            const [latest, recent] = await Promise.all([
+              github(`repos/${process.env.UPSTREAM}/releases/latest`),
+              github(`repos/${process.env.UPSTREAM}/releases?per_page=100`),
+            ]);
+            const release = selectRelease([latest, ...recent]);
+            if (!release) throw new Error("没有可用的正式版");
+            process.stdout.write(release.tag_name);
+            ')
+          fi
+          echo "TAG=$tag" >> "$GITHUB_ENV"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+      - name: 校验输入版本
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "tag 必须是 vX.Y.Z" >&2; exit 1; }
+          node --input-type=module -e '
+          import { compareVersions } from "./scripts/release.mjs";
+          import fs from "node:fs";
+          const min = JSON.parse(fs.readFileSync("config.json", "utf8")).minimum_version;
+          if (compareVersions(process.env.TAG, min) < 0) {
+            throw new Error(`tag 低于最低版本 ${min}`);
+          }
+          '
+      - name: 解析上游不可变提交
+        id: ref
+        run: |
+          set -euo pipefail
+          sha=$(node --input-type=module -e '
+          import { github } from "./scripts/release.mjs";
+          const ref = await github(`repos/${process.env.UPSTREAM}/git/ref/tags/${encodeURIComponent(process.env.TAG)}`);
+          let object = ref.object;
+          for (let depth = 0; object.type === "tag" && depth < 4; depth++) {
+            object = (await github(`repos/${process.env.UPSTREAM}/git/tags/${object.sha}`)).object;
+          }
+          if (object.type !== "commit" || !/^[a-f0-9]{40}$/.test(object.sha)) {
+            throw new Error("上游 Tag 未指向有效提交");
+          }
+          process.stdout.write(object.sha);
+          ')
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+      - name: 按不可变提交检出上游
+        uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
+        with:
+          repository: ${{ env.UPSTREAM }}
+          ref: ${{ steps.ref.outputs.sha }}
+          path: source
+          persist-credentials: false
+      - name: 应用当前汉化层并生成报告
+        run: |
+          set -euo pipefail
+          node scripts/apply.mjs source
+          cp source/.litellm-zh.json translation-report.json
+      - name: 生成 issue 正文
+        run: |
+          set -euo pipefail
+          {
+            echo "# 汉化遗漏报告：$TAG"
+            echo
+            echo "报告标识：translation-report-$TAG"
+            echo
+            echo "- 上游仓库：$UPSTREAM"
+            echo "- 上游提交：\`${{ steps.ref.outputs.sha }}\`"
+            echo "- 前端路径：\`$(jq -r .ui_source_path translation-report.json)\`"
+            echo "- 词库指纹：\`$(jq -r .fingerprint translation-report.json)\`"
+            echo "- 命中总数：$(jq -r .replacements translation-report.json)"
+            echo "- 静态文案命中：$(jq -r .staticReplacements translation-report.json)"
+            echo "- 原生词库命中：$(jq -r .nativeReplacements translation-report.json)"
+            echo "- 静态未命中文件数：$(jq -r '.missing | length' translation-report.json)"
+            echo "- 静态未命中唯一文案数：$(jq -r '[.missing[].messages[]] | unique | length' translation-report.json)"
+            echo "- 原生词库未命中数：$(jq -r '.nativeMissing | length' translation-report.json)"
+            echo
+            echo "完整报告：[translation-report.json](https://github.com/${GITHUB_REPOSITORY}/blob/reports/${TAG}/translation-report.json)"
+            echo
+            echo "## 静态未命中示例（前 20 条）"
+            echo
+            jq -r '[.missing[].messages[]] | unique | .[0:20][] | "- " + gsub("\r"; " ") | gsub("\n"; " ")' translation-report.json
+            if [ "$(jq '.nativeMissing | length' translation-report.json)" -gt 0 ]; then
+              echo
+              echo "## 原生词库未命中示例（前 20 条）"
+              echo
+              jq -r '.nativeMissing[0:20][] | "- \(.key)：\(.english)"' translation-report.json
+            fi
+          } > issue-body.md
+      - name: 推送完整报告到 reports 分支
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          report_dir="$RUNNER_TEMP/report-branch"
+          mkdir -p "$report_dir"
+          cp translation-report.json "$report_dir/translation-report.json"
+          git -C "$report_dir" init -q
+          git -C "$report_dir" config user.name "github-actions[bot]"
+          git -C "$report_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$report_dir" add translation-report.json
+          git -C "$report_dir" commit -q -m "汉化遗漏报告：$TAG"
+          git -C "$report_dir" push -q --force "https://github.com/${GITHUB_REPOSITORY}.git" "HEAD:refs/heads/reports/$TAG"
+      - name: 创建或更新 issue
+        run: |
+          set -euo pipefail
+          number=$(gh issue list --state all --search "translation-report-$TAG in:body" --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body-file issue-body.md
+          else
+            gh issue create --title "汉化遗漏报告：$TAG" --body-file issue-body.md
+          fi
