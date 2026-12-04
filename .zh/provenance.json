@@ -1,0 +1,21 @@
+{
+  "upstream": "BerriAI/litellm",
+  "tag": "v1.112.1",
+  "upstream_sha": "acce1a113d2a36fa191446b468dbaa8de5187bc7",
+  "overlay_sha": "c95a65042543cbdc31bc43541279fb73f0134347",
+  "dockerfile_path": "litellm/deploy/docker/Dockerfile",
+  "dockerfile_sha256": "aaf3c1fb0fcf7d07530cd51b6248184ee8486b4a1122bddf1d55481cfbec6b14",
+  "reused_workflow": ".github/workflows/test-merge-smoke.yml",
+  "reused_workflow_sha256": "8c99e14402ef526aad69bf8f92697b20293ba35e089c3ac175f86d5a896554e2",
+  "reused_ui_command": "docker build --target ui-builder -f litellm/deploy/docker/Dockerfile .",
+  "build_recipe": "litellm/deploy/docker/Dockerfile",
+  "ui_project_path": "litellm/ui/litellm-dashboard",
+  "ui_source_path": "litellm/ui/litellm-dashboard/src",
+  "dictionary_sha256": "9c2c2bace85ddc93247aee2089b39e7613c578772a3938a30329d592d009be95",
+  "image": "ghcr.io/muxuezzz/litellm:v1.112.1-zh",
+  "language": "zh-CN",
+  "replacements": 14988,
+  "static_replacements": 4,
+  "native_replacements": 14984,
+  "changed_files": 6
+}
