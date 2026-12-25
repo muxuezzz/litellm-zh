@@ -1,0 +1,4053 @@
+{
+  "language": "zh-CN",
+  "fingerprint": "b2e7fa5cc835f360cba9c0016ddf51cb8bf9b44ab47d9ab7dde16a3ef590ac77",
+  "ui_source_path": "litellm/ui/litellm-dashboard/src",
+  "replacements": 15223,
+  "staticReplacements": 2,
+  "nativeReplacements": 15221,
+  "files": [
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/McpFormTestHarness.tsx",
+      "sha256": "6e9a27b6733e64107b24815cfaf8b948bdfe606af253e1156ca2eda46c170444"
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/model_add/CredentialsTableColumns.tsx",
+      "sha256": "f7730603441be330b17e9984bcbb53ded4028ef70c3a7bbfd1dd9b8af0a2927b"
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/i18n/locales/en.json",
+      "sha256": "bddfac39d2fb24a06d113300ecde4f57abd615965baec006ffd712fd48bf1a1d"
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/layout.tsx",
+      "sha256": "23fac0e2e25fa275181dfb839ab8157cb1920e85c147f4a17d0fa1f3c796c9da"
+    }
+  ],
+  "missing": [
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/agents/_components/AgentIdentityFields.tsx",
+      "messages": [
+        "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/agents/_components/KillSwitchFormFields.tsx",
+      "messages": [
+        "https://example.com/hooks/kill-agent"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/agents/_components/agent_card_discovery.tsx",
+      "messages": [
+        "https://upstream-agent.example.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/caching/_components/cache_health.tsx",
+      "messages": [
+        "litellm_settings.cache_params"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/cost-optimization/_components/PromptCompressionTab.tsx",
+      "messages": [
+        "headroom-compression",
+        "https://your-headroom-endpoint"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/cost-tracking/_components/add_provider_form.tsx",
+      "messages": [
+        "claude-*"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/cost-tracking/_components/cost_tracking_settings.tsx",
+      "messages": [
+        "config.yaml"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/TeamGuardrailsTab.tsx",
+      "messages": [
+        "https://your-guardrail-api.com/v1/check"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/guardrail_garden_card.tsx",
+      "messages": [
+        "% &middot;"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/tool_permission/ToolPermissionRulesEditor.tsx",
+      "messages": [
+        "unique_rule_id"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/AwsSigV4Fields.tsx",
+      "messages": [
+        "bedrock-agentcore",
+        "us-east-1"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/CreateMCPServer.tsx",
+      "messages": [
+        "https://github.com/org/mcp-server",
+        "https://your-mcp-server.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/IdJagFormFields.tsx",
+      "messages": [
+        "https://upstream.example.com",
+        "https://upstream.example.com/mcp",
+        "https://upstream.example.com/oauth2/token",
+        "https://your-org.okta.com/oauth2/v1/token",
+        "my-signing-key-1",
+        "urn:ietf:params:oauth:token-type:id_token"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/OAuthFormFields.tsx",
+      "messages": [
+        "https://auth.example.com/oauth/token",
+        "https://example.com/oauth/authorize",
+        "https://example.com/oauth/register",
+        "https://example.com/oauth/token",
+        "https://issuer.example.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/OpenAPIFormSection.tsx",
+      "messages": [
+        "https://petstore3.swagger.io/api/v3/openapi.json"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/OpenApiByokFields.tsx",
+      "messages": [
+        "https://docs.example.com/api-keys"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/PassthroughAuthorizeSection.tsx",
+      "messages": [
+        "https://login.microsoftonline.com/<tenant-id>/oauth2/v2.0/authorize",
+        "https://login.microsoftonline.com/<tenant-id>/oauth2/v2.0/token"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/TokenExchangeFormFields.tsx",
+      "messages": [
+        "https://idp.example.com/oauth2/token",
+        "https://upstream.example.com",
+        "urn:ietf:params:oauth:token-type:access_token"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/ToolTestPanel.tsx",
+      "messages": [
+        "JSON"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/mcp-servers/_components/mcp_server_edit.tsx",
+      "messages": [
+        "https://petstore3.swagger.io/api/v3/openapi.json",
+        "https://your-mcp-server.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat/Inspector.tsx",
+      "messages": [
+        "SDK"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat/McpDialog.tsx",
+      "messages": [
+        "MCP"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/AgentBuilderView.tsx",
+      "messages": [
+        "litellm_agent"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/playground/components/chat_ui/FilePreviewCard.tsx",
+      "messages": [
+        "PDF"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/playground/components/compareUI/CompareUI.tsx",
+      "messages": [
+        "PDF",
+        "file-pdf"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/playground/components/complianceUI/ComplianceUI.tsx",
+      "messages": [
+        "CSV"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/playground/components/systemOneUI/SystemOneUI.tsx",
+      "messages": [
+        "/v1/decisions",
+        "/v1/systemone"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/prompt_editor_view/index.tsx",
+      "messages": [
+        "DOTPROMPT"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/ui-theme/UIThemeSettings.tsx",
+      "messages": [
+        "https://example.com/favicon.ico",
+        "https://example.com/logo-dark.png",
+        "https://example.com/logo.png"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/S3VectorsConfig.tsx",
+      "messages": [
+        "us-west-2"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/vector-stores/_components/VectorStoreForm.tsx",
+      "messages": [
+        "https://github.com/BerriAI/litellm-pgvector"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/AIHub/UsefulLinksManagement.tsx",
+      "messages": [
+        "https://example.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/Alerts/AlertChart.tsx",
+      "messages": [
+        "UTC"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/Alerts/AlertDetail.tsx",
+      "messages": [
+        "UTC"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/CloudZeroCostTracking/CloudZeroCreateModal.tsx",
+      "messages": [
+        "UTC"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/CloudZeroCostTracking/CloudZeroUpdateModal.tsx",
+      "messages": [
+        "UTC"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/Settings/AdminSettings/PluginSettings/PluginSettings.tsx",
+      "messages": [
+        "https://your-plugin.example.com",
+        "litellm-platform-plugin"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/Settings/AdminSettings/SSOSettings/Modals/BaseSSOSettingsForm.tsx",
+      "messages": [
+        "https://example.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/UIAccessControlForm.tsx",
+      "messages": [
+        "ui-access-group"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/add_pass_through.tsx",
+      "messages": [
+        "https://engine.prod.bria-api.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/bulk_create_users_button.tsx",
+      "messages": [
+        "budget_duration",
+        "max_budget",
+        "user_email",
+        "user_role"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/claude_code_plugins/skill_detail.tsx",
+      "messages": [
+        "~/.claude/settings.json"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/common_components/ModelAliasManager.tsx",
+      "messages": [
+        "&nbsp;&nbsp;&quot;",
+        "&quot;",
+        "&quot;: &quot;",
+        "model_aliases:"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/logs/detail/DrawerHeader.tsx",
+      "messages": [
+        "x-litellm-call-id",
+        "x-litellm-call-id:"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/logs/detail/LogDetailContent.tsx",
+      "messages": [
+        "JSON"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/logs/detail/sections/ToolsSection/ToolExpandedContent.tsx",
+      "messages": [
+        "JSON"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/logs/request/LogsTableToolbar.tsx",
+      "messages": [
+        "UTC"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/logs/request/RequestLogsTableColumns.tsx",
+      "messages": [
+        "x-litellm-call-id:"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/logs/request/TypeBadges.tsx",
+      "messages": [
+        "LLM",
+        "MCP"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/model_group_alias_settings.tsx",
+      "messages": [
+        "&nbsp;&nbsp;&nbsp;&nbsp;&quot;",
+        "&nbsp;&nbsp;model_group_alias:",
+        "&quot;",
+        "&quot;: &quot;",
+        "router_settings:"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/moyai/MoyaiLanding.tsx",
+      "messages": [
+        "https://moyai.your-company.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/organisms/create_key_button.tsx",
+      "messages": [
+        "https://www.litellm.ai/enterprise"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/pass_through_info.tsx",
+      "messages": [
+        "https://api.example.com"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/route_preview.tsx",
+      "messages": [
+        "/v1/text-to-image/base/model"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/router_settings/ConfigOwned.tsx",
+      "messages": [
+        "config.yaml"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/routing_groups/RoutingGroupModal.tsx",
+      "messages": [
+        "fast-chat"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/shared/BudgetPeriodTooltip.tsx",
+      "messages": [
+        "budget-period-details"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/team/EditMembership.tsx",
+      "messages": [
+        "user_123"
+      ]
+    },
+    {
+      "path": "litellm/ui/litellm-dashboard/src/components/ui/tooltip.tsx",
+      "messages": [
+        "question-circle"
+      ]
+    }
+  ],
+  "nativeMissing": [
+    {
+      "key": ".conversationChat.backToDashboard",
+      "english": "Back to dashboard"
+    },
+    {
+      "key": ".conversationChat.messages",
+      "english": "Conversation messages"
+    },
+    {
+      "key": ".conversationChat.emptyThread",
+      "english": "Send a message to start the conversation."
+    },
+    {
+      "key": ".conversationChat.readOnly",
+      "english": "This agent is no longer available. You can still read the conversation."
+    },
+    {
+      "key": ".conversationChat.writeMessage",
+      "english": "Write a message"
+    },
+    {
+      "key": ".conversationChat.agent",
+      "english": "A2A agent"
+    },
+    {
+      "key": ".conversationChat.turnModel",
+      "english": "Model for this turn"
+    },
+    {
+      "key": ".conversationChat.scrollToBottom",
+      "english": "Scroll to latest message"
+    },
+    {
+      "key": ".conversationChat.toolsUsed",
+      "english": "Used {{count}} tools"
+    },
+    {
+      "key": ".conversationChat.saved",
+      "english": "Saved conversations"
+    },
+    {
+      "key": ".conversationChat.deleteDescription",
+      "english": "This permanently removes the saved messages."
+    },
+    {
+      "key": ".conversationChat.chooseBackend",
+      "english": "Choose a model or an A2A agent to start. An agent stays with its conversation."
+    },
+    {
+      "key": ".conversationChat.renewalPrompt",
+      "english": "Draft a renewal check-in"
+    },
+    {
+      "key": ".conversationChat.meetingPrompt",
+      "english": "Prepare for a customer meeting"
+    },
+    {
+      "key": ".conversationChat.nextStepsPrompt",
+      "english": "Summarize next steps"
+    },
+    {
+      "key": ".conversationChat.draft",
+      "english": "Draft message"
+    },
+    {
+      "key": ".conversationChat.draftPlaceholder",
+      "english": "Start with a question or choose a prompt"
+    },
+    {
+      "key": ".conversationChat.backend",
+      "english": "Conversation backend"
+    },
+    {
+      "key": ".conversationChat.noBackends",
+      "english": "No models or agents available"
+    },
+    {
+      "key": ".conversationChat.agents",
+      "english": "A2A agents"
+    },
+    {
+      "key": ".conversationChat.start",
+      "english": "Start chat"
+    },
+    {
+      "key": ".lensCollection.messageContent",
+      "english": "Include prompts and responses"
+    },
+    {
+      "key": ".lensCollection.headline",
+      "english": "Understand where your tokens go"
+    },
+    {
+      "key": ".lensCollection.copy",
+      "english": "Find out what your company spends on tasks like code review and customer support. Use real requests to test cheaper models and build guardrails."
+    },
+    {
+      "key": ".lensCollection.askAdmin",
+      "english": "Ask your gateway administrator to connect Lens."
+    },
+    {
+      "key": ".lensCollection.unreachable",
+      "english": "Couldn’t reach Lens. Check the deployment and try again."
+    },
+    {
+      "key": ".lensCollection.rule",
+      "english": "Collection rule"
+    },
+    {
+      "key": ".lensCollection.find",
+      "english": "Find an organization, team, user, or key"
+    },
+    {
+      "key": ".lensCollection.noMatch",
+      "english": "No matches."
+    },
+    {
+      "key": ".lensCollection.noRules",
+      "english": "No exceptions. The gateway default applies."
+    },
+    {
+      "key": ".lensCollection.chooseScope",
+      "english": "Add a rule"
+    },
+    {
+      "key": ".lensCollection.contentLocked",
+      "english": "Your deployment manages this setting."
+    },
+    {
+      "key": ".lensCollection.contentHelp",
+      "english": "When enabled, people with trace access can read the messages. This covers what the gateway collects, not telemetry an app uploads itself."
+    },
+    {
+      "key": ".lensCollection.contentNeedsDefault",
+      "english": "Choose a gateway default under Trace collection before changing this."
+    },
+    {
+      "key": ".lensCollection.yourCollection",
+      "english": "Your collection settings"
+    },
+    {
+      "key": ".lensCollection.modes.selected",
+      "english": "Selected only"
+    },
+    {
+      "key": ".lensCollection.modes.everyone",
+      "english": "Everyone"
+    },
+    {
+      "key": ".lensCollection.reasons.unconfigured",
+      "english": "Gateway collection not set up"
+    },
+    {
+      "key": ".lensCollection.reasons.key",
+      "english": "Key rule"
+    },
+    {
+      "key": ".lensCollection.reasons.user",
+      "english": "User rule"
+    },
+    {
+      "key": ".lensCollection.reasons.team",
+      "english": "Team rule"
+    },
+    {
+      "key": ".lensCollection.reasons.organization",
+      "english": "Organization rule"
+    },
+    {
+      "key": ".lensCollection.reasons.paused",
+      "english": "Gateway paused"
+    },
+    {
+      "key": ".lensCollection.reasons.excluded",
+      "english": "Excluded by administrator"
+    },
+    {
+      "key": ".lensCollection.reasons.optedOut",
+      "english": "User opted out"
+    },
+    {
+      "key": ".lensCollection.ruleFor",
+      "english": "Collection rule for {{name}}"
+    },
+    {
+      "key": ".lensCollection.rules",
+      "english": "Collection rules"
+    },
+    {
+      "key": ".lensCollection.ruleHelp",
+      "english": "Set exceptions for organizations, teams, people, or keys."
+    },
+    {
+      "key": ".lensCollection.effective",
+      "english": "Collecting"
+    },
+    {
+      "key": ".lensCollection.search",
+      "english": "Search by name"
+    },
+    {
+      "key": ".lensCollection.dataPrivacy",
+      "english": "Data and privacy"
+    },
+    {
+      "key": ".lensCollection.optOutHelp",
+      "english": "People can opt out in their account menu or here in Lens. Saved opt-outs always apply."
+    },
+    {
+      "key": ".lensCollection.settings",
+      "english": "Lens settings"
+    },
+    {
+      "key": ".lensCollection.collectionTab",
+      "english": "Trace collection"
+    },
+    {
+      "key": ".lensCollection.privacyTab",
+      "english": "Privacy"
+    },
+    {
+      "key": ".lensCollection.setupDefaultHelp",
+      "english": "Keys and teams already excluded from Lens stay off. You can review them below. Prompts and responses are included unless you turn that off under Privacy."
+    },
+    {
+      "key": ".lensCollection.defaultHelp",
+      "english": "Choose whose gateway requests appear in Lens."
+    },
+    {
+      "key": ".lensCollection.modeHelp.selected",
+      "english": "Collect only the scopes you turn on."
+    },
+    {
+      "key": ".lensCollection.modeHelp.everyone",
+      "english": "Collect by default across the gateway."
+    },
+    {
+      "key": ".lensCollection.modeHelp.paused",
+      "english": "Stop all new collection."
+    },
+    {
+      "key": ".lensCollection.yourKeys",
+      "english": "Your virtual keys"
+    },
+    {
+      "key": ".lensCollection.manageHelp",
+      "english": "Manage which requests your gateway sends to Lens."
+    },
+    {
+      "key": ".lensCollection.memberHelp",
+      "english": "Manage how Lens collects your gateway requests."
+    },
+    {
+      "key": ".lensCollection.yourApps",
+      "english": "Your apps"
+    },
+    {
+      "key": ".lensCollection.inheritRule",
+      "english": "Use inherited setting"
+    },
+    {
+      "key": ".lensCollection.keyInherits",
+      "english": "Lens collection follows the gateway's Lens settings."
+    },
+    {
+      "key": ".lensCollection.override",
+      "english": "Set Lens collection for this resource"
+    },
+    {
+      "key": ".lensCollection.formPaused",
+      "english": "Lens collection is paused for this gateway."
+    },
+    {
+      "key": ".controlPlane.dashboardMode",
+      "english": "Dashboard mode"
+    },
+    {
+      "key": ".controlPlane.fleetMode",
+      "english": "Fleet"
+    },
+    {
+      "key": ".controlPlane.dataplaneChanged",
+      "english": "The dataplane changed. Remaining changes were not submitted."
+    },
+    {
+      "key": ".controlPlane.legacyActions.createServiceAccountKey",
+      "english": "Create service account key"
+    },
+    {
+      "key": ".controlPlane.legacyActions.bulkMoveKeysToTeam",
+      "english": "Bulk move keys to team"
+    },
+    {
+      "key": ".controlPlane.legacyActions.bulkAssignKeysToUser",
+      "english": "Bulk assign keys to user"
+    },
+    {
+      "key": ".controlPlane.legacyActions.bulkSetKeyBudgets",
+      "english": "Bulk set key budgets"
+    },
+    {
+      "key": ".controlPlane.legacyActions.bulkDeleteKeys",
+      "english": "Bulk delete keys"
+    },
+    {
+      "key": ".controlPlane.legacyActions.keyDetails",
+      "english": "Key details"
+    },
+    {
+      "key": ".controlPlane.legacyActions.resetKeySpend",
+      "english": "Reset key spend"
+    },
+    {
+      "key": ".controlPlane.legacyActions.copyKeyId",
+      "english": "Copy key ID"
+    },
+    {
+      "key": ".controlPlane.legacyActions.copyKeyAlias",
+      "english": "Copy key alias"
+    },
+    {
+      "key": ".controlPlane.legacyActions.availableTeams",
+      "english": "Available teams"
+    },
+    {
+      "key": ".controlPlane.legacyActions.teamDetails",
+      "english": "Team details"
+    },
+    {
+      "key": ".controlPlane.legacyActions.addTeamMember",
+      "english": "Add team member"
+    },
+    {
+      "key": ".controlPlane.legacyActions.bulkAddTeamMembers",
+      "english": "Bulk add team members"
+    },
+    {
+      "key": ".controlPlane.legacyActions.editTeamMember",
+      "english": "Edit team member"
+    },
+    {
+      "key": ".controlPlane.legacyActions.removeTeamMember",
+      "english": "Remove team member"
+    },
+    {
+      "key": ".controlPlane.legacyActions.teamPermissions",
+      "english": "Team permissions"
+    },
+    {
+      "key": ".controlPlane.legacyActions.editTeamMemberDefaults",
+      "english": "Edit team member defaults"
+    },
+    {
+      "key": ".controlPlane.legacyActions.viewTeamMemberKeys",
+      "english": "View team member keys"
+    },
+    {
+      "key": ".controlPlane.legacyActions.bulkEditUsers",
+      "english": "Bulk edit users"
+    },
+    {
+      "key": ".controlPlane.legacyActions.userDetails",
+      "english": "User details"
+    },
+    {
+      "key": ".controlPlane.legacyActions.resetUserPassword",
+      "english": "Reset user password"
+    },
+    {
+      "key": ".controlPlane.legacyActions.addUserToTeam",
+      "english": "Add user to team"
+    },
+    {
+      "key": ".controlPlane.legacyActions.removeUserFromTeam",
+      "english": "Remove user from team"
+    },
+    {
+      "key": ".controlPlane.legacyActions.passThroughEndpoints",
+      "english": "Pass-through endpoints"
+    },
+    {
+      "key": ".controlPlane.legacyActions.modelHealth",
+      "english": "Model health"
+    },
+    {
+      "key": ".controlPlane.legacyActions.modelRetrySettings",
+      "english": "Model retry settings"
+    },
+    {
+      "key": ".controlPlane.legacyActions.modelGroupAliases",
+      "english": "Model group aliases"
+    },
+    {
+      "key": ".controlPlane.legacyActions.accessGroupBudgets",
+      "english": "Access group budgets"
+    },
+    {
+      "key": ".controlPlane.legacyActions.priceData",
+      "english": "Price data"
+    },
+    {
+      "key": ".controlPlane.legacyActions.modelDetails",
+      "english": "Model details"
+    },
+    {
+      "key": ".controlPlane.legacyActions.testModel",
+      "english": "Test model"
+    },
+    {
+      "key": ".controlPlane.legacyActions.modelHealthCheck",
+      "english": "Run model health check"
+    },
+    {
+      "key": ".controlPlane.legacyActions.budgetFilters",
+      "english": "Budget filters"
+    },
+    {
+      "key": ".controlPlane.legacyActions.organizationFilters",
+      "english": "Organization filters"
+    },
+    {
+      "key": ".controlPlane.legacyActions.organizationDetails",
+      "english": "Organization details"
+    },
+    {
+      "key": ".controlPlane.legacyActions.addOrganizationMember",
+      "english": "Add organization member"
+    },
+    {
+      "key": ".controlPlane.legacyActions.editOrganizationMember",
+      "english": "Edit organization member"
+    },
+    {
+      "key": ".controlPlane.legacyActions.removeOrganizationMember",
+      "english": "Remove organization member"
+    },
+    {
+      "key": ".controlPlane.legacyActions.guardrailGarden",
+      "english": "Guardrail garden"
+    },
+    {
+      "key": ".controlPlane.legacyActions.createCustomGuardrail",
+      "english": "Create custom code guardrail"
+    },
+    {
+      "key": ".controlPlane.legacyActions.guardrailPlayground",
+      "english": "Guardrail playground"
+    },
+    {
+      "key": ".controlPlane.legacyActions.guardrailSubmissions",
+      "english": "Guardrail submissions"
+    },
+    {
+      "key": ".controlPlane.legacyActions.teamGuardrails",
+      "english": "Team guardrails"
+    },
+    {
+      "key": ".controlPlane.legacyActions.guardrailDetails",
+      "english": "Guardrail details"
+    },
+    {
+      "key": ".controlPlane.legacyActions.editGuardrailCode",
+      "english": "Edit guardrail code"
+    },
+    {
+      "key": ".controlPlane.legacyActions.testGuardrail",
+      "english": "Test guardrail"
+    },
+    {
+      "key": ".controlPlane.legacyActions.approveGuardrail",
+      "english": "Approve guardrail submission"
+    },
+    {
+      "key": ".controlPlane.legacyActions.rejectGuardrail",
+      "english": "Reject guardrail submission"
+    },
+    {
+      "key": ".controlPlane.legacyActions.importMcpServers",
+      "english": "Import MCP servers"
+    },
+    {
+      "key": ".controlPlane.legacyActions.discoverMcpServers",
+      "english": "Discover MCP servers"
+    },
+    {
+      "key": ".controlPlane.legacyActions.mcpSubmissions",
+      "english": "MCP server submissions"
+    },
+    {
+      "key": ".controlPlane.legacyActions.mcpToolsets",
+      "english": "MCP toolsets"
+    },
+    {
+      "key": ".controlPlane.legacyActions.mcpStandards",
+      "english": "MCP standards"
+    },
+    {
+      "key": ".controlPlane.legacyActions.mcpServerDetails",
+      "english": "MCP server details"
+    },
+    {
+      "key": ".controlPlane.legacyActions.connectMcpServer",
+      "english": "Connect MCP server"
+    },
+    {
+      "key": ".controlPlane.legacyActions.testMcpTool",
+      "english": "Test MCP tool"
+    },
+    {
+      "key": ".controlPlane.legacyActions.mcpPermissions",
+      "english": "MCP permissions"
+    },
+    {
+      "key": ".controlPlane.legacyActions.mcpCosts",
+      "english": "MCP costs"
+    },
+    {
+      "key": ".controlPlane.legacyActions.mcpUserCredentials",
+      "english": "MCP user credentials"
+    },
+    {
+      "key": ".controlPlane.legacyActions.refreshMcpUserCredentials",
+      "english": "Refresh MCP user credentials"
+    },
+    {
+      "key": ".controlPlane.legacyActions.revokeMcpUserCredential",
+      "english": "Revoke MCP user credential"
+    },
+    {
+      "key": ".controlPlane.legacyActions.approveMcpServer",
+      "english": "Approve MCP server submission"
+    },
+    {
+      "key": ".controlPlane.legacyActions.rejectMcpServer",
+      "english": "Reject MCP server submission"
+    },
+    {
+      "key": ".controlPlane.legacyActions.userConnections",
+      "english": "User connections"
+    },
+    {
+      "key": ".controlPlane.legacyActions.credentialDetails",
+      "english": "Credential details"
+    },
+    {
+      "key": ".controlPlane.legacyActions.connectCredential",
+      "english": "Connect provider"
+    },
+    {
+      "key": ".controlPlane.legacyActions.disconnectCredential",
+      "english": "Disconnect provider"
+    },
+    {
+      "key": ".controlPlane.fleetModels",
+      "english": "Fleet Models"
+    },
+    {
+      "key": ".controlPlane.fleetModelsDescription",
+      "english": "View deployed models across the dataplanes you can access."
+    },
+    {
+      "key": ".controlPlane.fleetTeamsDescription",
+      "english": "View teams and their spend across your dataplanes."
+    },
+    {
+      "key": ".controlPlane.fleetUsageDescription",
+      "english": "Review spend, requests, and tokens across your dataplanes."
+    },
+    {
+      "key": ".controlPlane.dataplanesDescription",
+      "english": "View and manage the proxies connected to the control plane."
+    },
+    {
+      "key": ".controlPlane.rolesDescription",
+      "english": "Manage control-plane roles and the scopes they grant."
+    },
+    {
+      "key": ".controlPlane.fleetTeams",
+      "english": "Fleet Teams"
+    },
+    {
+      "key": ".controlPlane.fleetUsage",
+      "english": "Fleet Usage"
+    },
+    {
+      "key": ".controlPlane.dataplanes",
+      "english": "Dataplanes"
+    },
+    {
+      "key": ".controlPlane.roles",
+      "english": "Roles"
+    },
+    {
+      "key": ".controlPlane.auditLog",
+      "english": "Audit Log"
+    },
+    {
+      "key": ".controlPlane.proxySettings",
+      "english": "Proxy Settings"
+    },
+    {
+      "key": ".controlPlane.noInference",
+      "english": "Inference is not available through the control plane."
+    },
+    {
+      "key": ".controlPlane.noProxySettings",
+      "english": "Proxy settings are not managed by this dashboard."
+    },
+    {
+      "key": ".controlPlane.requiresScope",
+      "english": "Requires {{scope}}."
+    },
+    {
+      "key": ".controlPlane.top",
+      "english": "Top"
+    },
+    {
+      "key": ".controlPlane.loadingView",
+      "english": "Loading {{view}}…"
+    },
+    {
+      "key": ".controlPlane.dataplaneId",
+      "english": "Dataplane ID"
+    },
+    {
+      "key": ".controlPlane.allowInsecureHttp",
+      "english": "Allow insecure HTTP"
+    },
+    {
+      "key": ".controlPlane.savingReplacesAllCredentialSettingsReenterCredentialsYouWantToRetain",
+      "english": "Saving replaces all credential settings. Re-enter credentials you want to retain."
+    },
+    {
+      "key": ".controlPlane.serviceToken",
+      "english": "Service token"
+    },
+    {
+      "key": ".controlPlane.serviceTokenValue",
+      "english": "Service token value"
+    },
+    {
+      "key": ".controlPlane.oidcTokenExchange",
+      "english": "OIDC token exchange"
+    },
+    {
+      "key": ".controlPlane.tokenEndpoint",
+      "english": "Token endpoint"
+    },
+    {
+      "key": ".controlPlane.clientSecret",
+      "english": "Client secret"
+    },
+    {
+      "key": ".controlPlane.loadTheRegistryBeforeCreatingAnEntry",
+      "english": "Load the registry before creating an entry."
+    },
+    {
+      "key": ".controlPlane.loadingRegistry",
+      "english": "Loading {{label}} registry…"
+    },
+    {
+      "key": ".controlPlane.createResource",
+      "english": "Create {{label}}"
+    },
+    {
+      "key": ".controlPlane.editResource",
+      "english": "Edit {{label}}"
+    },
+    {
+      "key": ".controlPlane.deleteResource",
+      "english": "Delete {{label}}"
+    },
+    {
+      "key": ".controlPlane.confirmDeleteResource",
+      "english": "Delete {{id}}? This cannot be undone."
+    },
+    {
+      "key": ".controlPlane.dataplaneResource",
+      "english": "dataplane"
+    },
+    {
+      "key": ".controlPlane.roleResource",
+      "english": "role"
+    },
+    {
+      "key": ".controlPlane.idExists",
+      "english": "This identifier already exists. Use Edit to update it."
+    },
+    {
+      "key": ".controlPlane.managedByConfig",
+      "english": "Managed by configuration; read-only."
+    },
+    {
+      "key": ".controlPlane.requiresFleetWide",
+      "english": "Requires fleet-wide dataplane access."
+    },
+    {
+      "key": ".controlPlane.confirmPermanentDelete",
+      "english": "? This cannot be undone."
+    },
+    {
+      "key": ".controlPlane.roleName",
+      "english": "Role name"
+    },
+    {
+      "key": ".controlPlane.replaceInheritedRole",
+      "english": "Current effective scopes: {{scopes}}. Enter the full set of direct scopes to save. Inherited scopes are not copied into this field."
+    },
+    {
+      "key": ".controlPlane.directScopesCommaSeparated",
+      "english": "Direct scopes (comma separated)"
+    },
+    {
+      "key": ".controlPlane.inheritedRolesCommaSeparated",
+      "english": "Inherited roles (comma separated)"
+    },
+    {
+      "key": ".controlPlane.replaceTheExistingDirectScopesWithTheValuesEnteredAbove",
+      "english": "Replace the existing direct scopes with the values entered above."
+    },
+    {
+      "key": ".controlPlane.confirmDelete",
+      "english": "Confirm delete"
+    },
+    {
+      "key": ".controlPlane.configReadonly",
+      "english": "Config (read-only)"
+    },
+    {
+      "key": ".controlPlane.effectiveScopes",
+      "english": "Effective scopes"
+    },
+    {
+      "key": ".controlPlane.inheritedRoles",
+      "english": "Inherited roles"
+    },
+    {
+      "key": ".controlPlane.latest100EventsVisibleToThisSession",
+      "english": "Latest 100 events visible to this session."
+    },
+    {
+      "key": ".controlPlane.refreshAuditLog",
+      "english": "Refresh audit log"
+    },
+    {
+      "key": ".controlPlane.loadingAuditLog",
+      "english": "Loading audit log…"
+    },
+    {
+      "key": ".controlPlane.actor",
+      "english": "Actor"
+    },
+    {
+      "key": ".controlPlane.dataplane",
+      "english": "Dataplane"
+    },
+    {
+      "key": ".controlPlane.dataplaneHealth",
+      "english": "Dataplane health"
+    },
+    {
+      "key": ".controlPlane.controlPlaneLogin",
+      "english": "Control Plane Login"
+    },
+    {
+      "key": ".controlPlane.signingIn",
+      "english": "Signing in…"
+    },
+    {
+      "key": ".controlPlane.signIn",
+      "english": "Sign in"
+    },
+    {
+      "key": ".controlPlane.globalControlPlane",
+      "english": "Global Control Plane"
+    },
+    {
+      "key": ".controlPlane.loadingDataplanes",
+      "english": "Loading dataplanes…"
+    },
+    {
+      "key": ".controlPlane.noDataplanesAvailable",
+      "english": "No dataplanes available"
+    },
+    {
+      "key": ".controlPlane.healthUnavailable",
+      "english": "health unavailable"
+    },
+    {
+      "key": ".controlPlane.checkingHealth",
+      "english": "checking health"
+    },
+    {
+      "key": ".controlPlane.controlPlanePages",
+      "english": "Control plane pages"
+    },
+    {
+      "key": ".controlPlane.pageUnavailable",
+      "english": "This page is not available through the control plane API."
+    },
+    {
+      "key": ".controlPlane.actionUnavailable",
+      "english": "This action isn't available through the control plane yet."
+    },
+    {
+      "key": ".controlPlane.selectADataplaneToOpenThisPage",
+      "english": "Select a dataplane to open this page."
+    },
+    {
+      "key": ".controlPlane.checkingSession",
+      "english": "Checking session…"
+    },
+    {
+      "key": ".controlPlane.requestFailed",
+      "english": "Request failed."
+    },
+    {
+      "key": ".controlPlane.noResults",
+      "english": "No results."
+    },
+    {
+      "key": ".controlPlane.partialResultsTotalsDoNotCoverEveryDataplane",
+      "english": "Partial results. Totals do not cover every dataplane."
+    },
+    {
+      "key": ".controlPlane.unreachableLabel",
+      "english": "Unreachable:"
+    },
+    {
+      "key": ".controlPlane.truncatedLabel",
+      "english": "Truncated:"
+    },
+    {
+      "key": ".controlPlane.loadingFleet",
+      "english": "Loading fleet…"
+    },
+    {
+      "key": ".controlPlane.usageViews",
+      "english": "Usage views"
+    },
+    {
+      "key": ".controlPlane.applyDates",
+      "english": "Apply dates"
+    },
+    {
+      "key": ".controlPlane.loadingUsage",
+      "english": "Loading usage…"
+    },
+    {
+      "key": ".controlPlane.fleetTotal",
+      "english": "Fleet total"
+    },
+    {
+      "key": ".controlPlane.dataplaneLabel",
+      "english": "Dataplane:"
+    },
+    {
+      "key": ".controlPlane.createKey",
+      "english": "Create key"
+    },
+    {
+      "key": ".controlPlane.copyThisKeyNowItWillNotBeShownAgain",
+      "english": "Copy this key now. It will not be shown again."
+    },
+    {
+      "key": ".controlPlane.dismissKey",
+      "english": "Dismiss key"
+    },
+    {
+      "key": ".controlPlane.missingResourceId",
+      "english": "The dataplane did not provide a resource identifier."
+    },
+    {
+      "key": ".controlPlane.managementWriteUnavailable",
+      "english": "This action isn't available through the control plane yet."
+    },
+    {
+      "key": ".controlPlane.saveKey",
+      "english": "Save key"
+    },
+    {
+      "key": ".controlPlane.theDataplaneDidNotProvideAKeyIdentifier",
+      "english": "The dataplane did not provide a key identifier."
+    },
+    {
+      "key": ".controlPlane.selectADataplaneToManageItsResourcesOrOpenAFleetView",
+      "english": "Select a dataplane to manage its resources, or open a fleet view."
+    },
+    {
+      "key": ".controlPlane.loadingDashboard",
+      "english": "Loading dashboard…"
+    },
+    {
+      "key": ".controlPlane.theAdminUiIsDisabled",
+      "english": "The Admin UI is disabled."
+    },
+    {
+      "key": ".lensControls.title",
+      "english": "Lens"
+    },
+    {
+      "key": ".apps.rpmLimit",
+      "english": "{{count}} RPM"
+    },
+    {
+      "key": ".format.number",
+      "english": "{{val, number}}"
+    },
+    {
+      "key": ".format.compactNumber",
+      "english": "{{val, compact}}"
+    },
+    {
+      "key": ".format.usd",
+      "english": "{{val, usd}}"
+    },
+    {
+      "key": ".format.relativeTime",
+      "english": "{{val, relativetime}}"
+    },
+    {
+      "key": ".format.date",
+      "english": "{{val, date}}"
+    },
+    {
+      "key": ".format.monthDay",
+      "english": "{{val, monthday}}"
+    },
+    {
+      "key": ".format.monthDayTime",
+      "english": "{{val, monthdaytime}}"
+    },
+    {
+      "key": ".format.timestamp",
+      "english": "{{val, timestamp}}"
+    },
+    {
+      "key": ".format.numericDateTime",
+      "english": "{{val, numericdatetime}}"
+    },
+    {
+      "key": ".agents.identityDetails.okta.title",
+      "english": "Agent Identity: Okta"
+    },
+    {
+      "key": ".agents.identityDetails.okta.issuer",
+      "english": "Authorization server:"
+    },
+    {
+      "key": ".agents.identityDetails.okta.clientId",
+      "english": "Client ID:"
+    },
+    {
+      "key": ".agents.identityDetails.okta.workloadPrincipalId",
+      "english": "Workload principal ID:"
+    },
+    {
+      "key": ".agents.identityDetails.okta.requiredScopes",
+      "english": "Required scopes:"
+    },
+    {
+      "key": ".agents.identityDetails.okta.anyScope",
+      "english": "Any scope"
+    },
+    {
+      "key": ".agents.identityDetails.okta.evidenceNote",
+      "english": "Recent evidence comes from a validated Okta token matching this binding. It is persisted across restarts and cleared when the binding changes. Tool and model permissions are checked separately."
+    },
+    {
+      "key": ".agents.identityFields.errors.invalidOktaBinding",
+      "english": "Select a trusted Okta issuer and enter the application client ID"
+    },
+    {
+      "key": ".agents.identityFields.okta.issuer.label",
+      "english": "Trusted Okta Authorization Server"
+    },
+    {
+      "key": ".agents.identityFields.okta.issuer.required",
+      "english": "Select a trusted authorization server"
+    },
+    {
+      "key": ".agents.identityFields.okta.issuer.autonomousRequiresCustom",
+      "english": "Choose a custom authorization server for autonomous execution."
+    },
+    {
+      "key": ".agents.identityFields.okta.issuer.placeholder",
+      "english": "Select the gateway's trusted authorization server"
+    },
+    {
+      "key": ".agents.identityFields.okta.issuer.noneAvailable",
+      "english": "Add a trusted Okta issuer with an audience, agent_identity_provider: okta and okta_org to the gateway JWT settings."
+    },
+    {
+      "key": ".agents.identityFields.okta.issuer.description",
+      "english": "Choose a custom authorization server for agent access tokens. An org authorization server is for delegated ID-JAG redemption."
+    },
+    {
+      "key": ".agents.identityFields.okta.clientId.required",
+      "english": "Enter the Okta application client ID"
+    },
+    {
+      "key": ".agents.identityFields.okta.clientId.description",
+      "english": "Enter the client ID of the Okta application you want to bind to this agent. Leave its client secret in Okta."
+    },
+    {
+      "key": ".agents.identityFields.okta.requiredScopes.label",
+      "english": "Required Scopes"
+    },
+    {
+      "key": ".agents.identityFields.okta.requiredScopes.description",
+      "english": "Scopes every agent token must carry, separated by spaces. Leave empty to accept any scope."
+    },
+    {
+      "key": ".agents.identityFields.okta.verificationNote",
+      "english": "LiteLLM verifies the agent's Okta token before matching this identity. On behalf of a user, the token must name a LiteLLM user who has access to this agent."
+    },
+    {
+      "key": ".agents.cardDiscovery.controlPlaneUnavailable",
+      "english": "Agent card discovery is unavailable through the control plane."
+    },
+    {
+      "key": ".agents.addForm.configure.agentType.genericBadge",
+      "english": "GENERIC"
+    },
+    {
+      "key": ".agents.addForm.assignKey.agentNameFallback",
+      "english": "your-agent"
+    },
+    {
+      "key": ".agents.addForm.assignKey.oktaNotice",
+      "english": "This agent will authenticate with Okta. You can skip Virtual Key creation."
+    },
+    {
+      "key": ".agents.addForm.assignKey.skip.okta",
+      "english": "Use Okta JWT authentication"
+    },
+    {
+      "key": ".agents.addForm.ready.oktaConfigured",
+      "english": "Okta is configured. Send an authenticated agent request to verify the connection."
+    },
+    {
+      "key": ".prompts.info.environmentVersion",
+      "english": "(v{{version}})"
+    },
+    {
+      "key": ".prompts.info.versionLabel",
+      "english": "v{{version}}"
+    },
+    {
+      "key": ".artifacts.browse.library",
+      "english": "Library"
+    },
+    {
+      "key": ".artifacts.browse.explore",
+      "english": "Explore"
+    },
+    {
+      "key": ".artifacts.browse.manage",
+      "english": "Manage all artifacts"
+    },
+    {
+      "key": ".artifacts.browse.options",
+      "english": "Library options"
+    },
+    {
+      "key": ".artifacts.browse.exploreHint",
+      "english": "Browse artifacts shared across your gateway."
+    },
+    {
+      "key": ".artifacts.browse.storageRecommendation",
+      "english": "This gateway stores artifact content in PostgreSQL. We recommend object storage."
+    },
+    {
+      "key": ".artifacts.browse.storageSetup",
+      "english": "Set up S3 or Azure Blob Storage"
+    },
+    {
+      "key": ".artifacts.browse.openGallery",
+      "english": "Open gallery"
+    },
+    {
+      "key": ".artifacts.browse.allLibrary",
+      "english": "My library"
+    },
+    {
+      "key": ".artifacts.browse.shared",
+      "english": "Shared with me"
+    },
+    {
+      "key": ".artifacts.browse.sharedDirect",
+      "english": "Shared with you"
+    },
+    {
+      "key": ".artifacts.browse.via",
+      "english": "Via {{team}}"
+    },
+    {
+      "key": ".artifacts.browse.search",
+      "english": "Search Explore"
+    },
+    {
+      "key": ".artifacts.browse.audience",
+      "english": "Shared with everyone on this gateway."
+    },
+    {
+      "key": ".artifacts.browse.open",
+      "english": "Open artifact"
+    },
+    {
+      "key": ".artifacts.browse.searchExplore",
+      "english": "Search Explore for this title"
+    },
+    {
+      "key": ".artifacts.browse.adminOnly",
+      "english": "Only gateway admins can manage all artifacts."
+    },
+    {
+      "key": ".artifacts.browse.empty",
+      "english": "Nothing in Explore yet"
+    },
+    {
+      "key": ".artifacts.browse.emptyHint",
+      "english": "Artifacts shared with everyone on this gateway appear here."
+    },
+    {
+      "key": ".artifacts.browse.noMatches",
+      "english": "No matching artifacts"
+    },
+    {
+      "key": ".artifacts.browse.previewUnavailable",
+      "english": "Preview unavailable"
+    },
+    {
+      "key": ".artifacts.view.title",
+      "english": "Artifacts"
+    },
+    {
+      "key": ".artifacts.view.intro",
+      "english": "Pages your agents published through the gateway. You see your own artifacts and the ones shared with you (admins see all)."
+    },
+    {
+      "key": ".artifacts.view.toasts.shared",
+      "english": "Updated sharing for {{name}}"
+    },
+    {
+      "key": ".artifacts.view.toasts.shareFailed",
+      "english": "Could not update sharing: {{error}}"
+    },
+    {
+      "key": ".artifacts.view.deleteModal.title",
+      "english": "Delete artifact"
+    },
+    {
+      "key": ".artifacts.view.deleteModal.message",
+      "english": "The page and its link stop working. This action cannot be undone."
+    },
+    {
+      "key": ".artifacts.view.deleteModal.infoTitle",
+      "english": "Artifact"
+    },
+    {
+      "key": ".artifacts.view.deleteModal.fields.title",
+      "english": "Title"
+    },
+    {
+      "key": ".artifacts.view.deleteModal.fields.artifactId",
+      "english": "Artifact ID"
+    },
+    {
+      "key": ".artifacts.view.off.title",
+      "english": "Artifacts are off on this gateway"
+    },
+    {
+      "key": ".artifacts.view.off.description",
+      "english": "Enable Artifacts for all users and existing MCP keys on this gateway. Anyone using a shared key can create and access artifacts with that key’s permissions."
+    },
+    {
+      "key": ".artifacts.view.off.askAdmin",
+      "english": "A gateway admin can enable Artifacts here."
+    },
+    {
+      "key": ".artifacts.view.off.config",
+      "english": "Artifacts are disabled in the gateway configuration."
+    },
+    {
+      "key": ".artifacts.view.off.enable",
+      "english": "Enable Artifacts"
+    },
+    {
+      "key": ".artifacts.view.loadFailed",
+      "english": "Could not load artifacts"
+    },
+    {
+      "key": ".artifacts.visibility.everyone",
+      "english": "Everyone on this gateway"
+    },
+    {
+      "key": ".artifacts.visibility.public",
+      "english": "Public link"
+    },
+    {
+      "key": ".artifacts.visibilityHelp.private",
+      "english": "Only you and the people you invite can open it."
+    },
+    {
+      "key": ".artifacts.visibilityHelp.team",
+      "english": "Members of the artifact's team can open it."
+    },
+    {
+      "key": ".artifacts.visibilityHelp.org",
+      "english": "Signed-in members of the artifact's organization who have the link can open it."
+    },
+    {
+      "key": ".artifacts.visibilityHelp.everyone",
+      "english": "Everyone signed in to this gateway can find it in Explore and open it."
+    },
+    {
+      "key": ".artifacts.visibilityHelp.public",
+      "english": "Anyone with the link can open it, without signing in."
+    },
+    {
+      "key": ".artifacts.table.empty.titleFiltered",
+      "english": "No matching artifacts"
+    },
+    {
+      "key": ".artifacts.table.empty.title",
+      "english": "No artifacts yet"
+    },
+    {
+      "key": ".artifacts.table.empty.descriptionFiltered",
+      "english": "No artifact title matches this search."
+    },
+    {
+      "key": ".artifacts.table.empty.description",
+      "english": "Pages published with the litellm_publish_artifact MCP tool will appear here."
+    },
+    {
+      "key": ".artifacts.table.loading",
+      "english": "Loading artifacts…"
+    },
+    {
+      "key": ".artifacts.table.searchPlaceholder",
+      "english": "Search titles…"
+    },
+    {
+      "key": ".artifacts.table.actions.copyLink",
+      "english": "Copy link"
+    },
+    {
+      "key": ".artifacts.table.columns.title",
+      "english": "Title"
+    },
+    {
+      "key": ".artifacts.table.columns.visibility",
+      "english": "Visibility"
+    },
+    {
+      "key": ".artifacts.reader.outline",
+      "english": "Outline"
+    },
+    {
+      "key": ".artifacts.reader.linkSelection",
+      "english": "Link to selection"
+    },
+    {
+      "key": ".artifacts.reader.copied",
+      "english": "Passage link copied"
+    },
+    {
+      "key": ".artifacts.reader.address",
+      "english": "Copy the passage link from the address bar."
+    },
+    {
+      "key": ".artifacts.reader.stale",
+      "english": "The document has changed since this passage was linked."
+    },
+    {
+      "key": ".artifacts.reader.author",
+      "english": "Published by {{owner}}"
+    },
+    {
+      "key": ".artifacts.settings.title",
+      "english": "Artifact settings"
+    },
+    {
+      "key": ".artifacts.settings.description",
+      "english": "These settings apply across this gateway when signed-in readers open an artifact. Previews and public artifacts always block external access."
+    },
+    {
+      "key": ".artifacts.settings.data",
+      "english": "External data"
+    },
+    {
+      "key": ".artifacts.settings.specificOrigins",
+      "english": "Specific HTTPS origins"
+    },
+    {
+      "key": ".artifacts.settings.dataOrigins",
+      "english": "Data origins"
+    },
+    {
+      "key": ".artifacts.settings.dataHint",
+      "english": "Enter one HTTPS origin per line (for example, https://data.example.org). This allows every path on that origin."
+    },
+    {
+      "key": ".artifacts.settings.dataInvalid",
+      "english": "Enter up to 100 HTTPS origins without paths, wildcards, or credentials."
+    },
+    {
+      "key": ".artifacts.settings.dataHelp",
+      "english": "HTML scripts can send and receive data automatically. Only allow trusted APIs. Reading responses requires CORS. LiteLLM supplies no credentials."
+    },
+    {
+      "key": ".artifacts.settings.specific",
+      "english": "Specific domains"
+    },
+    {
+      "key": ".artifacts.settings.any",
+      "english": "Any HTTPS destination"
+    },
+    {
+      "key": ".artifacts.settings.managed",
+      "english": "Managed by config"
+    },
+    {
+      "key": ".artifacts.settings.links",
+      "english": "External links"
+    },
+    {
+      "key": ".artifacts.settings.images",
+      "english": "External images"
+    },
+    {
+      "key": ".artifacts.settings.linksDomains",
+      "english": "Link domains"
+    },
+    {
+      "key": ".artifacts.settings.imagesDomains",
+      "english": "Image domains"
+    },
+    {
+      "key": ".artifacts.settings.linksHelp",
+      "english": "Readers confirm the destination before a link opens in a new tab."
+    },
+    {
+      "key": ".artifacts.settings.imagesHelp",
+      "english": "Images load automatically. Allow only trusted hosts because they can receive visit details and data from the artifact."
+    },
+    {
+      "key": ".artifacts.settings.hint",
+      "english": "Enter one domain per line. Use example.org for that domain or *.example.org for subdomains only."
+    },
+    {
+      "key": ".artifacts.settings.invalid",
+      "english": "Enter up to 100 domains without protocols, paths or ports. Use *.example.org for subdomains."
+    },
+    {
+      "key": ".artifacts.settings.saved",
+      "english": "Artifact settings saved"
+    },
+    {
+      "key": ".artifacts.viewer.blocked",
+      "english": "This link is outside the allowed HTTPS destinations."
+    },
+    {
+      "key": ".artifacts.viewer.confirmLink",
+      "english": "Open external link?"
+    },
+    {
+      "key": ".artifacts.viewer.leaving",
+      "english": "Check the destination before opening it in a new tab."
+    },
+    {
+      "key": ".artifacts.viewer.loading",
+      "english": "Loading artifact…"
+    },
+    {
+      "key": ".artifacts.viewer.notice",
+      "english": "Published through this gateway by user {{owner}}, not by the gateway itself. Never enter a password or an API key on this page."
+    },
+    {
+      "key": ".artifacts.viewer.frameTitle",
+      "english": "Artifact: {{title}}"
+    },
+    {
+      "key": ".artifacts.viewer.missingTitle",
+      "english": "This artifact cannot be opened"
+    },
+    {
+      "key": ".artifacts.viewer.missingBody",
+      "english": "It does not exist, or it has not been shared with you."
+    },
+    {
+      "key": ".artifacts.viewer.missingId",
+      "english": "This link has no artifact in it."
+    },
+    {
+      "key": ".artifacts.viewer.back",
+      "english": "Go to Artifacts"
+    },
+    {
+      "key": ".artifacts.shareDialog.title",
+      "english": "Share {{name}}"
+    },
+    {
+      "key": ".artifacts.shareDialog.description",
+      "english": "Choose who can open this artifact. Changes apply to the next request."
+    },
+    {
+      "key": ".artifacts.shareDialog.visibility",
+      "english": "Visibility"
+    },
+    {
+      "key": ".artifacts.shareDialog.invite",
+      "english": "Invite people"
+    },
+    {
+      "key": ".artifacts.shareDialog.invitePlaceholder",
+      "english": "Search by email or user ID"
+    },
+    {
+      "key": ".artifacts.shareDialog.inviteHelp",
+      "english": "Gateway users who can open this artifact whatever its visibility. Remove everyone to withdraw all invites."
+    },
+    {
+      "key": ".artifacts.shareDialog.inviteOff",
+      "english": "An admin has turned sharing off for this artifact. You can remove people, and nobody new can be invited."
+    },
+    {
+      "key": ".artifacts.shareDialog.inviteClear",
+      "english": "Remove all invites"
+    },
+    {
+      "key": ".skills.refresh.button",
+      "english": "Refresh from source"
+    },
+    {
+      "key": ".skills.refresh.title",
+      "english": "Refresh skill from source"
+    },
+    {
+      "key": ".skills.refresh.sourceLabel",
+      "english": "Stored source"
+    },
+    {
+      "key": ".skills.refresh.refHint",
+      "english": "Leave blank to re-fetch from the stored branch, tag, or commit."
+    },
+    {
+      "key": ".skills.refresh.accessTokenLabel",
+      "english": "Access token (optional)"
+    },
+    {
+      "key": ".skills.refresh.accessTokenHint",
+      "english": "Only needed for private repositories. Used for this refresh only and never stored."
+    },
+    {
+      "key": ".skills.refresh.refreshing",
+      "english": "Refreshing…"
+    },
+    {
+      "key": ".skills.refresh.toasts.refreshed",
+      "english": "Refreshed \"{{name}}\" to v{{version}}"
+    },
+    {
+      "key": ".skills.refresh.toasts.upToDate",
+      "english": "Skill is already up to date with its source"
+    },
+    {
+      "key": ".skills.refresh.toasts.submitted",
+      "english": "Refresh submitted for admin review"
+    },
+    {
+      "key": ".skills.refresh.toasts.failed",
+      "english": "Could not refresh skill from source"
+    },
+    {
+      "key": ".skills.addForm.hints.gitHost",
+      "english": "Choose GitLab (default for self-hosted URLs) or GitHub Enterprise so LiteLLM downloads the repository archive using the right API."
+    },
+    {
+      "key": ".skills.addForm.hints.accessToken",
+      "english": "Optional read-only token used only for this download. LiteLLM never stores, logs, or returns it."
+    },
+    {
+      "key": ".skills.addForm.placeholders.sourceUrl",
+      "english": "https://github.com/org/repo or https://bucket.s3.amazonaws.com/my-skill.zip"
+    },
+    {
+      "key": ".skills.addForm.placeholders.keywords",
+      "english": "search, web, api"
+    },
+    {
+      "key": ".skills.addForm.errors.importUrlInvalid",
+      "english": "Use an HTTPS GitHub, GitLab, self-hosted Git, or skills.sh URL. Check the ref and remove query parameters and fragments."
+    },
+    {
+      "key": ".skills.addForm.neutralLabels.ref",
+      "english": "Git ref"
+    },
+    {
+      "key": ".skills.addForm.neutralLabels.gitHost",
+      "english": "Git host API"
+    },
+    {
+      "key": ".skills.addForm.neutralLabels.accessToken",
+      "english": "Access token (optional)"
+    },
+    {
+      "key": ".skills.addForm.urlStorageHint",
+      "english": "Store a cached copy in LiteLLM from GitHub, GitLab, a self-hosted Git server, or skills.sh, or let clients install from an external repository or archive. skills.sh links require a stored copy."
+    },
+    {
+      "key": ".skills.addForm.gitHosts.gitlab",
+      "english": "GitLab"
+    },
+    {
+      "key": ".skills.addForm.gitHosts.github",
+      "english": "GitHub Enterprise"
+    },
+    {
+      "key": ".skills.addForm.importHint",
+      "english": "Store a cached skill copy in LiteLLM from GitHub, GitLab, a self-hosted Git server, or skills.sh so clients download from LiteLLM directly. Use a selector or path for repositories with several skills. Browser URLs supply their revision; repository URLs use HEAD unless you set a ref."
+    },
+    {
+      "key": ".skills.scanning.referenceHint",
+      "english": "To scan this skill before publishing, upload a ZIP or import a copy from GitHub or skills.sh."
+    },
+    {
+      "key": ".claudeCodePlugins.skillDetail.overview.importedFrom",
+      "english": "Imported from"
+    },
+    {
+      "key": ".keyDetail.keyInfoView.settings.allIpsAllowed",
+      "english": "All IPs allowed"
+    },
+    {
+      "key": ".keyDetail.keyInfoView.settings.tpm",
+      "english": "TPM: "
+    },
+    {
+      "key": ".keyDetail.keyInfoView.settings.rpm",
+      "english": "RPM: "
+    },
+    {
+      "key": ".keyDetail.keyEditView.fields.allowedIpsPlaceholder",
+      "english": "Comma-separated IPs or CIDRs. Leave empty to allow all IPs"
+    },
+    {
+      "key": ".keyDetail.keyEditView.fields.perModelRateLimits",
+      "english": "Per-Model Rate Limits"
+    },
+    {
+      "key": ".keyDetail.keyEditView.fields.perModelRateLimitsHint",
+      "english": "Set TPM and RPM limits for individual models on this key. A model without a row here only has the key-level limits."
+    },
+    {
+      "key": ".keyDetail.overview.canStillSpend.usedUpFigures",
+      "english": ", {{figures}}"
+    },
+    {
+      "key": ".keyDetail.overview.budgets.percent",
+      "english": "{{percent}}%"
+    },
+    {
+      "key": ".apiKeys.keyTableColumns.cells.tpm",
+      "english": "TPM: "
+    },
+    {
+      "key": ".apiKeys.keyTableColumns.cells.rpm",
+      "english": "RPM: "
+    },
+    {
+      "key": ".apiKeys.virtualKeysTable.openKeyRowLabel",
+      "english": "Open key {{name}}"
+    },
+    {
+      "key": ".createKey.sections.budget",
+      "english": "Budget Settings"
+    },
+    {
+      "key": ".createKey.sections.rateLimit",
+      "english": "Rate Limit Settings"
+    },
+    {
+      "key": ".createKey.sections.advancedBudget",
+      "english": "Advanced Budget Settings"
+    },
+    {
+      "key": ".createKey.modelRateLimits.label",
+      "english": "Per-Model Rate Limits"
+    },
+    {
+      "key": ".createKey.modelRateLimits.tooltip",
+      "english": "Set TPM and RPM limits for individual models on this key. A model without a row here only has the key-level limits."
+    },
+    {
+      "key": ".keyTeamHelpers.budgetWindowsEditor.options.weekly.resetHint",
+      "english": "Resets every Monday at midnight UTC"
+    },
+    {
+      "key": ".keyTeamHelpers.budgetWindowsEditor.incompleteError",
+      "english": "Enter a max budget for each budget window or remove incomplete rows."
+    },
+    {
+      "key": ".keyTeamHelpers.tagRateLimitEditor.rpmPlaceholder",
+      "english": "RPM"
+    },
+    {
+      "key": ".keyTeamHelpers.modelRateLimitEditor.tpmLimit",
+      "english": "Model TPM limit"
+    },
+    {
+      "key": ".keyTeamHelpers.modelRateLimitEditor.tpmPlaceholder",
+      "english": "TPM"
+    },
+    {
+      "key": ".keyTeamHelpers.modelRateLimitEditor.rpmLimit",
+      "english": "Model RPM limit"
+    },
+    {
+      "key": ".keyTeamHelpers.modelRateLimitEditor.rpmPlaceholder",
+      "english": "RPM"
+    },
+    {
+      "key": ".projects.table.openProjectRowLabel",
+      "english": "Open project {{name}}"
+    },
+    {
+      "key": ".projects.detail.idLabel",
+      "english": "ID: "
+    },
+    {
+      "key": ".projects.detail.team.idLabel",
+      "english": "ID: "
+    },
+    {
+      "key": ".projects.detail.team.ofBudget",
+      "english": " / ${{amount}}"
+    },
+    {
+      "key": ".projects.keys.openKeyRowLabel",
+      "english": "Open key {{name}}"
+    },
+    {
+      "key": ".budgets.panel.description",
+      "english": "Create reusable budget templates with spend, TPM, and RPM limits for your keys, customers, organizations, projects, and tags. Build it once, assign it everywhere."
+    },
+    {
+      "key": ".budgets.panel.deleteModal.tpm",
+      "english": "TPM"
+    },
+    {
+      "key": ".budgets.panel.deleteModal.rpm",
+      "english": "RPM"
+    },
+    {
+      "key": ".budgets.panel.examples.intro",
+      "english": "How to assign a budget, using its budget id"
+    },
+    {
+      "key": ".budgets.panel.examples.tabs.customer",
+      "english": "Customers"
+    },
+    {
+      "key": ".budgets.panel.examples.existing.key",
+      "english": "Assign the budget to an existing key"
+    },
+    {
+      "key": ".budgets.panel.examples.existing.customer",
+      "english": "Assign the budget to an existing customer"
+    },
+    {
+      "key": ".budgets.panel.examples.create.key",
+      "english": "Or assign it when you create a key"
+    },
+    {
+      "key": ".budgets.panel.examples.create.customer",
+      "english": "Or assign it when you create a customer"
+    },
+    {
+      "key": ".budgets.panel.examples.create.organization",
+      "english": "Assign the budget when you create an organization"
+    },
+    {
+      "key": ".budgets.panel.examples.create.project",
+      "english": "Assign the budget when you create a project"
+    },
+    {
+      "key": ".budgets.panel.examples.create.tag",
+      "english": "Assign the budget when you create a tag"
+    },
+    {
+      "key": ".budgets.table.emptyState.description",
+      "english": "Create a budget to set spend, TPM and RPM limits for keys, customers, organizations, projects and tags."
+    },
+    {
+      "key": ".budgets.table.cells.notApplicable",
+      "english": "n/a"
+    },
+    {
+      "key": ".budgets.table.cells.windowLimit",
+      "english": "${{amount}} {{period}}"
+    },
+    {
+      "key": ".budgets.table.columns.tpm",
+      "english": "TPM"
+    },
+    {
+      "key": ".budgets.table.columns.rpm",
+      "english": "RPM"
+    },
+    {
+      "key": ".costOptimization.usage.savings.rangeUtc",
+      "english": "{{range}} (UTC)"
+    },
+    {
+      "key": ".costOptimization.autoRouter.rangeUtc",
+      "english": "{{range}} (UTC)"
+    },
+    {
+      "key": ".costOptimization.shadowEval.cost.notAvailable",
+      "english": "n/a"
+    },
+    {
+      "key": ".costOptimization.shadowEval.job.remainingSuffix",
+      "english": " · {{remaining}}"
+    },
+    {
+      "key": ".workflows.table.openRunRowLabel",
+      "english": "Open workflow run {{id}}"
+    },
+    {
+      "key": ".workflows.metadata.pr",
+      "english": "pr"
+    },
+    {
+      "key": ".workflows.metadata.state",
+      "english": "state"
+    },
+    {
+      "key": ".workflows.metadata.worktree",
+      "english": "worktree"
+    },
+    {
+      "key": ".workflows.metadata.grillSession",
+      "english": "grill session"
+    },
+    {
+      "key": ".workflows.metadata.session",
+      "english": "session"
+    },
+    {
+      "key": ".policies.flowBuilder.testPanel.close",
+      "english": "x"
+    },
+    {
+      "key": ".policies.flowBuilder.versionsSidebar.versionNumber",
+      "english": "v{{number}}"
+    },
+    {
+      "key": ".adminPanel.uiSettings.settings.enableNewChat.ariaLabel",
+      "english": "Use the new Chat"
+    },
+    {
+      "key": ".adminPanel.uiSettings.settings.enableNewChat.label",
+      "english": "Use the new Chat"
+    },
+    {
+      "key": ".adminPanel.uiSettings.settings.enableNewChat.description",
+      "english": "Chat in the workspace switcher opens the new standalone Chat, with conversations saved on the gateway. When off, it opens the existing Chat page."
+    },
+    {
+      "key": ".adminPanel.uiSettings.settings.enableMoyai.ariaLabel",
+      "english": "Enable Moyai"
+    },
+    {
+      "key": ".adminPanel.uiSettings.settings.enableMoyai.label",
+      "english": "[BETA] Enable Moyai"
+    },
+    {
+      "key": ".adminPanel.uiSettings.settings.enableMoyai.description",
+      "english": "Enables the Moyai page and its connection link in Admin Settings."
+    },
+    {
+      "key": ".adminPanel.uiSettings.settings.enableMoyai.managedByConfig",
+      "english": "Managed by general_settings.enable_moyai_ui in the config file. Change it there."
+    },
+    {
+      "key": ".adminPanel.uiSettings.settings.uiThemeImageUploads.label",
+      "english": "Allow UI Theme image uploads"
+    },
+    {
+      "key": ".adminPanel.uiSettings.settings.uiThemeImageUploads.description",
+      "english": "Lets proxy admins upload the UI Theme logo, dark-mode logo and favicon instead of pointing at a hosted URL. Uploads are stored in the S3 bucket configured for logging."
+    },
+    {
+      "key": ".adminPanel.uiSettings.settings.uiThemeImageUploads.unavailable",
+      "english": "S3 logging is not configured, so uploads are not available yet."
+    },
+    {
+      "key": ".adminPanel.pageVisibility.adminOnlyNote",
+      "english": "Note: Only pages this setting can show or hide for non-admin users are listed here. Organizations and Internal Users only ever appear for organization admins. Other admin-only pages are excluded because this setting cannot make them visible."
+    },
+    {
+      "key": ".adminPanel.hashicorpVault.authMethods.token",
+      "english": "Token"
+    },
+    {
+      "key": ".adminPanel.hashicorpVault.fields.vaultToken",
+      "english": "Token"
+    },
+    {
+      "key": ".aria.chart.units.usd",
+      "english": "usd"
+    },
+    {
+      "key": ".caching.settings.redisType.options.sentinel",
+      "english": "Sentinel"
+    },
+    {
+      "key": ".caching.settings.fields.ssl.label",
+      "english": "SSL"
+    },
+    {
+      "key": ".caching.coordinationRedis.redisType.options.sentinel",
+      "english": "Sentinel"
+    },
+    {
+      "key": ".caching.coordinationRedis.fields.ssl.label",
+      "english": "SSL"
+    },
+    {
+      "key": ".accessGroups.detail.idLabel",
+      "english": "ID: "
+    },
+    {
+      "key": ".tagManagement.table.modelId",
+      "english": "ID: {{id}}"
+    },
+    {
+      "key": ".tagManagement.info.details.modelId",
+      "english": "ID: {{id}}"
+    },
+    {
+      "key": ".routingGroups.modal.latencyArgsExample",
+      "english": "Example: { \"ttl\": 3600, \"lowest_latency_buffer\": 0 }"
+    },
+    {
+      "key": ".routingGroups.modal.defaultArgsExample",
+      "english": "Example: { \"ttl\": 60 }"
+    },
+    {
+      "key": ".aiHub.publicModelHub.models.openRowLabel",
+      "english": "Open model {{name}}"
+    },
+    {
+      "key": ".aiHub.publicModelHub.agents.openRowLabel",
+      "english": "Open agent {{name}}"
+    },
+    {
+      "key": ".aiHub.publicModelHub.mcp.openRowLabel",
+      "english": "Open MCP server {{name}}"
+    },
+    {
+      "key": ".aiHub.publicModelHubColumns.rpmLimit",
+      "english": "RPM: {{value}}"
+    },
+    {
+      "key": ".aiHub.publicModelHubColumns.tpmLimit",
+      "english": "TPM: {{value}}"
+    },
+    {
+      "key": ".aiHub.modelHubTable.agentDialog.skillId",
+      "english": "ID: {{id}}"
+    },
+    {
+      "key": ".publicModelHub.catalog.perMillion",
+      "english": "/M"
+    },
+    {
+      "key": ".publicModelHub.tabs.mcpShort",
+      "english": "MCP"
+    },
+    {
+      "key": ".publicModelHub.linksMenu.version",
+      "english": "LiteLLM v{{version}}"
+    },
+    {
+      "key": ".publicModelHub.format.modes.ocr",
+      "english": "OCR"
+    },
+    {
+      "key": ".shell.nav.items.artifacts",
+      "english": "Artifacts"
+    },
+    {
+      "key": ".shell.nav.items.lensSettings",
+      "english": "Lens Settings"
+    },
+    {
+      "key": ".shell.nav.items.customers",
+      "english": "$t(customerPortal.entities.organizations)"
+    },
+    {
+      "key": ".shell.pageDescriptions.artifacts",
+      "english": "Browse and share pages your agents published through the gateway"
+    },
+    {
+      "key": ".shell.pageDescriptions.lensSettings",
+      "english": "Choose whose requests appear in Lens and what they include"
+    },
+    {
+      "key": ".shell.commandPaletteUtils.ctrlShortcut",
+      "english": "Ctrl K"
+    },
+    {
+      "key": ".shell.shortcutLabel.ctrlShortcut",
+      "english": "Ctrl K"
+    },
+    {
+      "key": ".onboarding.formBody.sso.title",
+      "english": "SSO"
+    },
+    {
+      "key": ".uiTheme.settings.toasts.uploaded",
+      "english": "Image uploaded. Save changes to apply it."
+    },
+    {
+      "key": ".uiTheme.settings.upload.button",
+      "english": "Upload image"
+    },
+    {
+      "key": ".uiTheme.settings.upload.uploaded",
+      "english": "Uploaded image"
+    },
+    {
+      "key": ".uiTheme.settings.upload.fileInputLabel",
+      "english": "Upload image for {{field}}"
+    },
+    {
+      "key": ".uiTheme.settings.upload.hint",
+      "english": "You can also upload a PNG, JPEG, GIF, WEBP or ICO file up to 1 MB."
+    },
+    {
+      "key": ".shared.budgetPeriodTooltip.spendLine",
+      "english": "{{label}}: ${{amount}}"
+    },
+    {
+      "key": ".shared.scopedSavingsTab.rangeUtc",
+      "english": "{{range}} (UTC)"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.jan",
+      "english": "Jan"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.feb",
+      "english": "Feb"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.mar",
+      "english": "Mar"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.apr",
+      "english": "Apr"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.may",
+      "english": "May"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.jun",
+      "english": "Jun"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.jul",
+      "english": "Jul"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.aug",
+      "english": "Aug"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.sep",
+      "english": "Sep"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.oct",
+      "english": "Oct"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.nov",
+      "english": "Nov"
+    },
+    {
+      "key": ".shared.tableCells.dateCell.months.dec",
+      "english": "Dec"
+    },
+    {
+      "key": ".chat.mcpConnectPicker.accessDenied",
+      "english": "You don’t have access to these tools. Check with your gateway admin."
+    },
+    {
+      "key": ".chat.mcpConnectPicker.toolsUnavailable",
+      "english": "Couldn’t load these tools. Try again."
+    },
+    {
+      "key": ".chat.mcpConnectPicker.unreachable",
+      "english": "The gateway couldn’t reach {{serverName}} to load its tools. Try again."
+    },
+    {
+      "key": ".chat.mcpConnectPicker.noTools",
+      "english": "No tools are available to you from this integration."
+    },
+    {
+      "key": ".chat.mcpConnectPicker.loadFailed",
+      "english": "Couldn’t load integrations."
+    },
+    {
+      "key": ".chat.mcpConnectPicker.noServers",
+      "english": "No integrations available to you."
+    },
+    {
+      "key": ".playground.compliance.results.falseNegativeShort",
+      "english": "{{value}} FN"
+    },
+    {
+      "key": ".playground.compliance.results.falsePositiveShort",
+      "english": "{{value}} FP"
+    },
+    {
+      "key": ".playground.chatUi.a2aMetrics.secondsSuffix",
+      "english": "s"
+    },
+    {
+      "key": ".playground.chatUi.searchResultsDisplay.quotedQuery",
+      "english": "\"{{query}}\""
+    },
+    {
+      "key": ".playground.chatUi.sessionManagement.uiLabel",
+      "english": "UI"
+    },
+    {
+      "key": ".playground.chatUi.sessionManagement.apiLabel",
+      "english": "API"
+    },
+    {
+      "key": ".playground.chatUi.realtimePlayground.ai",
+      "english": "AI"
+    },
+    {
+      "key": ".playground.chatUi.chatUi.audioSize",
+      "english": "({{size}} MB)"
+    },
+    {
+      "key": ".chatUi.responseMetrics.labels.timeToFirstToken",
+      "english": "TTFT"
+    },
+    {
+      "key": ".guardrails.gardenCard.f1Label",
+      "english": "F1: "
+    },
+    {
+      "key": ".guardrails.gardenCatalog.partner.crowdstrikeAidr.description",
+      "english": "CrowdStrike AIDR scans prompts and responses for AI security risks and applies the policies configured in CrowdStrike."
+    },
+    {
+      "key": ".guardrails.gardenCatalog.tags.pii",
+      "english": "PII"
+    },
+    {
+      "key": ".guardrails.gardenCatalog.tags.rag",
+      "english": "RAG"
+    },
+    {
+      "key": ".guardrails.testPanel.imageLabel",
+      "english": "Image (optional)"
+    },
+    {
+      "key": ".guardrails.testPanel.imageTooltip",
+      "english": "One PNG or JPEG image, up to {{maxMb}} MB. A guardrail that cannot scan images answers with an error."
+    },
+    {
+      "key": ".guardrails.testPanel.attachImage",
+      "english": "Attach image"
+    },
+    {
+      "key": ".guardrails.testPanel.removeImage",
+      "english": "Remove image"
+    },
+    {
+      "key": ".guardrails.testPanel.errors.imageUnsupportedType",
+      "english": "Image must be a PNG or JPEG"
+    },
+    {
+      "key": ".guardrails.testPanel.errors.imageTooLarge",
+      "english": "Image must be {{maxMb}} MB or smaller"
+    },
+    {
+      "key": ".guardrails.testPanel.errors.imageUnreadable",
+      "english": "Could not read the image"
+    },
+    {
+      "key": ".guardrails.testPanel.toast.emptyText",
+      "english": "Please enter text or attach an image to test"
+    },
+    {
+      "key": ".guardrails.testResults.passedWithoutText",
+      "english": "Passed. The guardrail returned no text."
+    },
+    {
+      "key": ".guardrails.customCode.modes.loggingOnly",
+      "english": "logging_only"
+    },
+    {
+      "key": ".guardrailsMonitor.overview.openGuardrailRowLabel",
+      "english": "Open guardrail {{name}}"
+    },
+    {
+      "key": ".mcpServers.oauthFormFields.interactive.tokenStorageTtl.placeholder",
+      "english": "e.g. 3600"
+    },
+    {
+      "key": ".mcpServers.gatewaySessionsTab.idle.seconds",
+      "english": "{{seconds}}s"
+    },
+    {
+      "key": ".mcpServers.gatewaySessionsTab.idle.minutes",
+      "english": "{{minutes}}m"
+    },
+    {
+      "key": ".mcpServers.gatewaySessionsTab.idle.minutesSeconds",
+      "english": "{{minutes}}m {{seconds}}s"
+    },
+    {
+      "key": ".mcpServers.toolTestPanel.duration",
+      "english": "• {{seconds}}s"
+    },
+    {
+      "key": ".mcpTools.authTypes.bearerToken",
+      "english": "Bearer Token"
+    },
+    {
+      "key": ".mcpTools.authTypes.token",
+      "english": "Token"
+    },
+    {
+      "key": ".mcpTools.authTypes.awsSigv4",
+      "english": "AWS SigV4 (Bedrock AgentCore MCPs)"
+    },
+    {
+      "key": ".mcpTools.authTypes.truePassthrough",
+      "english": "True Pass-Through (no LiteLLM auth)"
+    },
+    {
+      "key": ".logs.detail.drawer.secondsSuffix",
+      "english": "s"
+    },
+    {
+      "key": ".logs.detail.drawer.tokens",
+      "english": "{{count}} tok"
+    },
+    {
+      "key": ".logs.detail.guardrails.durationMs",
+      "english": "{{ms}}ms"
+    },
+    {
+      "key": ".logs.detail.guardrails.lifecycle.offset",
+      "english": "T+{{ms}}ms"
+    },
+    {
+      "key": ".logs.request.toolbar.browserLocal",
+      "english": "Browser local"
+    },
+    {
+      "key": ".logs.request.toolbar.timeZone",
+      "english": "Time zone"
+    },
+    {
+      "key": ".logs.request.table.openSessionRowLabel",
+      "english": "Open session {{id}}"
+    },
+    {
+      "key": ".logs.request.table.openRequestRowLabel",
+      "english": "Open request {{id}}"
+    },
+    {
+      "key": ".logs.request.table.openRequestRowLabelNoId",
+      "english": "Open request"
+    },
+    {
+      "key": ".logs.audit.table.openRowLabel",
+      "english": "Open audit log {{action}} {{objectId}}"
+    },
+    {
+      "key": ".usage.wrapped.open",
+      "english": "LiteLLM Wrapped"
+    },
+    {
+      "key": ".usage.wrapped.announcement",
+      "english": "See your {{year}} Wrapped"
+    },
+    {
+      "key": ".usage.wrapped.banner.description",
+      "english": "Revisit your gateway’s year in requests, models, and more."
+    },
+    {
+      "key": ".usage.wrapped.banner.open",
+      "english": "Open Wrapped"
+    },
+    {
+      "key": ".usage.wrapped.release",
+      "english": "Installed v{{version}}"
+    },
+    {
+      "key": ".usage.wrapped.version",
+      "english": "v{{version}}"
+    },
+    {
+      "key": ".usage.wrapped.cardTitle",
+      "english": "My {{year}}"
+    },
+    {
+      "key": ".usage.wrapped.insights.growth",
+      "english": "Request growth"
+    },
+    {
+      "key": ".usage.wrapped.insights.growthMonths",
+      "english": "{{first}} to {{last}}"
+    },
+    {
+      "key": ".usage.wrapped.insights.tool",
+      "english": "Top AI tool"
+    },
+    {
+      "key": ".usage.wrapped.insights.multiple",
+      "english": "{{value}}×"
+    },
+    {
+      "key": ".usage.wrapped.insights.cacheBaseline",
+      "english": "of estimated pre-cache spend"
+    },
+    {
+      "key": ".usage.wrapped.title",
+      "english": "Your gateway’s {{year}}, wrapped."
+    },
+    {
+      "key": ".usage.wrapped.description",
+      "english": "See what your team routed through this LiteLLM gateway this year. Share your stats or download the recap."
+    },
+    {
+      "key": ".usage.wrapped.share.linkedIn",
+      "english": "Share on LinkedIn"
+    },
+    {
+      "key": ".usage.wrapped.share.x",
+      "english": "Share on X"
+    },
+    {
+      "key": ".usage.wrapped.share.tokensText",
+      "english": "My {{year}} LiteLLM Wrapped: {{requests}} requests and {{value}} tokens."
+    },
+    {
+      "key": ".usage.wrapped.share.spendText",
+      "english": "My {{year}} LiteLLM Wrapped: {{requests}} requests and {{value}} in spend."
+    },
+    {
+      "key": ".usage.wrapped.releaseNotes",
+      "english": "Read the release notes"
+    },
+    {
+      "key": ".usage.wrapped.download",
+      "english": "Download PNG"
+    },
+    {
+      "key": ".usage.wrapped.downloading",
+      "english": "Downloading PNG"
+    },
+    {
+      "key": ".usage.wrapped.downloadFailed",
+      "english": "Couldn’t download the image. Try again."
+    },
+    {
+      "key": ".usage.wrapped.metric.label",
+      "english": "Recap metric"
+    },
+    {
+      "key": ".usage.wrapped.routed",
+      "english": "Routed through LiteLLM"
+    },
+    {
+      "key": ".usage.wrapped.topModel",
+      "english": "Top model"
+    },
+    {
+      "key": ".usage.wrapped.topAgents",
+      "english": "Top agents by requests"
+    },
+    {
+      "key": ".usage.wrapped.topClients",
+      "english": "Top clients by requests"
+    },
+    {
+      "key": ".usage.wrapped.empty",
+      "english": "No usage recorded for this year yet."
+    },
+    {
+      "key": ".usage.wrapped.preparing",
+      "english": "Preparing your recap"
+    },
+    {
+      "key": ".usage.wrapped.unavailable",
+      "english": "Recap unavailable"
+    },
+    {
+      "key": ".usage.wrapped.partial",
+      "english": "Partial recap. Some usage could not be included."
+    },
+    {
+      "key": ".usage.wrapped.peakDay",
+      "english": "Peak day"
+    },
+    {
+      "key": ".usage.wrapped.requestCount_one",
+      "english": "{{formatted}} request"
+    },
+    {
+      "key": ".usage.wrapped.requestCount_other",
+      "english": "{{formatted}} requests"
+    },
+    {
+      "key": ".usage.wrapped.cacheSaved",
+      "english": "Cache saved"
+    },
+    {
+      "key": ".usage.wrapped.unattributed",
+      "english": "Unattributed"
+    },
+    {
+      "key": ".usage.wrapped.modelsUsed",
+      "english": "Models used"
+    },
+    {
+      "key": ".usage.wrapped.busiestWeekday",
+      "english": "Busiest weekday"
+    },
+    {
+      "key": ".usage.wrapped.gatewayLevel",
+      "english": "Gateway level"
+    },
+    {
+      "key": ".usage.wrapped.monthlyRequests",
+      "english": "Requests by month"
+    },
+    {
+      "key": ".usage.wrapped.dailyRequests",
+      "english": "Requests by day"
+    },
+    {
+      "key": ".usage.wrapped.weekdays.Monday",
+      "english": "Monday"
+    },
+    {
+      "key": ".usage.wrapped.weekdays.Tuesday",
+      "english": "Tuesday"
+    },
+    {
+      "key": ".usage.wrapped.weekdays.Wednesday",
+      "english": "Wednesday"
+    },
+    {
+      "key": ".usage.wrapped.weekdays.Thursday",
+      "english": "Thursday"
+    },
+    {
+      "key": ".usage.wrapped.weekdays.Friday",
+      "english": "Friday"
+    },
+    {
+      "key": ".usage.wrapped.weekdays.Saturday",
+      "english": "Saturday"
+    },
+    {
+      "key": ".usage.wrapped.weekdays.Sunday",
+      "english": "Sunday"
+    },
+    {
+      "key": ".usage.wrapped.levels.active",
+      "english": "Active Gateway"
+    },
+    {
+      "key": ".usage.wrapped.levels.single_model",
+      "english": "Model Specialist"
+    },
+    {
+      "key": ".usage.wrapped.levels.multi_model",
+      "english": "Multi-Model Maestro"
+    },
+    {
+      "key": ".usage.wrapped.levels.multi_provider",
+      "english": "Multi-Provider Maestro"
+    },
+    {
+      "key": ".usage.pageView.tabs.providerCostReconciliation",
+      "english": "Provider Cost Reconciliation (Beta)"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.lowBadge",
+      "english": "{{count}} low"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.overviewAlertTitle_one",
+      "english": "Prompt caching alert: {{count}} model with low cache coverage or a drop below {{threshold}}%"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.overviewAlertTitle_other",
+      "english": "Prompt caching alert: {{count}} models with low cache coverage or a drop below {{threshold}}%"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.openTab",
+      "english": "Open Prompt Caching"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.alertThreshold",
+      "english": "Alert threshold"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.alertThresholdLabel",
+      "english": "Low cache alert threshold"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.customThreshold",
+      "english": "Custom: < {{threshold}}%"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.thresholdOption",
+      "english": "< {{threshold}}%"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.dragThresholdAria",
+      "english": "Alert threshold percentage"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.dragThresholdTitle",
+      "english": "Drag left or right to adjust the alert threshold"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.barMetricLabel",
+      "english": "Bar chart metric"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.barMetricHitRate",
+      "english": "Hit rate %"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.barMetricUncached",
+      "english": "Uncached"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.barMetricMissed",
+      "english": "Missed $"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.columnTrend",
+      "english": "Trend"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.columnUncached",
+      "english": "Uncached"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.columnEstMissed",
+      "english": "Est. missed"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.columnMissed",
+      "english": "Missed"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.flaggedBannerTitle_one",
+      "english": "{{count}} model flagged for low prompt caching"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.flaggedBannerTitle_other",
+      "english": "{{count}} models flagged for low prompt caching"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.flaggedBannerCriteria",
+      "english": "(below {{threshold}}% read + write coverage or a hit-rate drop below {{threshold}}%; excludes estimates under $1)"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.inspectModel",
+      "english": "Inspect {{model}}"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.showAllModels",
+      "english": "Show all models"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.filterFlagged",
+      "english": "Filter flagged ({{count}})"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.badgeLowCache",
+      "english": "Low cache"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.badgeDrop",
+      "english": "Drop"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.badgeFlaggedWithRate",
+      "english": "Flagged · {{rate}}"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.badgeHealthyWithRate",
+      "english": "Healthy · {{rate}}"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.kpiOverallHitRate",
+      "english": "Overall cache hit rate"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.kpiOverallHitRateDelta",
+      "english": "{{delta}} pp vs earlier half of range"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.kpiOverallHitRateHint",
+      "english": "Weighted cache read / prompt tokens"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.kpiFlaggedModels",
+      "english": "Flagged models"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.kpiFlaggedModelsHint",
+      "english": "{{low}} below {{threshold}}% cache coverage · {{drops}} drops"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.kpiUncachedTokens",
+      "english": "Uncached prompt tokens"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.kpiUncachedTokensHint",
+      "english": "{{read}} read · {{write}} write"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.kpiEstMissedSavings",
+      "english": "Est. missed savings"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.kpiEstMissedSavingsHint",
+      "english": "{{realized}} realized in period"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.barChartTitle",
+      "english": "Prompt caching by model"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.barChartSubtitleHitRate",
+      "english": "Drag the red alert bar to adjust the threshold · click any model to inspect"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.barChartSubtitleUncached",
+      "english": "Sorted by highest uncached prompt token volume · click any model to inspect"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.barChartSubtitleMissed",
+      "english": "Sorted by highest estimated missed cache savings · click any model to inspect"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.noDataInRange",
+      "english": "No prompt caching data in this range."
+    },
+    {
+      "key": ".usage.pageView.promptCaching.trendChartTitle",
+      "english": "Daily cache hit rate trend"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.trendChartSubtitle",
+      "english": "Tracks new launches starting flat and sudden drops below the alert threshold"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.noTrendData",
+      "english": "No daily trend data available."
+    },
+    {
+      "key": ".usage.pageView.promptCaching.alertLineLabel",
+      "english": "Alert {{threshold}}%"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.tableTitle",
+      "english": "Model prompt caching breakdown"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.tableSubtitle",
+      "english": "Click any model or Inspect to view cache metrics, available keys, and caching setup guidance"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.filterStatusLabel",
+      "english": "Filter models by status"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.filterAll",
+      "english": "All ({{count}})"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.filterFlaggedTab",
+      "english": "Flagged ({{count}})"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.filterNew",
+      "english": "New ({{count}})"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.filterDrops",
+      "english": "Drops ({{count}})"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.searchLabel",
+      "english": "Filter models"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.searchPlaceholder",
+      "english": "Filter model..."
+    },
+    {
+      "key": ".usage.pageView.promptCaching.newDays",
+      "english": "New ({{days}}d)"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.deltaPp",
+      "english": "{{delta}} pp"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.noMatchingModels",
+      "english": "No models match the current filter."
+    },
+    {
+      "key": ".usage.pageView.promptCaching.dialogCacheReadShare",
+      "english": "Cache read share"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.dialogInputShareHint",
+      "english": "{{read}} of {{total}} input"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.dialogRequestsHint",
+      "english": "{{requests}} requests · {{days}} active days"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.dialogDescription",
+      "english": "Cache metrics for the selected date range."
+    },
+    {
+      "key": ".usage.pageView.promptCaching.dialogTopKeysHeading",
+      "english": "Available virtual keys hitting {{model}}"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.dialogKeysCoverageHint",
+      "english": "Sorted by uncached tokens within the available key breakdown. The daily API limits this breakdown to the highest-spend keys."
+    },
+    {
+      "key": ".usage.pageView.promptCaching.dialogNoKeysHint",
+      "english": "Per-key breakdown appears when virtual keys send traffic to this model."
+    },
+    {
+      "key": ".usage.pageView.promptCaching.dialogSetupHeading",
+      "english": "Prompt caching setup"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.dialogSetupHint",
+      "english": "Review your provider's cache requirements and prompt layout. Usage totals do not show whether cache control is configured."
+    },
+    {
+      "key": ".usage.pageView.promptCaching.dialogSetupLink",
+      "english": "View prompt caching setup docs"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.dialogClaudeSettingsLink",
+      "english": "Review Claude prompt caching settings"
+    },
+    {
+      "key": ".usage.pageView.promptCaching.dialogClaudeAutoInjectionOn",
+      "english": "Proxy-wide Claude cache-control auto-injection is on."
+    },
+    {
+      "key": ".usage.pageView.promptCaching.dialogClaudeAutoInjectionOff",
+      "english": "Proxy-wide Claude cache-control auto-injection is off."
+    },
+    {
+      "key": ".usage.statStrip.spendDisplay.option",
+      "english": "{{code}} · {{name}}"
+    },
+    {
+      "key": ".usage.agentCatalog.descriptions.openaiAgents",
+      "english": "OpenAI Agents SDK"
+    },
+    {
+      "key": ".usage.agentCatalog.descriptions.litellmSdk",
+      "english": "litellm Python SDK"
+    },
+    {
+      "key": ".spendCaptureRate.filters.end",
+      "english": "Last UTC day"
+    },
+    {
+      "key": ".spendCaptureRate.filters.start",
+      "english": "First UTC day"
+    },
+    {
+      "key": ".spendCaptureRate.filters.threshold",
+      "english": "Alert under (ratio)"
+    },
+    {
+      "key": ".spendCaptureRate.filters.upper",
+      "english": "Alert over (ratio)"
+    },
+    {
+      "key": ".spendCaptureRate.filters.window",
+      "english": "Range"
+    },
+    {
+      "key": ".spendCaptureRate.filters.lastDays_one",
+      "english": "Last {{count}} day"
+    },
+    {
+      "key": ".spendCaptureRate.filters.lastDays_other",
+      "english": "Last {{count}} days"
+    },
+    {
+      "key": ".spendCaptureRate.filters.settle",
+      "english": "Settle days"
+    },
+    {
+      "key": ".spendCaptureRate.page.adminOnly",
+      "english": "Provider cost reconciliation is available to proxy admins only"
+    },
+    {
+      "key": ".spendCaptureRate.page.description",
+      "english": "Every provider's bill against what LiteLLM tracked, by UTC day"
+    },
+    {
+      "key": ".spendCaptureRate.page.invalidFilters",
+      "english": "Pick a start day on or before the end day, a lower bound between 0 and 1, and an upper bound above 1"
+    },
+    {
+      "key": ".spendCaptureRate.page.loading",
+      "english": "Reading the provider bills, still waiting on {{providers}}"
+    },
+    {
+      "key": ".spendCaptureRate.page.pendingNote_one",
+      "english": "Provider bills take about {{count}} day to finalize, so the cards, the difference and the provider totals cover days through {{day}}"
+    },
+    {
+      "key": ".spendCaptureRate.page.pendingNote_other",
+      "english": "Provider bills take about {{count}} days to finalize, so the cards, the difference and the provider totals cover days through {{day}}"
+    },
+    {
+      "key": ".spendCaptureRate.page.pendingTitle_one",
+      "english": "{{first}} is not included yet."
+    },
+    {
+      "key": ".spendCaptureRate.page.pendingTitle_other",
+      "english": "{{first}} to {{last}} are not included yet."
+    },
+    {
+      "key": ".spendCaptureRate.status.above",
+      "english": "Over bill"
+    },
+    {
+      "key": ".spendCaptureRate.status.below",
+      "english": "Under bill"
+    },
+    {
+      "key": ".spendCaptureRate.status.healthy",
+      "english": "Within range"
+    },
+    {
+      "key": ".spendCaptureRate.status.noBill",
+      "english": "Nothing billed"
+    },
+    {
+      "key": ".spendCaptureRate.summary.billed",
+      "english": "Billed"
+    },
+    {
+      "key": ".spendCaptureRate.summary.captureRate",
+      "english": "Capture rate"
+    },
+    {
+      "key": ".spendCaptureRate.summary.captured",
+      "english": "LiteLLM tracked"
+    },
+    {
+      "key": ".spendCaptureRate.summary.difference",
+      "english": "Difference"
+    },
+    {
+      "key": ".spendCaptureRate.summary.gapOver",
+      "english": "LiteLLM tracked more than was billed"
+    },
+    {
+      "key": ".spendCaptureRate.summary.gapUnder",
+      "english": "Billed more than LiteLLM tracked"
+    },
+    {
+      "key": ".spendCaptureRate.summary.gapNone",
+      "english": "Billed matches LiteLLM tracked"
+    },
+    {
+      "key": ".spendCaptureRate.summary.notConnected",
+      "english": "not connected"
+    },
+    {
+      "key": ".spendCaptureRate.summary.through",
+      "english": "Through {{day}}"
+    },
+    {
+      "key": ".spendCaptureRate.chart.title",
+      "english": "Billed vs LiteLLM tracked"
+    },
+    {
+      "key": ".spendCaptureRate.chart.description",
+      "english": "Bars: what LiteLLM tracked per day, by provider. Line: what was billed. Below: the difference. Faded days are not final"
+    },
+    {
+      "key": ".spendCaptureRate.chart.billed",
+      "english": "Billed"
+    },
+    {
+      "key": ".spendCaptureRate.chart.tracked",
+      "english": "LiteLLM tracked · {{provider}}"
+    },
+    {
+      "key": ".spendCaptureRate.chart.differenceNote",
+      "english": "Above zero: the provider billed more than LiteLLM tracked. Below zero: LiteLLM tracked more"
+    },
+    {
+      "key": ".spendCaptureRate.chart.difference",
+      "english": "Billed minus LiteLLM tracked"
+    },
+    {
+      "key": ".spendCaptureRate.table.title",
+      "english": "By provider"
+    },
+    {
+      "key": ".spendCaptureRate.table.description",
+      "english": "Provider totals cover finalized days only, like the cards above. Expand a provider to see it per day"
+    },
+    {
+      "key": ".spendCaptureRate.table.notFinal",
+      "english": "not final"
+    },
+    {
+      "key": ".spendCaptureRate.table.pending",
+      "english": "pending"
+    },
+    {
+      "key": ".spendCaptureRate.table.toggleDays",
+      "english": "Show daily rows for {{provider}}"
+    },
+    {
+      "key": ".organizations.view.toasts.memberDeleted",
+      "english": "Organization member removed. Their memberships and keys on this organization's teams were deleted"
+    },
+    {
+      "key": ".organizations.view.deleteMember.title",
+      "english": "Remove Organization Member"
+    },
+    {
+      "key": ".organizations.view.deleteMember.alert",
+      "english": "Removing this member also removes them from every team in this organization and deletes the keys they own on those teams."
+    },
+    {
+      "key": ".organizations.view.deleteMember.message",
+      "english": "Are you sure you want to remove this member from the organization? This action cannot be undone."
+    },
+    {
+      "key": ".organizations.view.deleteMember.informationTitle",
+      "english": "Organization Member Information"
+    },
+    {
+      "key": ".organizations.view.overview.tpmLabel",
+      "english": "TPM: "
+    },
+    {
+      "key": ".organizations.view.overview.rpmLabel",
+      "english": "RPM: "
+    },
+    {
+      "key": ".organizations.view.settings.tpmLabel",
+      "english": "TPM: "
+    },
+    {
+      "key": ".organizations.view.settings.rpmLabel",
+      "english": "RPM: "
+    },
+    {
+      "key": ".organizations.table.columns.tpmSort",
+      "english": "TPM"
+    },
+    {
+      "key": ".organizations.table.columns.rpmSort",
+      "english": "RPM"
+    },
+    {
+      "key": ".organizations.table.limits.tpmLabel",
+      "english": "TPM: "
+    },
+    {
+      "key": ".organizations.table.limits.rpmLabel",
+      "english": "RPM: "
+    },
+    {
+      "key": ".teams.teamInfo.rateLimits.tpm",
+      "english": "TPM: "
+    },
+    {
+      "key": ".teams.teamInfo.rateLimits.rpm",
+      "english": "RPM: "
+    },
+    {
+      "key": ".teams.teamInfo.rateLimits.perModelLine",
+      "english": "{{model}}: TPM {{tpm}}, RPM {{rpm}}"
+    },
+    {
+      "key": ".teams.teamInfo.settingsView.budgetWindow.line",
+      "english": "Budget Window ({{duration}}): ${{limit}}"
+    },
+    {
+      "key": ".teams.teamInfo.settingsView.budgetWindow.lineWithSpent",
+      "english": "Budget Window ({{duration}}): ${{limit}}, spent ${{spent}}"
+    },
+    {
+      "key": ".teams.virtualKeysTable.rateLimits.tpm",
+      "english": "TPM: "
+    },
+    {
+      "key": ".teams.virtualKeysTable.rateLimits.rpm",
+      "english": "RPM: "
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.limit",
+      "english": "Select at most {{limit}} keys at a time."
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.noResult",
+      "english": "The server returned no result for this key."
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.menu.rateLimits",
+      "english": "Set rate limits"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.menu.expiry",
+      "english": "Change expiry"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.titles.budget_one",
+      "english": "Set budget on {{count}} key"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.titles.budget_other",
+      "english": "Set budget on {{count}} keys"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.titles.rateLimits_one",
+      "english": "Set rate limits on {{count}} key"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.titles.rateLimits_other",
+      "english": "Set rate limits on {{count}} keys"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.titles.expiry_one",
+      "english": "Change expiry on {{count}} key"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.titles.expiry_other",
+      "english": "Change expiry on {{count}} keys"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.titles.block_one",
+      "english": "Block {{count}} key"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.titles.block_other",
+      "english": "Block {{count}} keys"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.titles.unblock_one",
+      "english": "Unblock {{count}} key"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.titles.unblock_other",
+      "english": "Unblock {{count}} keys"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.titles.delete_one",
+      "english": "Delete {{count}} key"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.titles.delete_other",
+      "english": "Delete {{count}} keys"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.descriptions.budget",
+      "english": "Each key gets this budget as its own limit. Existing spend and reset periods stay unchanged."
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.descriptions.rateLimits",
+      "english": "Each key gets these limits. A limit left empty stays unchanged."
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.descriptions.expiry",
+      "english": "Each key expires this long from now, replacing its current expiry."
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.descriptions.block",
+      "english": "Blocked keys stop authenticating requests until they are unblocked."
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.descriptions.unblock",
+      "english": "Unblocked keys can authenticate requests again."
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.fields.tpm",
+      "english": "Tokens per minute (TPM)"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.fields.rpm",
+      "english": "Requests per minute (RPM)"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.fields.rateLimitsHint",
+      "english": "Fill in one or both limits."
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.fields.duration",
+      "english": "Expires in"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.fields.durationHint",
+      "english": "A number and a unit, for example 14d, 12h or 2w."
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.invalid.rateLimits",
+      "english": "Enter whole numbers of 0 or more."
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.invalid.expiry",
+      "english": "Enter a duration such as 30s, 15m, 12h, 14d, 2w or 1mo."
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.partialFailure_one",
+      "english": "{{count}} key could not be changed. Review the reason below and try again."
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.partialFailure_other",
+      "english": "{{count}} keys could not be changed. Review the reasons below and try again."
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.success.budget_one",
+      "english": "Budget set on {{count}} key"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.success.budget_other",
+      "english": "Budget set on {{count}} keys"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.success.rateLimits_one",
+      "english": "Rate limits set on {{count}} key"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.success.rateLimits_other",
+      "english": "Rate limits set on {{count}} keys"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.success.expiry_one",
+      "english": "Expiry changed on {{count}} key"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.success.expiry_other",
+      "english": "Expiry changed on {{count}} keys"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.success.block_one",
+      "english": "{{count}} key blocked"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.success.block_other",
+      "english": "{{count}} keys blocked"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.success.unblock_one",
+      "english": "{{count}} key unblocked"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.success.unblock_other",
+      "english": "{{count}} keys unblocked"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.success.delete_one",
+      "english": "{{count}} key deleted"
+    },
+    {
+      "key": ".teams.virtualKeysTable.bulkActions.success.delete_other",
+      "english": "{{count}} keys deleted"
+    },
+    {
+      "key": ".teams.memberTab.rateLimits.rpm",
+      "english": "{{value}} RPM"
+    },
+    {
+      "key": ".teams.memberTab.rateLimits.tpm",
+      "english": "{{value}} TPM"
+    },
+    {
+      "key": ".teams.myUserTab.rateLimits.tpm",
+      "english": "TPM: {{value}}"
+    },
+    {
+      "key": ".teams.myUserTab.rateLimits.rpm",
+      "english": "RPM: {{value}}"
+    },
+    {
+      "key": ".teams.bulkAddMembers.open",
+      "english": "Bulk add members"
+    },
+    {
+      "key": ".teams.bulkAddMembers.title",
+      "english": "Add many members to this team"
+    },
+    {
+      "key": ".teams.bulkAddMembers.description",
+      "english": "Paste email addresses or upload a CSV. Everyone in the list gets the same role and budget, and anyone without an account gets one created. Long lists are added 50 at a time."
+    },
+    {
+      "key": ".teams.bulkAddMembers.add_one",
+      "english": "Add {{count}} member"
+    },
+    {
+      "key": ".teams.bulkAddMembers.add_other",
+      "english": "Add {{count}} members"
+    },
+    {
+      "key": ".teams.bulkAddMembers.adding",
+      "english": "Adding members, {{processed}} of {{total}} done"
+    },
+    {
+      "key": ".teams.bulkAddMembers.preview_one",
+      "english": "{{count}} member will be added"
+    },
+    {
+      "key": ".teams.bulkAddMembers.preview_other",
+      "english": "{{count}} members will be added"
+    },
+    {
+      "key": ".teams.bulkAddMembers.overLimit",
+      "english": "At most {{limit}} members can be added at once. Split the list and add it in parts."
+    },
+    {
+      "key": ".teams.bulkAddMembers.skippedTitle_one",
+      "english": "{{count}} entry will be skipped"
+    },
+    {
+      "key": ".teams.bulkAddMembers.skippedTitle_other",
+      "english": "{{count}} entries will be skipped"
+    },
+    {
+      "key": ".teams.bulkAddMembers.skipReason.invalid",
+      "english": "not a valid email address"
+    },
+    {
+      "key": ".teams.bulkAddMembers.skipReason.duplicate",
+      "english": "listed more than once"
+    },
+    {
+      "key": ".teams.bulkAddMembers.skipReason.existing",
+      "english": "already a member of this team"
+    },
+    {
+      "key": ".teams.bulkAddMembers.fields.emails.label",
+      "english": "Email addresses"
+    },
+    {
+      "key": ".teams.bulkAddMembers.fields.emails.description",
+      "english": "One per line, or separated by commas. A pasted CSV with an email column also works."
+    },
+    {
+      "key": ".teams.bulkAddMembers.fields.file.label",
+      "english": "Or upload a CSV file"
+    },
+    {
+      "key": ".teams.bulkAddMembers.fields.role.label",
+      "english": "Role for everyone in the list"
+    },
+    {
+      "key": ".teams.bulkAddMembers.fields.budget.label",
+      "english": "Member budget (USD)"
+    },
+    {
+      "key": ".teams.bulkAddMembers.fields.budget.description",
+      "english": "Leave empty to use the team's default member budget."
+    },
+    {
+      "key": ".teams.bulkAddMembers.fields.budget.invalid",
+      "english": "Enter a number that is 0 or more."
+    },
+    {
+      "key": ".teams.bulkAddMembers.results.summary",
+      "english": "{{added}} added, {{existing}} already a member"
+    },
+    {
+      "key": ".teams.bulkAddMembers.results.existing",
+      "english": "Already a member"
+    },
+    {
+      "key": ".teams.bulkAddMembers.results.failed",
+      "english": "Not added"
+    },
+    {
+      "key": ".teams.bulkAddMembers.results.failedTitle_one",
+      "english": "{{count}} member was not added"
+    },
+    {
+      "key": ".teams.bulkAddMembers.results.failedTitle_other",
+      "english": "{{count}} members were not added"
+    },
+    {
+      "key": ".teams.bulkAddMembers.results.failedDescription",
+      "english": "Go back to the list to try again. Members who were added are skipped the next time."
+    },
+    {
+      "key": ".teams.bulkAddMembers.results.back",
+      "english": "Back to the list"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.open",
+      "english": "Create keys for members"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.title",
+      "english": "Create a key for every member"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.description",
+      "english": "Each member of this team who has no active key in it gets one key of their own. Members who already have a key are skipped, so this is safe to run again."
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.create",
+      "english": "Create keys"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.creating",
+      "english": "Creating keys..."
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.fields.alias.label",
+      "english": "Key alias pattern"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.fields.alias.description",
+      "english": "Optional. {user_id} is replaced with each member's user ID, and {team_id} with this team's ID."
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.fields.alias.needsUserId",
+      "english": "The pattern must contain {user_id} so every key gets a different alias"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.fields.duration.label",
+      "english": "Expires after"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.fields.duration.description",
+      "english": "Optional, for example 30d or 12h. Leave empty to use the proxy's default expiry, or no expiry if none is set."
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.fields.maxBudget.invalid",
+      "english": "Enter a number of 0 or more"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.fields.sendEmail.label",
+      "english": "Email each member their key"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.fields.sendEmail.noEmailTitle_one",
+      "english": "{{count}} member has no email address on this team"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.fields.sendEmail.noEmailTitle_other",
+      "english": "{{count}} members have no email address on this team"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.fields.sendEmail.noEmailDescription",
+      "english": "A key created for them here cannot be emailed. Cancel and add their email on the Internal Users page first, or continue and give them the key yourself."
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.results.summary",
+      "english": "{{created}} created, {{skipped}} skipped because they already have a key, {{failed}} failed"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.results.saveNow.title",
+      "english": "Save these keys now"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.results.saveNow.description",
+      "english": "This is the only time the keys are shown. Download them or copy each one before you close this window."
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.results.emailStatus.sent",
+      "english": "Sent"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.results.emailStatus.notSent",
+      "english": "Not sent"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.results.emailStatus.notRequested",
+      "english": "Not requested"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.results.copyKey",
+      "english": "Copy key for {{member}}"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.results.notEmailedTitle_one",
+      "english": "{{count}} key was not emailed"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.results.notEmailedTitle_other",
+      "english": "{{count}} keys were not emailed"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.results.notEmailedDescription",
+      "english": "Give these members their key yourself. The reason is shown next to each key."
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.results.failedTitle",
+      "english": "No key was created for these members"
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.results.remaining_one",
+      "english": "{{count}} more member still has no key. Run this again to create it."
+    },
+    {
+      "key": ".teams.bulkGenerateKeys.results.remaining_other",
+      "english": "{{count}} more members still have no key. Run this again to create them."
+    },
+    {
+      "key": ".teams.table.columns.tpm",
+      "english": "TPM"
+    },
+    {
+      "key": ".teams.table.columns.rpm",
+      "english": "RPM"
+    },
+    {
+      "key": ".addModel.addModelModes.responses",
+      "english": "Responses - /v1/responses"
+    },
+    {
+      "key": ".addModel.handleAddModelSubmit.dataplaneChanged",
+      "english": "The dataplane changed. Remaining models were not submitted."
+    },
+    {
+      "key": ".modelAdd.credentialsTable.noMatchesTitle",
+      "english": "No matching credentials"
+    },
+    {
+      "key": ".modelAdd.credentialsTable.noMatchesDescription",
+      "english": "No credentials match your search or provider filter."
+    },
+    {
+      "key": ".modelAdd.credentialsTable.searchPlaceholder",
+      "english": "Search by credential name or display name…"
+    },
+    {
+      "key": ".modelAdd.credentialsTable.providerFilter",
+      "english": "Filter by providers"
+    },
+    {
+      "key": ".passThroughModelHub.displayNamePlaceholder",
+      "english": "Clinical NER"
+    },
+    {
+      "key": ".modelInfoEditForm.fields.keepaliveTimeout.label",
+      "english": "Keep-Alive Timeout (seconds)"
+    },
+    {
+      "key": ".modelInfoEditForm.fields.keepaliveTimeout.placeholder",
+      "english": "Enter upstream keep-alive timeout"
+    },
+    {
+      "key": ".users.bulkCreate.upload.fileMeta",
+      "english": "{{size}} KB • {{date}}"
+    },
+    {
+      "key": ".users.table.filters.ssoId",
+      "english": "SSO ID"
+    },
+    {
+      "key": ".users.table.columns.ssoId",
+      "english": "SSO ID"
+    },
+    {
+      "key": ".users.userInfo.details.budgetWindow.line",
+      "english": "${{limit}} per {{duration}}"
+    },
+    {
+      "key": ".users.userInfo.details.budgetWindow.lineWithSpent",
+      "english": "${{limit}} per {{duration}}, spent ${{spent}}"
+    },
+    {
+      "key": ".users.userInfo.details.perModelBudget.line",
+      "english": "{{model}}: ${{limit}} per {{period}}"
+    },
+    {
+      "key": ".users.userInfo.details.perModelBudget.lineWithSpent",
+      "english": "{{model}}: ${{limit}} per {{period}}, spent ${{spent}}"
+    },
+    {
+      "key": ".deploymentPricing.tierPrice",
+      "english": "{{price}} {{charge}}"
+    },
+    {
+      "key": ".deploymentPricing.rowLabel",
+      "english": "{{charge}} / {{unit}}"
+    },
+    {
+      "key": ".deploymentPricing.withModality",
+      "english": "{{modality}} {{charge}}"
+    },
+    {
+      "key": ".deploymentPricing.withCacheDuration",
+      "english": "{{charge}} ({{duration}})"
+    },
+    {
+      "key": ".deploymentPricing.tiers.flex",
+      "english": "Flex"
+    },
+    {
+      "key": ".deploymentPricing.tiers.ultrafast",
+      "english": "Ultrafast"
+    },
+    {
+      "key": ".customerPortal.hierarchy.organization",
+      "english": "$t(customerPortal.entities.organization)"
+    },
+    {
+      "key": ".customerPortal.hierarchy.team",
+      "english": "$t(customerPortal.entities.team)"
+    },
+    {
+      "key": ".customerPortal.hierarchy.member",
+      "english": "$t(customerPortal.entities.member)"
+    },
+    {
+      "key": ".customerPortal.hierarchy.teams",
+      "english": "$t(customerPortal.entities.teams)"
+    },
+    {
+      "key": ".customerPortal.hierarchy.members",
+      "english": "$t(customerPortal.entities.members)"
+    },
+    {
+      "key": ".customerPortal.list.title",
+      "english": "$t(customerPortal.entities.organizations)"
+    },
+    {
+      "key": ".customerPortal.list.columns.customer",
+      "english": "$t(customerPortal.entities.organization)"
+    },
+    {
+      "key": ".customerPortal.list.columns.members",
+      "english": "$t(customerPortal.entities.members)"
+    },
+    {
+      "key": ".customerPortal.list.budgetUsage",
+      "english": "{{spend}} / {{max}}"
+    },
+    {
+      "key": ".customerPortal.detail.tpm",
+      "english": "{{val}} TPM"
+    },
+    {
+      "key": ".customerPortal.detail.rpm",
+      "english": "{{val}} RPM"
+    },
+    {
+      "key": ".customerPortal.createDialog.profileMonthlyBudget",
+      "english": "{{amount}}/mo"
+    },
+    {
+      "key": ".customerPortal.createDialog.profileYearlyBudget",
+      "english": "{{amount}}/yr"
+    },
+    {
+      "key": ".customerPortal.createDialog.profilePeriodBudget",
+      "english": "{{amount}}/{{duration}}"
+    },
+    {
+      "key": ".customerPortal.createDialog.perMonthShort",
+      "english": "/ mo"
+    },
+    {
+      "key": ".customerPortal.createDialog.perYearShort",
+      "english": "/ yr"
+    },
+    {
+      "key": ".customerPortal.createDialog.tpmColumn",
+      "english": "TPM"
+    },
+    {
+      "key": ".customerPortal.createDialog.rpmColumn",
+      "english": "RPM"
+    },
+    {
+      "key": ".customerPortal.analytics.customers",
+      "english": "$t(customerPortal.entities.organizations)"
+    },
+    {
+      "key": ".customerPortal.analytics.teams",
+      "english": "$t(customerPortal.entities.teams)"
+    },
+    {
+      "key": ".customerPortal.analytics.members",
+      "english": "$t(customerPortal.entities.members)"
+    },
+    {
+      "key": ".customerPortal.analytics.member",
+      "english": "$t(customerPortal.entities.member)"
+    },
+    {
+      "key": ".lensPrivacy.preference",
+      "english": "Opt out of Lens collection"
+    },
+    {
+      "key": ".lensPrivacy.preferenceLoadFailed",
+      "english": "Could not load your Lens preference."
+    },
+    {
+      "key": ".lensPrivacy.preferenceSaveFailed",
+      "english": "Could not save your Lens preference."
+    },
+    {
+      "key": ".lensPrivacy.excludedByAdmin",
+      "english": "Excluded by an admin"
+    },
+    {
+      "key": ".lensPrivacy.allowSelfOptOut",
+      "english": "Allow users to opt out of Lens collection"
+    },
+    {
+      "key": ".lensPrivacy.allowSelfOptOutDescription",
+      "english": "Show the Lens opt-out switch in each user's account menu. Turning this off does not clear existing opt-outs."
+    },
+    {
+      "key": ".lensPrivacy.settingsTab",
+      "english": "Lens Settings"
+    },
+    {
+      "key": ".lensPrivacy.exclusionsTitle",
+      "english": "Lens collection exclusions"
+    },
+    {
+      "key": ".lensPrivacy.exclusionsDescription",
+      "english": "Stop new Lens collection through the gateway for all keys assigned to these users. Removing an exclusion leaves the user's own choice unchanged."
+    },
+    {
+      "key": ".lensPrivacy.addExclusion",
+      "english": "Add exclusion"
+    },
+    {
+      "key": ".lensPrivacy.exclusionAdded",
+      "english": "Excluded {{userId}} from Lens collection."
+    },
+    {
+      "key": ".lensPrivacy.loadingExclusions",
+      "english": "Loading exclusions…"
+    },
+    {
+      "key": ".lensPrivacy.loadExclusionsFailed",
+      "english": "Could not load Lens exclusions."
+    },
+    {
+      "key": ".lensPrivacy.noExclusions",
+      "english": "No users excluded."
+    },
+    {
+      "key": ".lensPrivacy.removeUser",
+      "english": "Remove exclusion for {{userId}}"
+    },
+    {
+      "key": ".lensWorkspace.reconnecting",
+      "english": "The gateway couldn’t reach Lens. It will check again automatically."
+    },
+    {
+      "key": ".lensWorkspace.stalled",
+      "english": "Lens hasn’t finished opening. Reload it to try again."
+    },
+    {
+      "key": ".lensWorkspace.reload",
+      "english": "Reload Lens"
+    },
+    {
+      "key": ".lensWorkspace.frameTitle",
+      "english": "Lens"
+    },
+    {
+      "key": ".lensWorkspace.unavailable.body",
+      "english": "The gateway couldn’t reach Lens. Check the connection again or reopen this page."
+    },
+    {
+      "key": ".lensWorkspace.signedOut.title",
+      "english": "Your session has expired"
+    },
+    {
+      "key": ".lensWorkspace.signedOut.body",
+      "english": "Sign in to the gateway again, then reopen Lens."
+    },
+    {
+      "key": ".lensWorkspace.forbidden.title",
+      "english": "Lens access is restricted"
+    },
+    {
+      "key": ".lensWorkspace.forbidden.body",
+      "english": "Your account cannot open Lens on this gateway. Ask your proxy administrator for access."
+    },
+    {
+      "key": ".lensWorkspace.introduction.duration",
+      "english": "{{duration}}s"
+    }
+  ]
+}
